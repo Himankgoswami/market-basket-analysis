@@ -1,0 +1,7 @@
+column_name,data_type,sample_value_1,sample_value_2,sample_value_3,nullable,description_fill_in
+transaction_id,object,1,2,3,No,Identifier for a shopping transaction/basket. Repeated for multiple product rows belonging to the same basket.
+customer_id,object,C1475,C2181,C4840,No,Pseudonymous customer identifier; not a direct personal identifier.
+product_name,object,Milk,Butter,Mouse,No,Name of the product recorded in the transaction.
+category,object,Dairy,Dairy,Electronics,No,Product category assigned from the product name during preprocessing.
+quantity,int64,2,4,2,No,Number of units of the product in the transaction row.
+price,float64,1079.52,1271.34,1616.3,No,"Unit price in the supplied dataset's currency/units; original values are retained for the 500 supplied rows, while generated rows use per-product median prices from the supplied data."

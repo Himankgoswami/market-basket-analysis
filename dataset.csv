@@ -1,0 +1,5001 @@
+transaction_id,customer_id,product_name,category,quantity,price
+1,C1475,Milk,Dairy,2,1079.52
+2,C2181,Butter,Dairy,4,1271.34
+3,C4840,Mouse,Electronics,2,1616.3
+4,C3017,Chips,Snacks,1,112.19
+5,C2681,Cola,Beverages,2,576.3
+6,C4481,Eggs,Dairy,1,565.66
+7,C2134,Bread,Bakery,3,600.12
+8,C2063,Chips,Snacks,4,1584.66
+9,C2865,Conditioner,Personal Care,5,1231.15
+10,C4305,Dip,Snacks,4,726.55
+11,C2728,Eggs,Dairy,1,1744.43
+12,C1275,Shampoo,Personal Care,3,203.52
+13,C3809,Keyboard,Electronics,5,709.39
+14,C3161,Laptop,Electronics,4,1381.87
+15,C1871,Eggs,Dairy,2,1892.9
+16,C2135,Shampoo,Personal Care,1,1641.56
+17,C1859,Conditioner,Personal Care,5,322.06
+18,C3039,Laptop,Electronics,1,1531.05
+19,C4997,Dip,Snacks,4,1992.08
+20,C2870,Keyboard,Electronics,1,1656.23
+21,C3985,Conditioner,Personal Care,1,1060.76
+22,C2061,Conditioner,Personal Care,2,1915.94
+23,C3245,Laptop,Electronics,1,188.82
+24,C2352,Bread,Bakery,2,247.15
+25,C1161,Chips,Snacks,2,1776.27
+26,C2782,Dip,Snacks,5,1553.47
+27,C1103,Keyboard,Electronics,2,1859.37
+28,C1563,Chips,Snacks,3,1382.37
+29,C4693,Shampoo,Personal Care,2,1889.45
+30,C3438,Milk,Dairy,4,466.07
+31,C1350,Keyboard,Electronics,4,301.49
+32,C3379,Mouse,Electronics,3,1974.57
+33,C3491,Milk,Dairy,3,1836.72
+34,C1150,Butter,Dairy,2,1286.08
+35,C3258,Butter,Dairy,5,1428.24
+36,C2256,Dip,Snacks,5,1031.75
+37,C2250,Cola,Beverages,3,951.63
+38,C4601,Eggs,Dairy,5,814.68
+39,C2120,Cola,Beverages,2,505.57
+40,C1554,Eggs,Dairy,2,835.45
+41,C4443,Bread,Bakery,5,979.11
+42,C2224,Keyboard,Electronics,3,652.01
+43,C4578,Shampoo,Personal Care,4,661.53
+44,C4562,Shampoo,Personal Care,1,1245.9
+45,C2042,Milk,Dairy,3,1411.29
+46,C2060,Bread,Bakery,1,1437.53
+47,C2952,Shampoo,Personal Care,3,918.08
+48,C3804,Cola,Beverages,3,777.0
+49,C4894,Cola,Beverages,1,697.74
+50,C2808,Mouse,Electronics,4,1152.95
+51,C3470,Milk,Dairy,2,488.01
+52,C3781,Laptop,Electronics,3,1013.38
+53,C4462,Shampoo,Personal Care,3,1735.2
+54,C1154,Keyboard,Electronics,1,394.25
+55,C2545,Mouse,Electronics,1,1530.72
+56,C4093,Conditioner,Personal Care,3,1518.38
+57,C4820,Cola,Beverages,1,75.48
+58,C1304,Dip,Snacks,5,1398.55
+59,C2339,Dip,Snacks,5,304.25
+60,C1110,Milk,Dairy,5,1791.71
+61,C3553,Cola,Beverages,3,1863.1
+62,C3659,Mouse,Electronics,1,1356.27
+63,C2705,Laptop,Electronics,1,1815.25
+64,C2051,Chips,Snacks,5,1922.17
+65,C1620,Laptop,Electronics,3,601.45
+66,C1390,Butter,Dairy,4,611.56
+67,C3722,Shampoo,Personal Care,5,147.57
+68,C1142,Chips,Snacks,2,425.67
+69,C2001,Butter,Dairy,5,817.16
+70,C2572,Conditioner,Personal Care,3,973.98
+71,C2846,Dip,Snacks,2,390.04
+72,C4862,Eggs,Dairy,1,1953.48
+73,C2039,Laptop,Electronics,5,322.12
+74,C1586,Keyboard,Electronics,3,1403.7
+75,C2554,Mouse,Electronics,5,1412.07
+76,C4684,Dip,Snacks,3,710.24
+77,C4920,Chips,Snacks,4,131.37
+78,C4363,Chips,Snacks,5,341.36
+79,C1633,Bread,Bakery,3,207.52
+80,C3517,Mouse,Electronics,3,1917.48
+81,C4356,Keyboard,Electronics,2,254.66
+82,C2992,Butter,Dairy,1,247.13
+83,C3250,Shampoo,Personal Care,4,1528.21
+84,C4245,Keyboard,Electronics,2,104.15
+85,C4660,Keyboard,Electronics,1,1290.06
+86,C1974,Shampoo,Personal Care,5,1730.73
+87,C4347,Milk,Dairy,4,824.4
+88,C4682,Dip,Snacks,1,1926.9
+89,C3318,Conditioner,Personal Care,2,1489.0
+90,C4725,Dip,Snacks,3,1184.28
+91,C3072,Mouse,Electronics,2,793.53
+92,C3594,Laptop,Electronics,3,1974.08
+93,C2047,Shampoo,Personal Care,5,80.36
+94,C2078,Conditioner,Personal Care,4,1912.1
+95,C4359,Milk,Dairy,4,567.71
+96,C3075,Butter,Dairy,3,1226.79
+97,C2486,Bread,Bakery,4,1559.26
+98,C4133,Keyboard,Electronics,1,1390.33
+99,C1415,Keyboard,Electronics,2,1351.83
+100,C4318,Cola,Beverages,4,379.7
+101,C1647,Keyboard,Electronics,2,1780.25
+102,C2168,Conditioner,Personal Care,1,1938.4
+103,C1703,Cola,Beverages,4,1922.84
+104,C2136,Bread,Bakery,2,1561.6
+105,C2348,Conditioner,Personal Care,4,692.21
+106,C1026,Conditioner,Personal Care,3,687.57
+107,C4313,Conditioner,Personal Care,4,1797.45
+108,C1660,Chips,Snacks,4,148.74
+109,C3861,Shampoo,Personal Care,3,1194.71
+110,C2325,Dip,Snacks,3,1402.05
+111,C2703,Shampoo,Personal Care,1,1630.6
+112,C1571,Laptop,Electronics,3,1847.28
+113,C2074,Dip,Snacks,5,1004.86
+114,C2314,Conditioner,Personal Care,5,1388.99
+115,C2310,Laptop,Electronics,3,1109.81
+116,C3419,Laptop,Electronics,1,901.39
+117,C4859,Keyboard,Electronics,5,364.09
+118,C3427,Bread,Bakery,1,857.08
+119,C1597,Eggs,Dairy,5,1994.82
+120,C3204,Milk,Dairy,5,1917.59
+121,C1670,Dip,Snacks,2,1789.28
+122,C1299,Laptop,Electronics,1,65.49
+123,C1279,Milk,Dairy,2,1904.44
+124,C4781,Keyboard,Electronics,5,1405.35
+125,C4284,Bread,Bakery,2,547.46
+126,C3540,Cola,Beverages,1,1819.17
+127,C4705,Cola,Beverages,3,697.09
+128,C3727,Mouse,Electronics,5,1873.68
+129,C3168,Cola,Beverages,5,349.75
+130,C3920,Milk,Dairy,3,1665.68
+131,C4025,Eggs,Dairy,2,338.68
+132,C2192,Chips,Snacks,2,1304.37
+133,C2516,Shampoo,Personal Care,1,837.39
+134,C2020,Conditioner,Personal Care,3,640.09
+135,C3938,Butter,Dairy,4,988.9
+136,C3054,Bread,Bakery,2,1717.02
+137,C4629,Keyboard,Electronics,5,517.62
+138,C3901,Eggs,Dairy,5,1046.73
+139,C4326,Butter,Dairy,2,1799.42
+140,C3794,Chips,Snacks,3,826.82
+141,C3378,Conditioner,Personal Care,4,1019.34
+142,C1862,Chips,Snacks,5,1746.02
+143,C4467,Milk,Dairy,1,296.02
+144,C3994,Laptop,Electronics,3,725.42
+145,C1921,Laptop,Electronics,4,1393.53
+146,C2429,Conditioner,Personal Care,2,1296.32
+147,C3952,Shampoo,Personal Care,4,588.34
+148,C1699,Chips,Snacks,3,1952.29
+149,C3407,Cola,Beverages,4,1235.86
+150,C2513,Bread,Bakery,3,322.9
+151,C4811,Chips,Snacks,4,1217.25
+152,C4173,Conditioner,Personal Care,5,734.18
+153,C2431,Chips,Snacks,5,549.94
+154,C1877,Eggs,Dairy,1,617.73
+155,C2734,Cola,Beverages,2,994.54
+156,C3006,Laptop,Electronics,4,730.01
+157,C2997,Eggs,Dairy,4,1633.07
+158,C3088,Laptop,Electronics,2,1512.84
+159,C2137,Conditioner,Personal Care,2,1290.6
+160,C3520,Chips,Snacks,5,658.13
+161,C3464,Shampoo,Personal Care,4,1548.34
+162,C4117,Shampoo,Personal Care,1,444.96
+163,C2688,Keyboard,Electronics,4,747.37
+164,C2508,Shampoo,Personal Care,1,161.63
+165,C2500,Conditioner,Personal Care,5,676.41
+166,C4140,Eggs,Dairy,2,881.72
+167,C1700,Chips,Snacks,2,1322.42
+168,C2540,Conditioner,Personal Care,2,73.73
+169,C4458,Mouse,Electronics,5,1817.69
+170,C2635,Dip,Snacks,4,1204.14
+171,C3354,Conditioner,Personal Care,4,1641.38
+172,C2519,Bread,Bakery,4,501.17
+173,C2391,Shampoo,Personal Care,5,589.79
+174,C1331,Eggs,Dairy,1,1458.64
+175,C1561,Cola,Beverages,5,856.91
+176,C4845,Bread,Bakery,5,1293.99
+177,C3623,Bread,Bakery,1,1156.14
+178,C3949,Chips,Snacks,3,1496.66
+179,C2091,Eggs,Dairy,4,1387.36
+180,C2698,Laptop,Electronics,1,491.24
+181,C1651,Conditioner,Personal Care,4,1707.79
+182,C3445,Conditioner,Personal Care,5,922.56
+183,C3732,Laptop,Electronics,2,1745.8
+184,C1804,Cola,Beverages,5,601.95
+185,C2859,Cola,Beverages,4,1033.59
+186,C2491,Laptop,Electronics,4,1885.31
+187,C2347,Cola,Beverages,1,1648.04
+188,C4288,Laptop,Electronics,3,1293.09
+189,C2522,Keyboard,Electronics,2,743.24
+190,C4087,Conditioner,Personal Care,2,615.11
+191,C2625,Keyboard,Electronics,4,1884.6
+192,C1787,Cola,Beverages,3,1824.48
+193,C1322,Mouse,Electronics,1,1360.21
+194,C1615,Shampoo,Personal Care,2,1093.68
+195,C3903,Bread,Bakery,5,299.8
+196,C3543,Eggs,Dairy,2,1552.63
+197,C2546,Bread,Bakery,4,1776.78
+198,C1482,Milk,Dairy,3,1450.31
+199,C2247,Keyboard,Electronics,4,943.4
+200,C3361,Keyboard,Electronics,1,798.87
+201,C4215,Mouse,Electronics,5,1365.47
+202,C3891,Chips,Snacks,2,1526.93
+203,C1133,Conditioner,Personal Care,4,1161.1
+204,C4145,Shampoo,Personal Care,3,1153.13
+205,C4102,Conditioner,Personal Care,4,1754.64
+206,C1037,Conditioner,Personal Care,1,90.65
+207,C2086,Cola,Beverages,1,1083.14
+208,C1207,Laptop,Electronics,4,360.99
+209,C3349,Eggs,Dairy,4,287.94
+210,C3974,Conditioner,Personal Care,5,1048.62
+211,C1036,Shampoo,Personal Care,3,1509.65
+212,C3743,Shampoo,Personal Care,4,937.17
+213,C1243,Chips,Snacks,1,761.69
+214,C3159,Milk,Dairy,3,1140.27
+215,C3802,Cola,Beverages,4,1360.35
+216,C4210,Keyboard,Electronics,5,63.89
+217,C4041,Mouse,Electronics,5,1986.25
+218,C3808,Milk,Dairy,5,1712.34
+219,C2878,Eggs,Dairy,3,776.84
+220,C3938,Cola,Beverages,4,1864.01
+221,C2784,Cola,Beverages,1,400.91
+222,C3465,Butter,Dairy,3,650.84
+223,C3171,Shampoo,Personal Care,5,122.08
+224,C2778,Conditioner,Personal Care,3,1976.85
+225,C4380,Dip,Snacks,2,892.81
+226,C4920,Conditioner,Personal Care,1,848.07
+227,C1292,Chips,Snacks,3,155.3
+228,C4767,Chips,Snacks,1,710.61
+229,C3408,Bread,Bakery,1,1937.18
+230,C1907,Bread,Bakery,1,221.74
+231,C1525,Keyboard,Electronics,3,1493.21
+232,C4206,Conditioner,Personal Care,5,639.13
+233,C1216,Mouse,Electronics,3,1014.03
+234,C1091,Cola,Beverages,2,1605.19
+235,C1446,Chips,Snacks,5,1449.59
+236,C3418,Shampoo,Personal Care,2,457.55
+237,C2306,Eggs,Dairy,4,1028.98
+238,C3443,Conditioner,Personal Care,5,406.43
+239,C2967,Eggs,Dairy,1,1739.31
+240,C1517,Laptop,Electronics,1,1951.25
+241,C3544,Eggs,Dairy,3,537.02
+242,C3852,Conditioner,Personal Care,2,94.3
+243,C2073,Conditioner,Personal Care,2,1234.75
+244,C3142,Chips,Snacks,2,1502.92
+245,C2254,Eggs,Dairy,2,1902.46
+246,C1806,Bread,Bakery,2,280.37
+247,C4050,Cola,Beverages,3,334.33
+248,C1723,Laptop,Electronics,2,1470.04
+249,C1838,Shampoo,Personal Care,3,1251.8
+250,C3166,Keyboard,Electronics,4,1192.62
+251,C2422,Shampoo,Personal Care,2,1298.42
+252,C2591,Keyboard,Electronics,5,346.84
+253,C3687,Chips,Snacks,2,248.32
+254,C1003,Laptop,Electronics,5,1096.07
+255,C3201,Dip,Snacks,1,1395.3
+256,C4581,Butter,Dairy,1,1642.92
+257,C4665,Conditioner,Personal Care,1,1040.69
+258,C2694,Keyboard,Electronics,2,61.37
+259,C2189,Conditioner,Personal Care,5,1970.44
+260,C1661,Bread,Bakery,1,339.81
+261,C1849,Conditioner,Personal Care,2,1064.9
+262,C4016,Eggs,Dairy,3,937.18
+263,C3963,Chips,Snacks,4,1900.13
+264,C3743,Mouse,Electronics,4,420.22
+265,C2089,Shampoo,Personal Care,2,322.16
+266,C4752,Bread,Bakery,5,636.12
+267,C4995,Eggs,Dairy,5,659.72
+268,C2017,Conditioner,Personal Care,1,1156.29
+269,C3206,Keyboard,Electronics,3,199.99
+270,C4757,Milk,Dairy,5,1747.6
+271,C4054,Laptop,Electronics,1,192.38
+272,C1943,Mouse,Electronics,3,1030.85
+273,C4373,Conditioner,Personal Care,4,1597.12
+274,C3832,Butter,Dairy,5,134.86
+275,C3668,Chips,Snacks,1,136.39
+276,C3369,Bread,Bakery,4,461.57
+277,C2758,Chips,Snacks,1,1196.34
+278,C4196,Dip,Snacks,1,1312.51
+279,C1962,Eggs,Dairy,4,643.59
+280,C2436,Keyboard,Electronics,5,1370.26
+281,C3858,Shampoo,Personal Care,1,1506.09
+282,C1776,Keyboard,Electronics,4,737.0
+283,C2420,Shampoo,Personal Care,2,1043.22
+284,C1780,Conditioner,Personal Care,2,1438.71
+285,C2980,Dip,Snacks,3,503.65
+286,C4014,Keyboard,Electronics,5,1382.12
+287,C3102,Butter,Dairy,4,595.05
+288,C3734,Cola,Beverages,2,114.83
+289,C4989,Conditioner,Personal Care,1,1590.14
+290,C3854,Mouse,Electronics,4,1852.8
+291,C2117,Shampoo,Personal Care,2,58.94
+292,C2124,Bread,Bakery,1,1250.77
+293,C4239,Conditioner,Personal Care,4,1379.1
+294,C3414,Milk,Dairy,2,1283.04
+295,C3612,Dip,Snacks,3,1614.84
+296,C4907,Eggs,Dairy,3,745.37
+297,C4981,Chips,Snacks,1,1610.89
+298,C2642,Mouse,Electronics,3,980.28
+299,C3875,Chips,Snacks,5,1046.19
+300,C2932,Dip,Snacks,1,861.02
+301,C1866,Laptop,Electronics,1,1461.56
+302,C3154,Mouse,Electronics,2,901.78
+303,C4843,Dip,Snacks,1,1687.48
+304,C2896,Chips,Snacks,3,1922.03
+305,C2790,Bread,Bakery,1,1920.09
+306,C2310,Shampoo,Personal Care,1,1127.24
+307,C1701,Conditioner,Personal Care,5,1519.92
+308,C2052,Butter,Dairy,5,506.9
+309,C2523,Shampoo,Personal Care,1,1560.28
+310,C3636,Conditioner,Personal Care,5,669.8
+311,C2275,Conditioner,Personal Care,5,1217.02
+312,C2875,Bread,Bakery,5,1269.42
+313,C2107,Shampoo,Personal Care,4,1309.51
+314,C3733,Keyboard,Electronics,1,65.21
+315,C4680,Chips,Snacks,3,729.89
+316,C3165,Conditioner,Personal Care,3,633.64
+317,C4533,Mouse,Electronics,1,604.4
+318,C4342,Mouse,Electronics,3,582.36
+319,C3649,Mouse,Electronics,1,218.04
+320,C3007,Conditioner,Personal Care,5,1063.82
+321,C1113,Conditioner,Personal Care,4,1238.47
+322,C4312,Eggs,Dairy,3,858.03
+323,C2816,Butter,Dairy,5,1564.52
+324,C4877,Laptop,Electronics,3,1654.19
+325,C4297,Dip,Snacks,4,1083.41
+326,C3735,Laptop,Electronics,1,1230.97
+327,C1220,Keyboard,Electronics,1,973.25
+328,C4563,Eggs,Dairy,4,1406.81
+329,C4696,Milk,Dairy,4,934.79
+330,C4209,Chips,Snacks,2,827.35
+331,C2904,Bread,Bakery,4,854.31
+332,C1459,Cola,Beverages,4,892.5
+333,C3879,Laptop,Electronics,1,720.9
+334,C1790,Mouse,Electronics,2,435.87
+335,C4801,Butter,Dairy,4,758.82
+336,C3785,Keyboard,Electronics,2,515.21
+337,C2425,Conditioner,Personal Care,4,304.2
+338,C1948,Laptop,Electronics,3,1556.97
+339,C1636,Milk,Dairy,4,694.6
+340,C2650,Chips,Snacks,5,1447.47
+341,C1537,Dip,Snacks,5,1940.74
+342,C1598,Shampoo,Personal Care,3,303.85
+343,C1008,Bread,Bakery,4,1863.45
+344,C3985,Shampoo,Personal Care,1,1315.93
+345,C3887,Dip,Snacks,1,1276.63
+346,C2366,Laptop,Electronics,1,1016.24
+347,C1843,Cola,Beverages,4,97.89
+348,C2832,Conditioner,Personal Care,4,1035.55
+349,C3970,Laptop,Electronics,1,1134.78
+350,C1074,Eggs,Dairy,2,1869.11
+351,C1159,Bread,Bakery,1,115.49
+352,C3398,Milk,Dairy,5,1120.52
+353,C4280,Keyboard,Electronics,1,349.11
+354,C4844,Mouse,Electronics,3,630.3
+355,C1731,Bread,Bakery,4,824.86
+356,C1222,Butter,Dairy,4,206.72
+357,C4214,Bread,Bakery,1,752.66
+358,C2465,Cola,Beverages,4,1764.26
+359,C1491,Keyboard,Electronics,4,412.59
+360,C3901,Laptop,Electronics,3,932.76
+361,C3288,Mouse,Electronics,1,849.81
+362,C4509,Conditioner,Personal Care,1,1885.92
+363,C2027,Laptop,Electronics,4,1253.79
+364,C1463,Bread,Bakery,2,1096.61
+365,C2762,Chips,Snacks,4,1388.11
+366,C1505,Cola,Beverages,5,1818.96
+367,C2339,Milk,Dairy,3,1227.55
+368,C3565,Butter,Dairy,3,1798.04
+369,C3700,Shampoo,Personal Care,3,494.21
+370,C2981,Bread,Bakery,5,526.22
+371,C4573,Eggs,Dairy,2,1973.6
+372,C4509,Milk,Dairy,3,128.32
+373,C4073,Bread,Bakery,2,876.85
+374,C1326,Shampoo,Personal Care,5,1901.43
+375,C2017,Chips,Snacks,5,727.46
+376,C3540,Bread,Bakery,4,1909.29
+377,C3343,Eggs,Dairy,5,553.55
+378,C4160,Mouse,Electronics,2,1912.75
+379,C1851,Chips,Snacks,1,1094.52
+380,C4349,Bread,Bakery,5,995.86
+381,C2213,Laptop,Electronics,3,1179.54
+382,C1901,Milk,Dairy,4,1656.64
+383,C2000,Cola,Beverages,3,343.53
+384,C1105,Milk,Dairy,4,999.22
+385,C3988,Butter,Dairy,5,833.83
+386,C2153,Butter,Dairy,1,396.59
+387,C3171,Milk,Dairy,1,93.64
+388,C3547,Mouse,Electronics,2,184.77
+389,C2474,Laptop,Electronics,3,1287.66
+390,C3757,Eggs,Dairy,5,1869.81
+391,C4337,Butter,Dairy,2,174.86
+392,C4648,Keyboard,Electronics,1,337.41
+393,C2015,Conditioner,Personal Care,1,978.73
+394,C4997,Keyboard,Electronics,5,187.76
+395,C4689,Shampoo,Personal Care,5,1584.57
+396,C2593,Laptop,Electronics,2,184.57
+397,C3216,Keyboard,Electronics,2,83.89
+398,C3750,Dip,Snacks,2,274.3
+399,C2028,Shampoo,Personal Care,5,1932.52
+400,C1294,Cola,Beverages,4,128.31
+401,C1371,Butter,Dairy,2,239.14
+402,C4397,Dip,Snacks,2,429.69
+403,C4755,Shampoo,Personal Care,2,1337.17
+404,C2830,Mouse,Electronics,5,1333.15
+405,C2333,Bread,Bakery,2,1084.07
+406,C3882,Keyboard,Electronics,3,876.08
+407,C2971,Laptop,Electronics,2,222.18
+408,C4929,Chips,Snacks,2,1018.64
+409,C3866,Chips,Snacks,2,786.64
+410,C1986,Butter,Dairy,4,1334.55
+411,C1893,Conditioner,Personal Care,5,1331.88
+412,C3776,Cola,Beverages,3,973.78
+413,C3255,Milk,Dairy,2,900.06
+414,C4927,Shampoo,Personal Care,3,1179.15
+415,C4578,Conditioner,Personal Care,1,81.44
+416,C2684,Chips,Snacks,3,101.14
+417,C4923,Conditioner,Personal Care,4,1311.09
+418,C2063,Milk,Dairy,2,1892.29
+419,C3842,Shampoo,Personal Care,3,1177.29
+420,C4170,Bread,Bakery,5,1057.69
+421,C1793,Butter,Dairy,3,1066.04
+422,C2232,Cola,Beverages,5,953.52
+423,C3074,Bread,Bakery,1,1036.91
+424,C1812,Shampoo,Personal Care,2,1008.45
+425,C1057,Laptop,Electronics,4,1744.84
+426,C4067,Dip,Snacks,1,915.89
+427,C4622,Conditioner,Personal Care,2,228.99
+428,C1474,Dip,Snacks,3,1974.05
+429,C1893,Conditioner,Personal Care,2,1445.35
+430,C1446,Eggs,Dairy,5,212.64
+431,C1078,Mouse,Electronics,2,1971.1
+432,C4166,Dip,Snacks,1,849.61
+433,C2587,Keyboard,Electronics,3,708.29
+434,C4248,Conditioner,Personal Care,2,764.52
+435,C2403,Bread,Bakery,3,1985.09
+436,C2214,Chips,Snacks,5,105.77
+437,C3394,Eggs,Dairy,2,1423.41
+438,C1889,Dip,Snacks,3,376.4
+439,C4952,Conditioner,Personal Care,2,1941.89
+440,C4307,Dip,Snacks,4,1091.06
+441,C3183,Cola,Beverages,2,769.66
+442,C2181,Chips,Snacks,5,1513.5
+443,C5000,Eggs,Dairy,1,467.1
+444,C1503,Laptop,Electronics,1,1028.36
+445,C3057,Laptop,Electronics,2,1136.2
+446,C3836,Keyboard,Electronics,4,1336.98
+447,C1425,Eggs,Dairy,1,190.89
+448,C2081,Shampoo,Personal Care,2,1095.4
+449,C1737,Dip,Snacks,2,1074.06
+450,C2403,Dip,Snacks,1,1610.67
+451,C1554,Butter,Dairy,2,53.86
+452,C1037,Milk,Dairy,5,1882.81
+453,C3973,Laptop,Electronics,5,1482.55
+454,C4554,Conditioner,Personal Care,3,1348.16
+455,C1116,Mouse,Electronics,1,766.75
+456,C4340,Milk,Dairy,4,983.33
+457,C3819,Mouse,Electronics,4,1143.93
+458,C2255,Conditioner,Personal Care,1,664.63
+459,C4374,Butter,Dairy,5,900.37
+460,C3631,Shampoo,Personal Care,5,1156.12
+461,C2082,Shampoo,Personal Care,2,996.31
+462,C1270,Cola,Beverages,5,676.44
+463,C3443,Butter,Dairy,4,913.04
+464,C1006,Bread,Bakery,2,817.01
+465,C4137,Bread,Bakery,3,462.89
+466,C2543,Mouse,Electronics,5,709.85
+467,C1637,Chips,Snacks,2,1853.65
+468,C2797,Shampoo,Personal Care,2,374.86
+469,C2223,Milk,Dairy,5,1105.59
+470,C1858,Dip,Snacks,4,588.59
+471,C4843,Butter,Dairy,5,1578.6
+472,C2379,Bread,Bakery,4,171.37
+473,C2034,Conditioner,Personal Care,5,1788.45
+474,C3190,Shampoo,Personal Care,1,1822.06
+475,C4149,Keyboard,Electronics,2,1335.84
+476,C2309,Conditioner,Personal Care,1,1530.8
+477,C3794,Butter,Dairy,3,1079.1
+478,C4192,Chips,Snacks,1,861.32
+479,C3827,Eggs,Dairy,4,1016.08
+480,C1860,Mouse,Electronics,4,519.0
+481,C2979,Keyboard,Electronics,5,103.71
+482,C2808,Cola,Beverages,3,151.69
+483,C2905,Milk,Dairy,2,858.52
+484,C1171,Cola,Beverages,2,777.0
+485,C2379,Dip,Snacks,2,113.24
+486,C4540,Eggs,Dairy,4,1629.45
+487,C3185,Conditioner,Personal Care,3,543.68
+488,C2047,Conditioner,Personal Care,5,480.96
+489,C3619,Laptop,Electronics,4,435.83
+490,C1619,Conditioner,Personal Care,4,1268.78
+491,C3497,Laptop,Electronics,4,925.69
+492,C3538,Eggs,Dairy,5,1259.22
+493,C2517,Conditioner,Personal Care,1,1207.68
+494,C1796,Dip,Snacks,2,162.01
+495,C3020,Butter,Dairy,2,1470.44
+496,C3195,Cola,Beverages,2,190.75
+497,C4338,Chips,Snacks,5,1288.07
+498,C1571,Mouse,Electronics,3,558.32
+499,C1599,Cola,Beverages,1,1650.51
+500,C4253,Chips,Snacks,1,318.85
+501,C1881,Laptop,Electronics,1,1135.49
+501,C1881,Keyboard,Electronics,2,737.0
+501,C1881,Mouse,Electronics,2,1087.39
+502,C3012,Shampoo,Personal Care,1,1153.13
+502,C3012,Conditioner,Personal Care,2,1161.1
+502,C3012,Milk,Dairy,1,1120.52
+503,C1780,Laptop,Electronics,1,1135.49
+503,C1780,Keyboard,Electronics,3,737.0
+503,C1780,Mouse,Electronics,1,1087.39
+504,C4233,Bread,Bakery,1,866.97
+504,C4233,Milk,Dairy,2,1120.52
+504,C4233,Butter,Dairy,1,906.7
+505,C2974,Laptop,Electronics,1,1135.49
+505,C2974,Mouse,Electronics,1,1087.39
+505,C2974,Keyboard,Electronics,2,737.0
+506,C4279,Shampoo,Personal Care,1,1153.13
+506,C4279,Conditioner,Personal Care,1,1161.1
+506,C4279,Butter,Dairy,2,906.7
+507,C1173,Laptop,Electronics,1,1135.49
+507,C1173,Keyboard,Electronics,1,737.0
+507,C1173,Mouse,Electronics,2,1087.39
+508,C1626,Shampoo,Personal Care,3,1153.13
+508,C1626,Conditioner,Personal Care,1,1161.1
+508,C1626,Chips,Snacks,1,1070.36
+509,C3315,Shampoo,Personal Care,2,1153.13
+509,C3315,Conditioner,Personal Care,2,1161.1
+509,C3315,Bread,Bakery,2,866.97
+510,C2393,Shampoo,Personal Care,2,1153.13
+510,C2393,Conditioner,Personal Care,2,1161.1
+510,C2393,Bread,Bakery,1,866.97
+511,C2357,Shampoo,Personal Care,3,1153.13
+511,C2357,Conditioner,Personal Care,2,1161.1
+511,C2357,Chips,Snacks,3,1070.36
+512,C5552,Milk,Dairy,1,1120.52
+512,C5552,Bread,Bakery,2,866.97
+512,C5552,Eggs,Dairy,1,1022.53
+513,C2189,Bread,Bakery,1,866.97
+513,C2189,Milk,Dairy,1,1120.52
+513,C2189,Butter,Dairy,3,906.7
+514,C2746,Milk,Dairy,1,1120.52
+514,C2746,Bread,Bakery,2,866.97
+514,C2746,Eggs,Dairy,1,1022.53
+515,C4479,Chips,Snacks,1,1070.36
+515,C4479,Cola,Beverages,2,816.95
+515,C4479,Dip,Snacks,2,1078.74
+516,C2459,Chips,Snacks,2,1070.36
+516,C2459,Cola,Beverages,2,816.95
+516,C2459,Dip,Snacks,1,1078.74
+517,C4402,Milk,Dairy,1,1120.52
+517,C4402,Bread,Bakery,1,866.97
+517,C4402,Eggs,Dairy,3,1022.53
+518,C3991,Bread,Bakery,1,866.97
+518,C3991,Milk,Dairy,3,1120.52
+518,C3991,Butter,Dairy,2,906.7
+519,C4013,Laptop,Electronics,1,1135.49
+519,C4013,Keyboard,Electronics,1,737.0
+519,C4013,Mouse,Electronics,2,1087.39
+520,C5227,Shampoo,Personal Care,2,1153.13
+520,C5227,Conditioner,Personal Care,1,1161.1
+520,C5227,Butter,Dairy,1,906.7
+521,C5214,Milk,Dairy,1,1120.52
+521,C5214,Bread,Bakery,2,866.97
+521,C5214,Eggs,Dairy,3,1022.53
+522,C2125,Bread,Bakery,3,866.97
+522,C2125,Milk,Dairy,1,1120.52
+522,C2125,Butter,Dairy,1,906.7
+523,C3616,Chips,Snacks,1,1070.36
+523,C3616,Cola,Beverages,2,816.95
+523,C3616,Dip,Snacks,2,1078.74
+524,C3404,Laptop,Electronics,1,1135.49
+524,C3404,Mouse,Electronics,1,1087.39
+524,C3404,Keyboard,Electronics,3,737.0
+525,C4113,Chips,Snacks,3,1070.36
+525,C4113,Cola,Beverages,2,816.95
+525,C4113,Dip,Snacks,2,1078.74
+526,C3494,Milk,Dairy,2,1120.52
+526,C3494,Bread,Bakery,1,866.97
+526,C3494,Eggs,Dairy,3,1022.53
+527,C5420,Laptop,Electronics,3,1135.49
+527,C5420,Mouse,Electronics,1,1087.39
+527,C5420,Keyboard,Electronics,2,737.0
+528,C2701,Shampoo,Personal Care,3,1153.13
+528,C2701,Conditioner,Personal Care,2,1161.1
+528,C2701,Bread,Bakery,1,866.97
+529,C4412,Laptop,Electronics,1,1135.49
+529,C4412,Mouse,Electronics,1,1087.39
+529,C4412,Keyboard,Electronics,2,737.0
+530,C3328,Shampoo,Personal Care,1,1153.13
+530,C3328,Conditioner,Personal Care,1,1161.1
+530,C3328,Mouse,Electronics,3,1087.39
+531,C2619,Shampoo,Personal Care,1,1153.13
+531,C2619,Conditioner,Personal Care,2,1161.1
+531,C2619,Keyboard,Electronics,1,737.0
+532,C1595,Laptop,Electronics,2,1135.49
+532,C1595,Keyboard,Electronics,2,737.0
+532,C1595,Mouse,Electronics,3,1087.39
+533,C5949,Shampoo,Personal Care,1,1153.13
+533,C5949,Conditioner,Personal Care,2,1161.1
+533,C5949,Cola,Beverages,1,816.95
+534,C2378,Laptop,Electronics,2,1135.49
+534,C2378,Keyboard,Electronics,3,737.0
+534,C2378,Mouse,Electronics,2,1087.39
+535,C1950,Chips,Snacks,1,1070.36
+535,C1950,Cola,Beverages,3,816.95
+535,C1950,Dip,Snacks,1,1078.74
+536,C3424,Milk,Dairy,1,1120.52
+536,C3424,Bread,Bakery,2,866.97
+536,C3424,Eggs,Dairy,1,1022.53
+537,C3646,Bread,Bakery,2,866.97
+537,C3646,Milk,Dairy,3,1120.52
+537,C3646,Butter,Dairy,2,906.7
+538,C4937,Milk,Dairy,1,1120.52
+538,C4937,Bread,Bakery,1,866.97
+538,C4937,Eggs,Dairy,1,1022.53
+539,C4229,Milk,Dairy,1,1120.52
+539,C4229,Bread,Bakery,2,866.97
+539,C4229,Eggs,Dairy,1,1022.53
+540,C5914,Shampoo,Personal Care,2,1153.13
+540,C5914,Conditioner,Personal Care,2,1161.1
+540,C5914,Dip,Snacks,1,1078.74
+541,C5291,Bread,Bakery,1,866.97
+541,C5291,Milk,Dairy,1,1120.52
+541,C5291,Butter,Dairy,1,906.7
+542,C4145,Milk,Dairy,3,1120.52
+542,C4145,Bread,Bakery,3,866.97
+542,C4145,Eggs,Dairy,2,1022.53
+543,C5003,Chips,Snacks,1,1070.36
+543,C5003,Cola,Beverages,2,816.95
+543,C5003,Dip,Snacks,1,1078.74
+544,C5001,Laptop,Electronics,2,1135.49
+544,C5001,Keyboard,Electronics,2,737.0
+544,C5001,Mouse,Electronics,2,1087.39
+545,C2139,Milk,Dairy,1,1120.52
+545,C2139,Bread,Bakery,2,866.97
+545,C2139,Eggs,Dairy,2,1022.53
+546,C5389,Laptop,Electronics,3,1135.49
+546,C5389,Mouse,Electronics,2,1087.39
+546,C5389,Keyboard,Electronics,1,737.0
+547,C3162,Shampoo,Personal Care,3,1153.13
+547,C3162,Conditioner,Personal Care,2,1161.1
+547,C3162,Mouse,Electronics,1,1087.39
+548,C4360,Shampoo,Personal Care,2,1153.13
+548,C4360,Conditioner,Personal Care,1,1161.1
+548,C4360,Cola,Beverages,1,816.95
+549,C1795,Milk,Dairy,1,1120.52
+549,C1795,Bread,Bakery,1,866.97
+549,C1795,Eggs,Dairy,2,1022.53
+550,C2056,Laptop,Electronics,1,1135.49
+550,C2056,Mouse,Electronics,1,1087.39
+550,C2056,Keyboard,Electronics,1,737.0
+551,C1099,Shampoo,Personal Care,1,1153.13
+551,C1099,Conditioner,Personal Care,2,1161.1
+551,C1099,Cola,Beverages,1,816.95
+552,C4106,Milk,Dairy,2,1120.52
+552,C4106,Bread,Bakery,2,866.97
+552,C4106,Eggs,Dairy,2,1022.53
+553,C2585,Shampoo,Personal Care,2,1153.13
+553,C2585,Conditioner,Personal Care,3,1161.1
+553,C2585,Mouse,Electronics,3,1087.39
+554,C3050,Milk,Dairy,1,1120.52
+554,C3050,Bread,Bakery,1,866.97
+554,C3050,Eggs,Dairy,1,1022.53
+555,C2041,Chips,Snacks,2,1070.36
+555,C2041,Cola,Beverages,2,816.95
+555,C2041,Dip,Snacks,1,1078.74
+556,C5553,Shampoo,Personal Care,2,1153.13
+556,C5553,Conditioner,Personal Care,1,1161.1
+556,C5553,Butter,Dairy,2,906.7
+557,C4998,Bread,Bakery,1,866.97
+557,C4998,Milk,Dairy,1,1120.52
+557,C4998,Butter,Dairy,1,906.7
+558,C2664,Laptop,Electronics,2,1135.49
+558,C2664,Mouse,Electronics,2,1087.39
+558,C2664,Keyboard,Electronics,2,737.0
+559,C2012,Laptop,Electronics,3,1135.49
+559,C2012,Mouse,Electronics,1,1087.39
+559,C2012,Keyboard,Electronics,1,737.0
+560,C1034,Chips,Snacks,1,1070.36
+560,C1034,Cola,Beverages,3,816.95
+560,C1034,Dip,Snacks,1,1078.74
+561,C3449,Milk,Dairy,1,1120.52
+561,C3449,Bread,Bakery,2,866.97
+561,C3449,Eggs,Dairy,2,1022.53
+562,C2117,Bread,Bakery,3,866.97
+562,C2117,Milk,Dairy,1,1120.52
+562,C2117,Butter,Dairy,3,906.7
+563,C5983,Chips,Snacks,1,1070.36
+563,C5983,Cola,Beverages,2,816.95
+563,C5983,Dip,Snacks,2,1078.74
+564,C2090,Bread,Bakery,2,866.97
+564,C2090,Milk,Dairy,2,1120.52
+564,C2090,Butter,Dairy,1,906.7
+565,C4194,Laptop,Electronics,1,1135.49
+565,C4194,Keyboard,Electronics,3,737.0
+565,C4194,Mouse,Electronics,1,1087.39
+566,C3197,Milk,Dairy,2,1120.52
+566,C3197,Bread,Bakery,2,866.97
+566,C3197,Eggs,Dairy,2,1022.53
+567,C5204,Milk,Dairy,2,1120.52
+567,C5204,Bread,Bakery,2,866.97
+567,C5204,Eggs,Dairy,1,1022.53
+568,C2174,Laptop,Electronics,2,1135.49
+568,C2174,Mouse,Electronics,2,1087.39
+568,C2174,Keyboard,Electronics,1,737.0
+569,C5837,Laptop,Electronics,2,1135.49
+569,C5837,Mouse,Electronics,2,1087.39
+569,C5837,Keyboard,Electronics,1,737.0
+570,C5284,Shampoo,Personal Care,2,1153.13
+570,C5284,Conditioner,Personal Care,2,1161.1
+570,C5284,Chips,Snacks,1,1070.36
+571,C4004,Chips,Snacks,3,1070.36
+571,C4004,Cola,Beverages,1,816.95
+571,C4004,Dip,Snacks,2,1078.74
+572,C5199,Shampoo,Personal Care,2,1153.13
+572,C5199,Conditioner,Personal Care,3,1161.1
+572,C5199,Cola,Beverages,1,816.95
+573,C2616,Milk,Dairy,2,1120.52
+573,C2616,Bread,Bakery,1,866.97
+573,C2616,Eggs,Dairy,2,1022.53
+574,C3174,Laptop,Electronics,1,1135.49
+574,C3174,Keyboard,Electronics,1,737.0
+574,C3174,Mouse,Electronics,2,1087.39
+575,C3582,Milk,Dairy,1,1120.52
+575,C3582,Bread,Bakery,1,866.97
+575,C3582,Eggs,Dairy,1,1022.53
+576,C5258,Laptop,Electronics,1,1135.49
+576,C5258,Keyboard,Electronics,1,737.0
+576,C5258,Mouse,Electronics,2,1087.39
+577,C2544,Chips,Snacks,2,1070.36
+577,C2544,Cola,Beverages,1,816.95
+577,C2544,Dip,Snacks,1,1078.74
+578,C5478,Bread,Bakery,2,866.97
+578,C5478,Milk,Dairy,1,1120.52
+578,C5478,Butter,Dairy,2,906.7
+579,C4814,Shampoo,Personal Care,1,1153.13
+579,C4814,Conditioner,Personal Care,1,1161.1
+579,C4814,Laptop,Electronics,1,1135.49
+580,C1876,Laptop,Electronics,1,1135.49
+580,C1876,Mouse,Electronics,2,1087.39
+580,C1876,Keyboard,Electronics,1,737.0
+581,C2228,Bread,Bakery,1,866.97
+581,C2228,Milk,Dairy,3,1120.52
+581,C2228,Butter,Dairy,2,906.7
+582,C5049,Laptop,Electronics,2,1135.49
+582,C5049,Mouse,Electronics,3,1087.39
+582,C5049,Keyboard,Electronics,1,737.0
+583,C5901,Milk,Dairy,2,1120.52
+583,C5901,Bread,Bakery,1,866.97
+583,C5901,Eggs,Dairy,3,1022.53
+584,C3444,Bread,Bakery,2,866.97
+584,C3444,Milk,Dairy,2,1120.52
+584,C3444,Butter,Dairy,1,906.7
+585,C5084,Chips,Snacks,2,1070.36
+585,C5084,Cola,Beverages,1,816.95
+585,C5084,Dip,Snacks,1,1078.74
+586,C4516,Chips,Snacks,2,1070.36
+586,C4516,Cola,Beverages,3,816.95
+586,C4516,Dip,Snacks,2,1078.74
+587,C1277,Chips,Snacks,2,1070.36
+587,C1277,Cola,Beverages,1,816.95
+587,C1277,Dip,Snacks,2,1078.74
+588,C5533,Laptop,Electronics,1,1135.49
+588,C5533,Mouse,Electronics,1,1087.39
+588,C5533,Keyboard,Electronics,1,737.0
+589,C5609,Laptop,Electronics,1,1135.49
+589,C5609,Mouse,Electronics,2,1087.39
+589,C5609,Keyboard,Electronics,3,737.0
+590,C1208,Milk,Dairy,1,1120.52
+590,C1208,Bread,Bakery,1,866.97
+590,C1208,Eggs,Dairy,1,1022.53
+591,C3515,Laptop,Electronics,1,1135.49
+591,C3515,Mouse,Electronics,1,1087.39
+591,C3515,Keyboard,Electronics,1,737.0
+592,C2143,Bread,Bakery,1,866.97
+592,C2143,Milk,Dairy,3,1120.52
+592,C2143,Butter,Dairy,2,906.7
+593,C5921,Milk,Dairy,2,1120.52
+593,C5921,Bread,Bakery,1,866.97
+593,C5921,Eggs,Dairy,1,1022.53
+594,C3373,Chips,Snacks,1,1070.36
+594,C3373,Cola,Beverages,1,816.95
+594,C3373,Dip,Snacks,1,1078.74
+595,C5208,Shampoo,Personal Care,1,1153.13
+595,C5208,Conditioner,Personal Care,1,1161.1
+595,C5208,Dip,Snacks,2,1078.74
+596,C3083,Chips,Snacks,1,1070.36
+596,C3083,Cola,Beverages,1,816.95
+596,C3083,Dip,Snacks,3,1078.74
+597,C3068,Shampoo,Personal Care,2,1153.13
+597,C3068,Conditioner,Personal Care,2,1161.1
+597,C3068,Milk,Dairy,3,1120.52
+598,C4744,Bread,Bakery,3,866.97
+598,C4744,Milk,Dairy,2,1120.52
+598,C4744,Butter,Dairy,1,906.7
+599,C3061,Laptop,Electronics,1,1135.49
+599,C3061,Keyboard,Electronics,2,737.0
+599,C3061,Mouse,Electronics,3,1087.39
+600,C3254,Bread,Bakery,1,866.97
+600,C3254,Milk,Dairy,1,1120.52
+600,C3254,Butter,Dairy,3,906.7
+601,C1074,Shampoo,Personal Care,2,1153.13
+601,C1074,Conditioner,Personal Care,3,1161.1
+601,C1074,Bread,Bakery,2,866.97
+602,C5139,Milk,Dairy,3,1120.52
+602,C5139,Bread,Bakery,3,866.97
+602,C5139,Eggs,Dairy,1,1022.53
+603,C5094,Chips,Snacks,1,1070.36
+603,C5094,Cola,Beverages,2,816.95
+603,C5094,Dip,Snacks,1,1078.74
+604,C5127,Shampoo,Personal Care,1,1153.13
+604,C5127,Conditioner,Personal Care,1,1161.1
+604,C5127,Dip,Snacks,3,1078.74
+605,C5112,Laptop,Electronics,1,1135.49
+605,C5112,Mouse,Electronics,2,1087.39
+605,C5112,Keyboard,Electronics,2,737.0
+606,C5183,Milk,Dairy,1,1120.52
+606,C5183,Bread,Bakery,1,866.97
+606,C5183,Eggs,Dairy,1,1022.53
+607,C4752,Milk,Dairy,2,1120.52
+607,C4752,Bread,Bakery,1,866.97
+607,C4752,Eggs,Dairy,3,1022.53
+608,C1123,Shampoo,Personal Care,3,1153.13
+608,C1123,Conditioner,Personal Care,1,1161.1
+608,C1123,Butter,Dairy,2,906.7
+609,C4833,Laptop,Electronics,3,1135.49
+609,C4833,Keyboard,Electronics,1,737.0
+609,C4833,Mouse,Electronics,1,1087.39
+610,C4480,Chips,Snacks,2,1070.36
+610,C4480,Cola,Beverages,2,816.95
+610,C4480,Dip,Snacks,1,1078.74
+611,C2298,Shampoo,Personal Care,2,1153.13
+611,C2298,Conditioner,Personal Care,2,1161.1
+611,C2298,Eggs,Dairy,2,1022.53
+612,C1209,Milk,Dairy,2,1120.52
+612,C1209,Bread,Bakery,1,866.97
+612,C1209,Eggs,Dairy,1,1022.53
+613,C4903,Laptop,Electronics,3,1135.49
+613,C4903,Mouse,Electronics,2,1087.39
+613,C4903,Keyboard,Electronics,3,737.0
+614,C2498,Laptop,Electronics,3,1135.49
+614,C2498,Mouse,Electronics,1,1087.39
+614,C2498,Keyboard,Electronics,2,737.0
+615,C2655,Laptop,Electronics,1,1135.49
+615,C2655,Mouse,Electronics,1,1087.39
+615,C2655,Keyboard,Electronics,3,737.0
+616,C3626,Shampoo,Personal Care,1,1153.13
+616,C3626,Conditioner,Personal Care,1,1161.1
+616,C3626,Bread,Bakery,1,866.97
+617,C2136,Laptop,Electronics,1,1135.49
+617,C2136,Keyboard,Electronics,3,737.0
+617,C2136,Mouse,Electronics,2,1087.39
+618,C1192,Milk,Dairy,2,1120.52
+618,C1192,Bread,Bakery,2,866.97
+618,C1192,Eggs,Dairy,1,1022.53
+619,C5647,Laptop,Electronics,1,1135.49
+619,C5647,Keyboard,Electronics,1,737.0
+619,C5647,Mouse,Electronics,1,1087.39
+620,C1388,Laptop,Electronics,3,1135.49
+620,C1388,Keyboard,Electronics,2,737.0
+620,C1388,Mouse,Electronics,1,1087.39
+621,C5471,Milk,Dairy,2,1120.52
+621,C5471,Bread,Bakery,1,866.97
+621,C5471,Eggs,Dairy,1,1022.53
+622,C1729,Milk,Dairy,1,1120.52
+622,C1729,Bread,Bakery,3,866.97
+622,C1729,Eggs,Dairy,1,1022.53
+623,C2086,Milk,Dairy,1,1120.52
+623,C2086,Bread,Bakery,1,866.97
+623,C2086,Eggs,Dairy,1,1022.53
+624,C2623,Shampoo,Personal Care,2,1153.13
+624,C2623,Conditioner,Personal Care,2,1161.1
+624,C2623,Eggs,Dairy,1,1022.53
+625,C1390,Chips,Snacks,1,1070.36
+625,C1390,Cola,Beverages,3,816.95
+625,C1390,Dip,Snacks,3,1078.74
+626,C5697,Chips,Snacks,2,1070.36
+626,C5697,Cola,Beverages,1,816.95
+626,C5697,Dip,Snacks,3,1078.74
+627,C4062,Bread,Bakery,2,866.97
+627,C4062,Milk,Dairy,1,1120.52
+627,C4062,Butter,Dairy,2,906.7
+628,C2831,Chips,Snacks,1,1070.36
+628,C2831,Cola,Beverages,2,816.95
+628,C2831,Dip,Snacks,1,1078.74
+629,C2659,Shampoo,Personal Care,2,1153.13
+629,C2659,Conditioner,Personal Care,2,1161.1
+629,C2659,Keyboard,Electronics,3,737.0
+630,C4539,Milk,Dairy,3,1120.52
+630,C4539,Bread,Bakery,3,866.97
+630,C4539,Eggs,Dairy,1,1022.53
+631,C1871,Laptop,Electronics,3,1135.49
+631,C1871,Keyboard,Electronics,1,737.0
+631,C1871,Mouse,Electronics,1,1087.39
+632,C4017,Laptop,Electronics,1,1135.49
+632,C4017,Mouse,Electronics,1,1087.39
+632,C4017,Keyboard,Electronics,2,737.0
+633,C3229,Shampoo,Personal Care,2,1153.13
+633,C3229,Conditioner,Personal Care,2,1161.1
+633,C3229,Bread,Bakery,1,866.97
+634,C1016,Milk,Dairy,1,1120.52
+634,C1016,Bread,Bakery,2,866.97
+634,C1016,Eggs,Dairy,1,1022.53
+635,C5330,Shampoo,Personal Care,1,1153.13
+635,C5330,Conditioner,Personal Care,1,1161.1
+635,C5330,Butter,Dairy,2,906.7
+636,C3256,Chips,Snacks,3,1070.36
+636,C3256,Cola,Beverages,1,816.95
+636,C3256,Dip,Snacks,2,1078.74
+637,C4042,Laptop,Electronics,1,1135.49
+637,C4042,Keyboard,Electronics,2,737.0
+637,C4042,Mouse,Electronics,2,1087.39
+638,C4374,Shampoo,Personal Care,1,1153.13
+638,C4374,Conditioner,Personal Care,3,1161.1
+638,C4374,Butter,Dairy,1,906.7
+639,C3215,Shampoo,Personal Care,1,1153.13
+639,C3215,Conditioner,Personal Care,1,1161.1
+639,C3215,Dip,Snacks,2,1078.74
+640,C2043,Laptop,Electronics,2,1135.49
+640,C2043,Keyboard,Electronics,3,737.0
+640,C2043,Mouse,Electronics,1,1087.39
+641,C1860,Milk,Dairy,3,1120.52
+641,C1860,Bread,Bakery,1,866.97
+641,C1860,Eggs,Dairy,1,1022.53
+642,C2853,Chips,Snacks,1,1070.36
+642,C2853,Cola,Beverages,2,816.95
+642,C2853,Dip,Snacks,1,1078.74
+643,C2669,Shampoo,Personal Care,3,1153.13
+643,C2669,Conditioner,Personal Care,1,1161.1
+643,C2669,Milk,Dairy,1,1120.52
+644,C1365,Laptop,Electronics,3,1135.49
+644,C1365,Keyboard,Electronics,1,737.0
+644,C1365,Mouse,Electronics,3,1087.39
+645,C1705,Laptop,Electronics,3,1135.49
+645,C1705,Mouse,Electronics,2,1087.39
+645,C1705,Keyboard,Electronics,3,737.0
+646,C3023,Bread,Bakery,2,866.97
+646,C3023,Milk,Dairy,1,1120.52
+646,C3023,Butter,Dairy,1,906.7
+647,C4043,Bread,Bakery,1,866.97
+647,C4043,Milk,Dairy,1,1120.52
+647,C4043,Butter,Dairy,1,906.7
+648,C3478,Shampoo,Personal Care,1,1153.13
+648,C3478,Conditioner,Personal Care,1,1161.1
+648,C3478,Butter,Dairy,2,906.7
+649,C3173,Shampoo,Personal Care,1,1153.13
+649,C3173,Conditioner,Personal Care,1,1161.1
+649,C3173,Butter,Dairy,1,906.7
+650,C3211,Laptop,Electronics,3,1135.49
+650,C3211,Keyboard,Electronics,1,737.0
+650,C3211,Mouse,Electronics,1,1087.39
+651,C1964,Shampoo,Personal Care,1,1153.13
+651,C1964,Conditioner,Personal Care,1,1161.1
+651,C1964,Cola,Beverages,3,816.95
+652,C1092,Laptop,Electronics,3,1135.49
+652,C1092,Keyboard,Electronics,1,737.0
+652,C1092,Mouse,Electronics,1,1087.39
+653,C3025,Bread,Bakery,2,866.97
+653,C3025,Milk,Dairy,2,1120.52
+653,C3025,Butter,Dairy,2,906.7
+654,C4637,Milk,Dairy,1,1120.52
+654,C4637,Bread,Bakery,1,866.97
+654,C4637,Eggs,Dairy,1,1022.53
+655,C3188,Milk,Dairy,2,1120.52
+655,C3188,Bread,Bakery,2,866.97
+655,C3188,Eggs,Dairy,1,1022.53
+656,C2466,Shampoo,Personal Care,1,1153.13
+656,C2466,Conditioner,Personal Care,1,1161.1
+656,C2466,Laptop,Electronics,3,1135.49
+657,C5933,Laptop,Electronics,1,1135.49
+657,C5933,Mouse,Electronics,3,1087.39
+657,C5933,Keyboard,Electronics,2,737.0
+658,C3084,Shampoo,Personal Care,1,1153.13
+658,C3084,Conditioner,Personal Care,2,1161.1
+658,C3084,Bread,Bakery,1,866.97
+659,C5109,Milk,Dairy,1,1120.52
+659,C5109,Bread,Bakery,1,866.97
+659,C5109,Eggs,Dairy,2,1022.53
+660,C2290,Shampoo,Personal Care,1,1153.13
+660,C2290,Conditioner,Personal Care,2,1161.1
+660,C2290,Cola,Beverages,1,816.95
+661,C3935,Laptop,Electronics,3,1135.49
+661,C3935,Keyboard,Electronics,3,737.0
+661,C3935,Mouse,Electronics,2,1087.39
+662,C3114,Bread,Bakery,2,866.97
+662,C3114,Milk,Dairy,1,1120.52
+662,C3114,Butter,Dairy,2,906.7
+663,C5950,Laptop,Electronics,2,1135.49
+663,C5950,Mouse,Electronics,1,1087.39
+663,C5950,Keyboard,Electronics,2,737.0
+664,C1774,Bread,Bakery,3,866.97
+664,C1774,Milk,Dairy,3,1120.52
+664,C1774,Butter,Dairy,3,906.7
+665,C2282,Bread,Bakery,1,866.97
+665,C2282,Milk,Dairy,2,1120.52
+665,C2282,Butter,Dairy,1,906.7
+666,C1640,Shampoo,Personal Care,3,1153.13
+666,C1640,Conditioner,Personal Care,1,1161.1
+666,C1640,Keyboard,Electronics,1,737.0
+667,C5781,Chips,Snacks,2,1070.36
+667,C5781,Cola,Beverages,3,816.95
+667,C5781,Dip,Snacks,2,1078.74
+668,C5260,Laptop,Electronics,3,1135.49
+668,C5260,Keyboard,Electronics,1,737.0
+668,C5260,Mouse,Electronics,1,1087.39
+669,C3886,Shampoo,Personal Care,3,1153.13
+669,C3886,Conditioner,Personal Care,2,1161.1
+669,C3886,Laptop,Electronics,2,1135.49
+670,C3834,Laptop,Electronics,2,1135.49
+670,C3834,Mouse,Electronics,2,1087.39
+670,C3834,Keyboard,Electronics,3,737.0
+671,C2513,Bread,Bakery,3,866.97
+671,C2513,Milk,Dairy,3,1120.52
+671,C2513,Butter,Dairy,1,906.7
+672,C5740,Bread,Bakery,1,866.97
+672,C5740,Milk,Dairy,2,1120.52
+672,C5740,Butter,Dairy,1,906.7
+673,C4924,Laptop,Electronics,2,1135.49
+673,C4924,Mouse,Electronics,2,1087.39
+673,C4924,Keyboard,Electronics,3,737.0
+674,C3516,Bread,Bakery,2,866.97
+674,C3516,Milk,Dairy,2,1120.52
+674,C3516,Butter,Dairy,1,906.7
+675,C3241,Milk,Dairy,2,1120.52
+675,C3241,Bread,Bakery,3,866.97
+675,C3241,Eggs,Dairy,1,1022.53
+676,C5709,Milk,Dairy,2,1120.52
+676,C5709,Bread,Bakery,3,866.97
+676,C5709,Eggs,Dairy,2,1022.53
+677,C5956,Laptop,Electronics,2,1135.49
+677,C5956,Mouse,Electronics,1,1087.39
+677,C5956,Keyboard,Electronics,1,737.0
+678,C5168,Laptop,Electronics,1,1135.49
+678,C5168,Mouse,Electronics,2,1087.39
+678,C5168,Keyboard,Electronics,2,737.0
+679,C3642,Shampoo,Personal Care,1,1153.13
+679,C3642,Conditioner,Personal Care,1,1161.1
+679,C3642,Dip,Snacks,1,1078.74
+680,C4161,Bread,Bakery,1,866.97
+680,C4161,Milk,Dairy,3,1120.52
+680,C4161,Butter,Dairy,2,906.7
+681,C5810,Bread,Bakery,1,866.97
+681,C5810,Milk,Dairy,3,1120.52
+681,C5810,Butter,Dairy,1,906.7
+682,C3127,Bread,Bakery,3,866.97
+682,C3127,Milk,Dairy,1,1120.52
+682,C3127,Butter,Dairy,3,906.7
+683,C2425,Bread,Bakery,2,866.97
+683,C2425,Milk,Dairy,2,1120.52
+683,C2425,Butter,Dairy,1,906.7
+684,C3702,Shampoo,Personal Care,1,1153.13
+684,C3702,Conditioner,Personal Care,1,1161.1
+684,C3702,Cola,Beverages,3,816.95
+685,C4819,Shampoo,Personal Care,1,1153.13
+685,C4819,Conditioner,Personal Care,1,1161.1
+685,C4819,Cola,Beverages,1,816.95
+686,C4170,Laptop,Electronics,3,1135.49
+686,C4170,Keyboard,Electronics,3,737.0
+686,C4170,Mouse,Electronics,1,1087.39
+687,C1726,Shampoo,Personal Care,2,1153.13
+687,C1726,Conditioner,Personal Care,1,1161.1
+687,C1726,Cola,Beverages,3,816.95
+688,C2265,Milk,Dairy,3,1120.52
+688,C2265,Bread,Bakery,2,866.97
+688,C2265,Eggs,Dairy,1,1022.53
+689,C2719,Laptop,Electronics,2,1135.49
+689,C2719,Mouse,Electronics,2,1087.39
+689,C2719,Keyboard,Electronics,1,737.0
+690,C2414,Laptop,Electronics,1,1135.49
+690,C2414,Keyboard,Electronics,1,737.0
+690,C2414,Mouse,Electronics,1,1087.39
+691,C2789,Bread,Bakery,1,866.97
+691,C2789,Milk,Dairy,2,1120.52
+691,C2789,Butter,Dairy,1,906.7
+692,C4601,Milk,Dairy,2,1120.52
+692,C4601,Bread,Bakery,1,866.97
+692,C4601,Eggs,Dairy,2,1022.53
+693,C2385,Laptop,Electronics,3,1135.49
+693,C2385,Mouse,Electronics,1,1087.39
+693,C2385,Keyboard,Electronics,2,737.0
+694,C4543,Shampoo,Personal Care,2,1153.13
+694,C4543,Conditioner,Personal Care,3,1161.1
+694,C4543,Keyboard,Electronics,1,737.0
+695,C1347,Bread,Bakery,2,866.97
+695,C1347,Milk,Dairy,2,1120.52
+695,C1347,Butter,Dairy,2,906.7
+696,C1636,Laptop,Electronics,2,1135.49
+696,C1636,Keyboard,Electronics,2,737.0
+696,C1636,Mouse,Electronics,1,1087.39
+697,C5566,Chips,Snacks,1,1070.36
+697,C5566,Cola,Beverages,2,816.95
+697,C5566,Dip,Snacks,2,1078.74
+698,C4132,Milk,Dairy,2,1120.52
+698,C4132,Bread,Bakery,2,866.97
+698,C4132,Eggs,Dairy,3,1022.53
+699,C5641,Bread,Bakery,2,866.97
+699,C5641,Milk,Dairy,2,1120.52
+699,C5641,Butter,Dairy,1,906.7
+700,C4258,Bread,Bakery,1,866.97
+700,C4258,Milk,Dairy,1,1120.52
+700,C4258,Butter,Dairy,2,906.7
+701,C4223,Bread,Bakery,1,866.97
+701,C4223,Milk,Dairy,1,1120.52
+701,C4223,Butter,Dairy,3,906.7
+702,C3406,Shampoo,Personal Care,3,1153.13
+702,C3406,Conditioner,Personal Care,1,1161.1
+702,C3406,Keyboard,Electronics,3,737.0
+703,C3139,Laptop,Electronics,1,1135.49
+703,C3139,Mouse,Electronics,2,1087.39
+703,C3139,Keyboard,Electronics,1,737.0
+704,C1117,Laptop,Electronics,1,1135.49
+704,C1117,Keyboard,Electronics,2,737.0
+704,C1117,Mouse,Electronics,1,1087.39
+705,C5985,Chips,Snacks,2,1070.36
+705,C5985,Cola,Beverages,1,816.95
+705,C5985,Dip,Snacks,2,1078.74
+706,C1341,Milk,Dairy,2,1120.52
+706,C1341,Bread,Bakery,2,866.97
+706,C1341,Eggs,Dairy,2,1022.53
+707,C2278,Bread,Bakery,2,866.97
+707,C2278,Milk,Dairy,2,1120.52
+707,C2278,Butter,Dairy,1,906.7
+708,C3931,Laptop,Electronics,2,1135.49
+708,C3931,Mouse,Electronics,1,1087.39
+708,C3931,Keyboard,Electronics,1,737.0
+709,C4483,Laptop,Electronics,3,1135.49
+709,C4483,Keyboard,Electronics,2,737.0
+709,C4483,Mouse,Electronics,3,1087.39
+710,C2359,Laptop,Electronics,1,1135.49
+710,C2359,Mouse,Electronics,1,1087.39
+710,C2359,Keyboard,Electronics,2,737.0
+711,C1429,Milk,Dairy,1,1120.52
+711,C1429,Bread,Bakery,1,866.97
+711,C1429,Eggs,Dairy,1,1022.53
+712,C2444,Chips,Snacks,3,1070.36
+712,C2444,Cola,Beverages,1,816.95
+712,C2444,Dip,Snacks,2,1078.74
+713,C2938,Chips,Snacks,2,1070.36
+713,C2938,Cola,Beverages,3,816.95
+713,C2938,Dip,Snacks,1,1078.74
+714,C1595,Chips,Snacks,1,1070.36
+714,C1595,Cola,Beverages,2,816.95
+714,C1595,Dip,Snacks,1,1078.74
+715,C2560,Bread,Bakery,1,866.97
+715,C2560,Milk,Dairy,1,1120.52
+715,C2560,Butter,Dairy,1,906.7
+716,C1480,Milk,Dairy,1,1120.52
+716,C1480,Bread,Bakery,2,866.97
+716,C1480,Eggs,Dairy,2,1022.53
+717,C2006,Laptop,Electronics,2,1135.49
+717,C2006,Mouse,Electronics,1,1087.39
+717,C2006,Keyboard,Electronics,2,737.0
+718,C1605,Laptop,Electronics,2,1135.49
+718,C1605,Mouse,Electronics,1,1087.39
+718,C1605,Keyboard,Electronics,2,737.0
+719,C2773,Chips,Snacks,1,1070.36
+719,C2773,Cola,Beverages,1,816.95
+719,C2773,Dip,Snacks,2,1078.74
+720,C3512,Laptop,Electronics,2,1135.49
+720,C3512,Mouse,Electronics,3,1087.39
+720,C3512,Keyboard,Electronics,1,737.0
+721,C2655,Shampoo,Personal Care,2,1153.13
+721,C2655,Conditioner,Personal Care,1,1161.1
+721,C2655,Dip,Snacks,2,1078.74
+722,C2496,Laptop,Electronics,1,1135.49
+722,C2496,Keyboard,Electronics,1,737.0
+722,C2496,Mouse,Electronics,1,1087.39
+723,C3280,Shampoo,Personal Care,1,1153.13
+723,C3280,Conditioner,Personal Care,1,1161.1
+723,C3280,Laptop,Electronics,1,1135.49
+724,C5997,Shampoo,Personal Care,1,1153.13
+724,C5997,Conditioner,Personal Care,2,1161.1
+724,C5997,Cola,Beverages,2,816.95
+725,C5612,Shampoo,Personal Care,3,1153.13
+725,C5612,Conditioner,Personal Care,1,1161.1
+725,C5612,Milk,Dairy,2,1120.52
+726,C2481,Shampoo,Personal Care,2,1153.13
+726,C2481,Conditioner,Personal Care,2,1161.1
+726,C2481,Laptop,Electronics,3,1135.49
+727,C4005,Laptop,Electronics,1,1135.49
+727,C4005,Mouse,Electronics,1,1087.39
+727,C4005,Keyboard,Electronics,1,737.0
+728,C5055,Chips,Snacks,2,1070.36
+728,C5055,Cola,Beverages,1,816.95
+728,C5055,Dip,Snacks,1,1078.74
+729,C4658,Bread,Bakery,1,866.97
+729,C4658,Milk,Dairy,1,1120.52
+729,C4658,Butter,Dairy,2,906.7
+730,C3385,Laptop,Electronics,1,1135.49
+730,C3385,Keyboard,Electronics,1,737.0
+730,C3385,Mouse,Electronics,3,1087.39
+731,C1777,Laptop,Electronics,1,1135.49
+731,C1777,Keyboard,Electronics,1,737.0
+731,C1777,Mouse,Electronics,1,1087.39
+732,C1799,Laptop,Electronics,2,1135.49
+732,C1799,Keyboard,Electronics,1,737.0
+732,C1799,Mouse,Electronics,2,1087.39
+733,C5802,Laptop,Electronics,1,1135.49
+733,C5802,Mouse,Electronics,1,1087.39
+733,C5802,Keyboard,Electronics,1,737.0
+734,C3014,Laptop,Electronics,1,1135.49
+734,C3014,Keyboard,Electronics,2,737.0
+734,C3014,Mouse,Electronics,2,1087.39
+735,C3228,Milk,Dairy,1,1120.52
+735,C3228,Bread,Bakery,1,866.97
+735,C3228,Eggs,Dairy,1,1022.53
+736,C3568,Milk,Dairy,2,1120.52
+736,C3568,Bread,Bakery,3,866.97
+736,C3568,Eggs,Dairy,1,1022.53
+737,C4079,Shampoo,Personal Care,2,1153.13
+737,C4079,Conditioner,Personal Care,1,1161.1
+737,C4079,Laptop,Electronics,1,1135.49
+738,C1959,Shampoo,Personal Care,1,1153.13
+738,C1959,Conditioner,Personal Care,1,1161.1
+738,C1959,Eggs,Dairy,2,1022.53
+739,C4158,Milk,Dairy,1,1120.52
+739,C4158,Bread,Bakery,1,866.97
+739,C4158,Eggs,Dairy,1,1022.53
+740,C4699,Laptop,Electronics,1,1135.49
+740,C4699,Keyboard,Electronics,1,737.0
+740,C4699,Mouse,Electronics,1,1087.39
+741,C1717,Laptop,Electronics,2,1135.49
+741,C1717,Keyboard,Electronics,1,737.0
+741,C1717,Mouse,Electronics,1,1087.39
+742,C4357,Shampoo,Personal Care,1,1153.13
+742,C4357,Conditioner,Personal Care,1,1161.1
+742,C4357,Bread,Bakery,2,866.97
+743,C1314,Milk,Dairy,2,1120.52
+743,C1314,Bread,Bakery,3,866.97
+743,C1314,Eggs,Dairy,2,1022.53
+744,C5563,Laptop,Electronics,2,1135.49
+744,C5563,Mouse,Electronics,1,1087.39
+744,C5563,Keyboard,Electronics,1,737.0
+745,C1483,Shampoo,Personal Care,1,1153.13
+745,C1483,Conditioner,Personal Care,2,1161.1
+745,C1483,Mouse,Electronics,2,1087.39
+746,C5994,Milk,Dairy,2,1120.52
+746,C5994,Bread,Bakery,1,866.97
+746,C5994,Eggs,Dairy,1,1022.53
+747,C2751,Shampoo,Personal Care,3,1153.13
+747,C2751,Conditioner,Personal Care,1,1161.1
+747,C2751,Cola,Beverages,1,816.95
+748,C5562,Shampoo,Personal Care,2,1153.13
+748,C5562,Conditioner,Personal Care,3,1161.1
+748,C5562,Chips,Snacks,2,1070.36
+749,C4130,Laptop,Electronics,1,1135.49
+749,C4130,Mouse,Electronics,2,1087.39
+749,C4130,Keyboard,Electronics,2,737.0
+750,C2563,Chips,Snacks,3,1070.36
+750,C2563,Cola,Beverages,2,816.95
+750,C2563,Dip,Snacks,3,1078.74
+751,C5191,Laptop,Electronics,1,1135.49
+751,C5191,Mouse,Electronics,1,1087.39
+751,C5191,Keyboard,Electronics,3,737.0
+752,C2252,Bread,Bakery,3,866.97
+752,C2252,Milk,Dairy,3,1120.52
+752,C2252,Butter,Dairy,1,906.7
+753,C2138,Bread,Bakery,1,866.97
+753,C2138,Milk,Dairy,2,1120.52
+753,C2138,Butter,Dairy,1,906.7
+754,C1856,Laptop,Electronics,2,1135.49
+754,C1856,Keyboard,Electronics,2,737.0
+754,C1856,Mouse,Electronics,2,1087.39
+755,C4130,Shampoo,Personal Care,1,1153.13
+755,C4130,Conditioner,Personal Care,3,1161.1
+755,C4130,Eggs,Dairy,2,1022.53
+756,C1154,Bread,Bakery,1,866.97
+756,C1154,Milk,Dairy,1,1120.52
+756,C1154,Butter,Dairy,1,906.7
+757,C3957,Shampoo,Personal Care,1,1153.13
+757,C3957,Conditioner,Personal Care,1,1161.1
+757,C3957,Butter,Dairy,2,906.7
+758,C1437,Chips,Snacks,1,1070.36
+758,C1437,Cola,Beverages,2,816.95
+758,C1437,Dip,Snacks,1,1078.74
+759,C1550,Bread,Bakery,1,866.97
+759,C1550,Milk,Dairy,3,1120.52
+759,C1550,Butter,Dairy,2,906.7
+760,C3413,Laptop,Electronics,1,1135.49
+760,C3413,Mouse,Electronics,1,1087.39
+760,C3413,Keyboard,Electronics,1,737.0
+761,C3850,Milk,Dairy,2,1120.52
+761,C3850,Bread,Bakery,1,866.97
+761,C3850,Eggs,Dairy,1,1022.53
+762,C2075,Laptop,Electronics,1,1135.49
+762,C2075,Mouse,Electronics,1,1087.39
+762,C2075,Keyboard,Electronics,2,737.0
+763,C5263,Shampoo,Personal Care,3,1153.13
+763,C5263,Conditioner,Personal Care,3,1161.1
+763,C5263,Chips,Snacks,1,1070.36
+764,C1659,Shampoo,Personal Care,3,1153.13
+764,C1659,Conditioner,Personal Care,3,1161.1
+764,C1659,Mouse,Electronics,2,1087.39
+765,C2715,Laptop,Electronics,1,1135.49
+765,C2715,Keyboard,Electronics,3,737.0
+765,C2715,Mouse,Electronics,2,1087.39
+766,C5187,Chips,Snacks,1,1070.36
+766,C5187,Cola,Beverages,1,816.95
+766,C5187,Dip,Snacks,3,1078.74
+767,C4760,Bread,Bakery,1,866.97
+767,C4760,Milk,Dairy,1,1120.52
+767,C4760,Butter,Dairy,1,906.7
+768,C3398,Milk,Dairy,1,1120.52
+768,C3398,Bread,Bakery,2,866.97
+768,C3398,Eggs,Dairy,1,1022.53
+769,C4317,Shampoo,Personal Care,2,1153.13
+769,C4317,Conditioner,Personal Care,1,1161.1
+769,C4317,Laptop,Electronics,2,1135.49
+770,C3999,Chips,Snacks,1,1070.36
+770,C3999,Cola,Beverages,2,816.95
+770,C3999,Dip,Snacks,2,1078.74
+771,C1272,Bread,Bakery,3,866.97
+771,C1272,Milk,Dairy,2,1120.52
+771,C1272,Butter,Dairy,2,906.7
+772,C4354,Laptop,Electronics,1,1135.49
+772,C4354,Keyboard,Electronics,1,737.0
+772,C4354,Mouse,Electronics,3,1087.39
+773,C5861,Bread,Bakery,1,866.97
+773,C5861,Milk,Dairy,1,1120.52
+773,C5861,Butter,Dairy,1,906.7
+774,C1880,Milk,Dairy,1,1120.52
+774,C1880,Bread,Bakery,2,866.97
+774,C1880,Eggs,Dairy,1,1022.53
+775,C2513,Shampoo,Personal Care,2,1153.13
+775,C2513,Conditioner,Personal Care,1,1161.1
+775,C2513,Keyboard,Electronics,1,737.0
+776,C2465,Milk,Dairy,1,1120.52
+776,C2465,Bread,Bakery,1,866.97
+776,C2465,Eggs,Dairy,3,1022.53
+777,C2819,Laptop,Electronics,2,1135.49
+777,C2819,Mouse,Electronics,1,1087.39
+777,C2819,Keyboard,Electronics,1,737.0
+778,C5621,Laptop,Electronics,3,1135.49
+778,C5621,Mouse,Electronics,2,1087.39
+778,C5621,Keyboard,Electronics,1,737.0
+779,C4311,Milk,Dairy,3,1120.52
+779,C4311,Bread,Bakery,1,866.97
+779,C4311,Eggs,Dairy,2,1022.53
+780,C3843,Laptop,Electronics,3,1135.49
+780,C3843,Mouse,Electronics,1,1087.39
+780,C3843,Keyboard,Electronics,1,737.0
+781,C1093,Laptop,Electronics,2,1135.49
+781,C1093,Keyboard,Electronics,2,737.0
+781,C1093,Mouse,Electronics,1,1087.39
+782,C2629,Shampoo,Personal Care,1,1153.13
+782,C2629,Conditioner,Personal Care,1,1161.1
+782,C2629,Keyboard,Electronics,1,737.0
+783,C2154,Shampoo,Personal Care,3,1153.13
+783,C2154,Conditioner,Personal Care,2,1161.1
+783,C2154,Dip,Snacks,2,1078.74
+784,C4491,Chips,Snacks,2,1070.36
+784,C4491,Cola,Beverages,1,816.95
+784,C4491,Dip,Snacks,2,1078.74
+785,C5764,Bread,Bakery,2,866.97
+785,C5764,Milk,Dairy,2,1120.52
+785,C5764,Butter,Dairy,2,906.7
+786,C5752,Chips,Snacks,1,1070.36
+786,C5752,Cola,Beverages,2,816.95
+786,C5752,Dip,Snacks,1,1078.74
+787,C3872,Bread,Bakery,1,866.97
+787,C3872,Milk,Dairy,3,1120.52
+787,C3872,Butter,Dairy,2,906.7
+788,C3133,Bread,Bakery,2,866.97
+788,C3133,Milk,Dairy,2,1120.52
+788,C3133,Butter,Dairy,1,906.7
+789,C3873,Milk,Dairy,1,1120.52
+789,C3873,Bread,Bakery,3,866.97
+789,C3873,Eggs,Dairy,2,1022.53
+790,C4168,Laptop,Electronics,2,1135.49
+790,C4168,Mouse,Electronics,3,1087.39
+790,C4168,Keyboard,Electronics,1,737.0
+791,C1900,Bread,Bakery,2,866.97
+791,C1900,Milk,Dairy,2,1120.52
+791,C1900,Butter,Dairy,1,906.7
+792,C3055,Shampoo,Personal Care,1,1153.13
+792,C3055,Conditioner,Personal Care,1,1161.1
+792,C3055,Bread,Bakery,3,866.97
+793,C5552,Chips,Snacks,2,1070.36
+793,C5552,Cola,Beverages,2,816.95
+793,C5552,Dip,Snacks,1,1078.74
+794,C1333,Chips,Snacks,1,1070.36
+794,C1333,Cola,Beverages,1,816.95
+794,C1333,Dip,Snacks,2,1078.74
+795,C3145,Chips,Snacks,1,1070.36
+795,C3145,Cola,Beverages,2,816.95
+795,C3145,Dip,Snacks,2,1078.74
+796,C4554,Shampoo,Personal Care,2,1153.13
+796,C4554,Conditioner,Personal Care,1,1161.1
+796,C4554,Eggs,Dairy,3,1022.53
+797,C3188,Milk,Dairy,2,1120.52
+797,C3188,Bread,Bakery,3,866.97
+797,C3188,Eggs,Dairy,1,1022.53
+798,C3202,Laptop,Electronics,1,1135.49
+798,C3202,Mouse,Electronics,3,1087.39
+798,C3202,Keyboard,Electronics,3,737.0
+799,C5899,Milk,Dairy,1,1120.52
+799,C5899,Bread,Bakery,2,866.97
+799,C5899,Eggs,Dairy,1,1022.53
+800,C2558,Laptop,Electronics,2,1135.49
+800,C2558,Mouse,Electronics,2,1087.39
+800,C2558,Keyboard,Electronics,1,737.0
+801,C5632,Milk,Dairy,1,1120.52
+801,C5632,Bread,Bakery,3,866.97
+801,C5632,Eggs,Dairy,2,1022.53
+802,C4674,Bread,Bakery,2,866.97
+802,C4674,Milk,Dairy,2,1120.52
+802,C4674,Butter,Dairy,1,906.7
+803,C2191,Shampoo,Personal Care,1,1153.13
+803,C2191,Conditioner,Personal Care,2,1161.1
+803,C2191,Chips,Snacks,1,1070.36
+804,C1752,Shampoo,Personal Care,1,1153.13
+804,C1752,Conditioner,Personal Care,3,1161.1
+804,C1752,Eggs,Dairy,1,1022.53
+805,C4343,Bread,Bakery,2,866.97
+805,C4343,Milk,Dairy,1,1120.52
+805,C4343,Butter,Dairy,1,906.7
+806,C3451,Milk,Dairy,1,1120.52
+806,C3451,Bread,Bakery,1,866.97
+806,C3451,Eggs,Dairy,2,1022.53
+807,C2957,Laptop,Electronics,1,1135.49
+807,C2957,Mouse,Electronics,2,1087.39
+807,C2957,Keyboard,Electronics,2,737.0
+808,C1262,Laptop,Electronics,1,1135.49
+808,C1262,Keyboard,Electronics,1,737.0
+808,C1262,Mouse,Electronics,2,1087.39
+809,C2137,Laptop,Electronics,2,1135.49
+809,C2137,Keyboard,Electronics,2,737.0
+809,C2137,Mouse,Electronics,2,1087.39
+810,C3173,Shampoo,Personal Care,1,1153.13
+810,C3173,Conditioner,Personal Care,1,1161.1
+810,C3173,Laptop,Electronics,3,1135.49
+811,C3224,Shampoo,Personal Care,2,1153.13
+811,C3224,Conditioner,Personal Care,2,1161.1
+811,C3224,Butter,Dairy,1,906.7
+812,C2840,Bread,Bakery,1,866.97
+812,C2840,Milk,Dairy,3,1120.52
+812,C2840,Butter,Dairy,1,906.7
+813,C5559,Milk,Dairy,2,1120.52
+813,C5559,Bread,Bakery,2,866.97
+813,C5559,Eggs,Dairy,1,1022.53
+814,C4709,Shampoo,Personal Care,1,1153.13
+814,C4709,Conditioner,Personal Care,2,1161.1
+814,C4709,Dip,Snacks,1,1078.74
+815,C3641,Bread,Bakery,1,866.97
+815,C3641,Milk,Dairy,1,1120.52
+815,C3641,Butter,Dairy,1,906.7
+816,C5964,Laptop,Electronics,2,1135.49
+816,C5964,Mouse,Electronics,3,1087.39
+816,C5964,Keyboard,Electronics,1,737.0
+817,C5459,Milk,Dairy,1,1120.52
+817,C5459,Bread,Bakery,2,866.97
+817,C5459,Eggs,Dairy,2,1022.53
+818,C5847,Laptop,Electronics,2,1135.49
+818,C5847,Keyboard,Electronics,2,737.0
+818,C5847,Mouse,Electronics,3,1087.39
+819,C2808,Milk,Dairy,2,1120.52
+819,C2808,Bread,Bakery,2,866.97
+819,C2808,Eggs,Dairy,1,1022.53
+820,C4117,Chips,Snacks,3,1070.36
+820,C4117,Cola,Beverages,2,816.95
+820,C4117,Dip,Snacks,1,1078.74
+821,C2435,Shampoo,Personal Care,2,1153.13
+821,C2435,Conditioner,Personal Care,1,1161.1
+821,C2435,Bread,Bakery,1,866.97
+822,C5337,Laptop,Electronics,2,1135.49
+822,C5337,Keyboard,Electronics,1,737.0
+822,C5337,Mouse,Electronics,3,1087.39
+823,C4735,Laptop,Electronics,2,1135.49
+823,C4735,Mouse,Electronics,3,1087.39
+823,C4735,Keyboard,Electronics,1,737.0
+824,C1075,Laptop,Electronics,2,1135.49
+824,C1075,Keyboard,Electronics,1,737.0
+824,C1075,Mouse,Electronics,2,1087.39
+825,C5817,Laptop,Electronics,2,1135.49
+825,C5817,Mouse,Electronics,1,1087.39
+825,C5817,Keyboard,Electronics,3,737.0
+826,C3728,Laptop,Electronics,1,1135.49
+826,C3728,Mouse,Electronics,1,1087.39
+826,C3728,Keyboard,Electronics,1,737.0
+827,C3714,Chips,Snacks,3,1070.36
+827,C3714,Cola,Beverages,1,816.95
+827,C3714,Dip,Snacks,2,1078.74
+828,C1875,Shampoo,Personal Care,1,1153.13
+828,C1875,Conditioner,Personal Care,2,1161.1
+828,C1875,Chips,Snacks,3,1070.36
+829,C5270,Milk,Dairy,2,1120.52
+829,C5270,Bread,Bakery,1,866.97
+829,C5270,Eggs,Dairy,1,1022.53
+830,C1221,Laptop,Electronics,1,1135.49
+830,C1221,Keyboard,Electronics,3,737.0
+830,C1221,Mouse,Electronics,1,1087.39
+831,C1446,Shampoo,Personal Care,1,1153.13
+831,C1446,Conditioner,Personal Care,2,1161.1
+831,C1446,Bread,Bakery,3,866.97
+832,C5196,Chips,Snacks,2,1070.36
+832,C5196,Cola,Beverages,1,816.95
+832,C5196,Dip,Snacks,2,1078.74
+833,C3714,Milk,Dairy,2,1120.52
+833,C3714,Bread,Bakery,3,866.97
+833,C3714,Eggs,Dairy,2,1022.53
+834,C5915,Bread,Bakery,3,866.97
+834,C5915,Milk,Dairy,2,1120.52
+834,C5915,Butter,Dairy,2,906.7
+835,C1991,Shampoo,Personal Care,2,1153.13
+835,C1991,Conditioner,Personal Care,2,1161.1
+835,C1991,Cola,Beverages,1,816.95
+836,C1491,Shampoo,Personal Care,3,1153.13
+836,C1491,Conditioner,Personal Care,1,1161.1
+836,C1491,Butter,Dairy,2,906.7
+837,C2650,Laptop,Electronics,1,1135.49
+837,C2650,Keyboard,Electronics,1,737.0
+837,C2650,Mouse,Electronics,1,1087.39
+838,C5444,Milk,Dairy,3,1120.52
+838,C5444,Bread,Bakery,2,866.97
+838,C5444,Eggs,Dairy,2,1022.53
+839,C2612,Shampoo,Personal Care,1,1153.13
+839,C2612,Conditioner,Personal Care,3,1161.1
+839,C2612,Laptop,Electronics,1,1135.49
+840,C1760,Bread,Bakery,1,866.97
+840,C1760,Milk,Dairy,2,1120.52
+840,C1760,Butter,Dairy,3,906.7
+841,C4831,Shampoo,Personal Care,3,1153.13
+841,C4831,Conditioner,Personal Care,2,1161.1
+841,C4831,Dip,Snacks,1,1078.74
+842,C5761,Chips,Snacks,3,1070.36
+842,C5761,Cola,Beverages,2,816.95
+842,C5761,Dip,Snacks,3,1078.74
+843,C1324,Milk,Dairy,3,1120.52
+843,C1324,Bread,Bakery,1,866.97
+843,C1324,Eggs,Dairy,1,1022.53
+844,C4597,Laptop,Electronics,1,1135.49
+844,C4597,Mouse,Electronics,2,1087.39
+844,C4597,Keyboard,Electronics,3,737.0
+845,C2534,Laptop,Electronics,3,1135.49
+845,C2534,Keyboard,Electronics,1,737.0
+845,C2534,Mouse,Electronics,2,1087.39
+846,C1338,Chips,Snacks,1,1070.36
+846,C1338,Cola,Beverages,1,816.95
+846,C1338,Dip,Snacks,3,1078.74
+847,C5843,Shampoo,Personal Care,1,1153.13
+847,C5843,Conditioner,Personal Care,3,1161.1
+847,C5843,Cola,Beverages,1,816.95
+848,C2461,Shampoo,Personal Care,2,1153.13
+848,C2461,Conditioner,Personal Care,1,1161.1
+848,C2461,Cola,Beverages,2,816.95
+849,C1429,Laptop,Electronics,1,1135.49
+849,C1429,Mouse,Electronics,2,1087.39
+849,C1429,Keyboard,Electronics,1,737.0
+850,C4745,Laptop,Electronics,1,1135.49
+850,C4745,Mouse,Electronics,1,1087.39
+850,C4745,Keyboard,Electronics,1,737.0
+851,C4407,Shampoo,Personal Care,1,1153.13
+851,C4407,Conditioner,Personal Care,1,1161.1
+851,C4407,Milk,Dairy,3,1120.52
+852,C4723,Bread,Bakery,1,866.97
+852,C4723,Milk,Dairy,3,1120.52
+852,C4723,Butter,Dairy,2,906.7
+853,C4422,Chips,Snacks,1,1070.36
+853,C4422,Cola,Beverages,3,816.95
+853,C4422,Dip,Snacks,1,1078.74
+854,C4081,Laptop,Electronics,2,1135.49
+854,C4081,Keyboard,Electronics,1,737.0
+854,C4081,Mouse,Electronics,2,1087.39
+855,C5076,Laptop,Electronics,2,1135.49
+855,C5076,Keyboard,Electronics,1,737.0
+855,C5076,Mouse,Electronics,3,1087.39
+856,C2214,Laptop,Electronics,3,1135.49
+856,C2214,Keyboard,Electronics,2,737.0
+856,C2214,Mouse,Electronics,1,1087.39
+857,C2823,Laptop,Electronics,1,1135.49
+857,C2823,Mouse,Electronics,2,1087.39
+857,C2823,Keyboard,Electronics,2,737.0
+858,C3744,Milk,Dairy,1,1120.52
+858,C3744,Bread,Bakery,2,866.97
+858,C3744,Eggs,Dairy,3,1022.53
+859,C5977,Shampoo,Personal Care,3,1153.13
+859,C5977,Conditioner,Personal Care,3,1161.1
+859,C5977,Cola,Beverages,1,816.95
+860,C1651,Chips,Snacks,3,1070.36
+860,C1651,Cola,Beverages,2,816.95
+860,C1651,Dip,Snacks,1,1078.74
+861,C5059,Shampoo,Personal Care,3,1153.13
+861,C5059,Conditioner,Personal Care,3,1161.1
+861,C5059,Dip,Snacks,2,1078.74
+862,C5058,Laptop,Electronics,3,1135.49
+862,C5058,Keyboard,Electronics,1,737.0
+862,C5058,Mouse,Electronics,2,1087.39
+863,C1581,Laptop,Electronics,2,1135.49
+863,C1581,Keyboard,Electronics,1,737.0
+863,C1581,Mouse,Electronics,1,1087.39
+864,C1570,Laptop,Electronics,3,1135.49
+864,C1570,Mouse,Electronics,2,1087.39
+864,C1570,Keyboard,Electronics,1,737.0
+865,C4302,Milk,Dairy,2,1120.52
+865,C4302,Bread,Bakery,2,866.97
+865,C4302,Eggs,Dairy,3,1022.53
+866,C4297,Chips,Snacks,2,1070.36
+866,C4297,Cola,Beverages,1,816.95
+866,C4297,Dip,Snacks,3,1078.74
+867,C4999,Bread,Bakery,2,866.97
+867,C4999,Milk,Dairy,2,1120.52
+867,C4999,Butter,Dairy,2,906.7
+868,C3821,Laptop,Electronics,2,1135.49
+868,C3821,Keyboard,Electronics,2,737.0
+868,C3821,Mouse,Electronics,1,1087.39
+869,C5394,Laptop,Electronics,2,1135.49
+869,C5394,Keyboard,Electronics,2,737.0
+869,C5394,Mouse,Electronics,2,1087.39
+870,C1312,Bread,Bakery,1,866.97
+870,C1312,Milk,Dairy,2,1120.52
+870,C1312,Butter,Dairy,2,906.7
+871,C4892,Chips,Snacks,1,1070.36
+871,C4892,Cola,Beverages,2,816.95
+871,C4892,Dip,Snacks,2,1078.74
+872,C4582,Chips,Snacks,1,1070.36
+872,C4582,Cola,Beverages,2,816.95
+872,C4582,Dip,Snacks,2,1078.74
+873,C2243,Laptop,Electronics,1,1135.49
+873,C2243,Keyboard,Electronics,1,737.0
+873,C2243,Mouse,Electronics,1,1087.39
+874,C2753,Bread,Bakery,1,866.97
+874,C2753,Milk,Dairy,1,1120.52
+874,C2753,Butter,Dairy,2,906.7
+875,C2514,Milk,Dairy,3,1120.52
+875,C2514,Bread,Bakery,1,866.97
+875,C2514,Eggs,Dairy,2,1022.53
+876,C3267,Shampoo,Personal Care,1,1153.13
+876,C3267,Conditioner,Personal Care,1,1161.1
+876,C3267,Mouse,Electronics,1,1087.39
+877,C4433,Chips,Snacks,2,1070.36
+877,C4433,Cola,Beverages,1,816.95
+877,C4433,Dip,Snacks,1,1078.74
+878,C3589,Chips,Snacks,2,1070.36
+878,C3589,Cola,Beverages,1,816.95
+878,C3589,Dip,Snacks,2,1078.74
+879,C5114,Shampoo,Personal Care,1,1153.13
+879,C5114,Conditioner,Personal Care,1,1161.1
+879,C5114,Chips,Snacks,2,1070.36
+880,C3747,Milk,Dairy,1,1120.52
+880,C3747,Bread,Bakery,1,866.97
+880,C3747,Eggs,Dairy,3,1022.53
+881,C3563,Shampoo,Personal Care,3,1153.13
+881,C3563,Conditioner,Personal Care,1,1161.1
+881,C3563,Keyboard,Electronics,1,737.0
+882,C2363,Laptop,Electronics,1,1135.49
+882,C2363,Mouse,Electronics,3,1087.39
+882,C2363,Keyboard,Electronics,1,737.0
+883,C2353,Milk,Dairy,2,1120.52
+883,C2353,Bread,Bakery,2,866.97
+883,C2353,Eggs,Dairy,1,1022.53
+884,C1526,Chips,Snacks,3,1070.36
+884,C1526,Cola,Beverages,2,816.95
+884,C1526,Dip,Snacks,3,1078.74
+885,C4536,Shampoo,Personal Care,1,1153.13
+885,C4536,Conditioner,Personal Care,3,1161.1
+885,C4536,Mouse,Electronics,2,1087.39
+886,C5974,Milk,Dairy,3,1120.52
+886,C5974,Bread,Bakery,3,866.97
+886,C5974,Eggs,Dairy,1,1022.53
+887,C2256,Shampoo,Personal Care,1,1153.13
+887,C2256,Conditioner,Personal Care,1,1161.1
+887,C2256,Laptop,Electronics,2,1135.49
+888,C5208,Laptop,Electronics,2,1135.49
+888,C5208,Keyboard,Electronics,2,737.0
+888,C5208,Mouse,Electronics,2,1087.39
+889,C3772,Chips,Snacks,3,1070.36
+889,C3772,Cola,Beverages,1,816.95
+889,C3772,Dip,Snacks,1,1078.74
+890,C3850,Milk,Dairy,1,1120.52
+890,C3850,Bread,Bakery,1,866.97
+890,C3850,Eggs,Dairy,2,1022.53
+891,C4672,Milk,Dairy,3,1120.52
+891,C4672,Bread,Bakery,2,866.97
+891,C4672,Eggs,Dairy,2,1022.53
+892,C2852,Bread,Bakery,2,866.97
+892,C2852,Milk,Dairy,1,1120.52
+892,C2852,Butter,Dairy,2,906.7
+893,C2077,Shampoo,Personal Care,1,1153.13
+893,C2077,Conditioner,Personal Care,2,1161.1
+893,C2077,Butter,Dairy,2,906.7
+894,C2447,Chips,Snacks,2,1070.36
+894,C2447,Cola,Beverages,1,816.95
+894,C2447,Dip,Snacks,1,1078.74
+895,C1383,Laptop,Electronics,1,1135.49
+895,C1383,Mouse,Electronics,1,1087.39
+895,C1383,Keyboard,Electronics,1,737.0
+896,C4036,Chips,Snacks,1,1070.36
+896,C4036,Cola,Beverages,1,816.95
+896,C4036,Dip,Snacks,1,1078.74
+897,C5913,Milk,Dairy,1,1120.52
+897,C5913,Bread,Bakery,1,866.97
+897,C5913,Eggs,Dairy,1,1022.53
+898,C2117,Laptop,Electronics,1,1135.49
+898,C2117,Mouse,Electronics,2,1087.39
+898,C2117,Keyboard,Electronics,2,737.0
+899,C3462,Shampoo,Personal Care,1,1153.13
+899,C3462,Conditioner,Personal Care,1,1161.1
+899,C3462,Cola,Beverages,1,816.95
+900,C3393,Laptop,Electronics,1,1135.49
+900,C3393,Mouse,Electronics,2,1087.39
+900,C3393,Keyboard,Electronics,3,737.0
+901,C1588,Shampoo,Personal Care,3,1153.13
+901,C1588,Conditioner,Personal Care,3,1161.1
+901,C1588,Butter,Dairy,2,906.7
+902,C3588,Bread,Bakery,2,866.97
+902,C3588,Milk,Dairy,3,1120.52
+902,C3588,Butter,Dairy,2,906.7
+903,C4885,Shampoo,Personal Care,1,1153.13
+903,C4885,Conditioner,Personal Care,1,1161.1
+903,C4885,Dip,Snacks,1,1078.74
+904,C3237,Laptop,Electronics,2,1135.49
+904,C3237,Keyboard,Electronics,3,737.0
+904,C3237,Mouse,Electronics,1,1087.39
+905,C5166,Laptop,Electronics,2,1135.49
+905,C5166,Mouse,Electronics,1,1087.39
+905,C5166,Keyboard,Electronics,2,737.0
+906,C2339,Shampoo,Personal Care,3,1153.13
+906,C2339,Conditioner,Personal Care,2,1161.1
+906,C2339,Eggs,Dairy,2,1022.53
+907,C2461,Shampoo,Personal Care,2,1153.13
+907,C2461,Conditioner,Personal Care,1,1161.1
+907,C2461,Bread,Bakery,2,866.97
+908,C1523,Shampoo,Personal Care,2,1153.13
+908,C1523,Conditioner,Personal Care,2,1161.1
+908,C1523,Bread,Bakery,2,866.97
+909,C4130,Laptop,Electronics,1,1135.49
+909,C4130,Mouse,Electronics,2,1087.39
+909,C4130,Keyboard,Electronics,2,737.0
+910,C4989,Milk,Dairy,3,1120.52
+910,C4989,Bread,Bakery,2,866.97
+910,C4989,Eggs,Dairy,2,1022.53
+911,C2464,Shampoo,Personal Care,2,1153.13
+911,C2464,Conditioner,Personal Care,1,1161.1
+911,C2464,Mouse,Electronics,2,1087.39
+912,C4734,Shampoo,Personal Care,2,1153.13
+912,C4734,Conditioner,Personal Care,1,1161.1
+912,C4734,Butter,Dairy,1,906.7
+913,C3385,Chips,Snacks,1,1070.36
+913,C3385,Cola,Beverages,2,816.95
+913,C3385,Dip,Snacks,2,1078.74
+914,C5086,Laptop,Electronics,2,1135.49
+914,C5086,Keyboard,Electronics,3,737.0
+914,C5086,Mouse,Electronics,1,1087.39
+915,C5962,Shampoo,Personal Care,2,1153.13
+915,C5962,Conditioner,Personal Care,1,1161.1
+915,C5962,Butter,Dairy,3,906.7
+916,C3986,Bread,Bakery,1,866.97
+916,C3986,Milk,Dairy,1,1120.52
+916,C3986,Butter,Dairy,1,906.7
+917,C3763,Laptop,Electronics,1,1135.49
+917,C3763,Mouse,Electronics,1,1087.39
+917,C3763,Keyboard,Electronics,2,737.0
+918,C4179,Bread,Bakery,2,866.97
+918,C4179,Milk,Dairy,3,1120.52
+918,C4179,Butter,Dairy,3,906.7
+919,C4463,Laptop,Electronics,2,1135.49
+919,C4463,Mouse,Electronics,2,1087.39
+919,C4463,Keyboard,Electronics,2,737.0
+920,C2875,Laptop,Electronics,2,1135.49
+920,C2875,Mouse,Electronics,3,1087.39
+920,C2875,Keyboard,Electronics,1,737.0
+921,C2320,Chips,Snacks,1,1070.36
+921,C2320,Cola,Beverages,1,816.95
+921,C2320,Dip,Snacks,2,1078.74
+922,C3656,Milk,Dairy,1,1120.52
+922,C3656,Bread,Bakery,2,866.97
+922,C3656,Eggs,Dairy,2,1022.53
+923,C2194,Shampoo,Personal Care,1,1153.13
+923,C2194,Conditioner,Personal Care,2,1161.1
+923,C2194,Cola,Beverages,1,816.95
+924,C1227,Laptop,Electronics,2,1135.49
+924,C1227,Keyboard,Electronics,1,737.0
+924,C1227,Mouse,Electronics,1,1087.39
+925,C5006,Milk,Dairy,2,1120.52
+925,C5006,Bread,Bakery,1,866.97
+925,C5006,Eggs,Dairy,1,1022.53
+926,C4340,Bread,Bakery,1,866.97
+926,C4340,Milk,Dairy,1,1120.52
+926,C4340,Butter,Dairy,3,906.7
+927,C1777,Shampoo,Personal Care,3,1153.13
+927,C1777,Conditioner,Personal Care,1,1161.1
+927,C1777,Milk,Dairy,1,1120.52
+928,C5847,Bread,Bakery,2,866.97
+928,C5847,Milk,Dairy,1,1120.52
+928,C5847,Butter,Dairy,1,906.7
+929,C2432,Shampoo,Personal Care,1,1153.13
+929,C2432,Conditioner,Personal Care,2,1161.1
+929,C2432,Butter,Dairy,2,906.7
+930,C2486,Laptop,Electronics,1,1135.49
+930,C2486,Keyboard,Electronics,1,737.0
+930,C2486,Mouse,Electronics,1,1087.39
+931,C3677,Laptop,Electronics,1,1135.49
+931,C3677,Keyboard,Electronics,3,737.0
+931,C3677,Mouse,Electronics,1,1087.39
+932,C2105,Shampoo,Personal Care,2,1153.13
+932,C2105,Conditioner,Personal Care,2,1161.1
+932,C2105,Dip,Snacks,1,1078.74
+933,C5175,Bread,Bakery,1,866.97
+933,C5175,Milk,Dairy,1,1120.52
+933,C5175,Butter,Dairy,2,906.7
+934,C1674,Shampoo,Personal Care,2,1153.13
+934,C1674,Conditioner,Personal Care,1,1161.1
+934,C1674,Bread,Bakery,2,866.97
+935,C2682,Milk,Dairy,2,1120.52
+935,C2682,Bread,Bakery,2,866.97
+935,C2682,Eggs,Dairy,2,1022.53
+936,C3853,Bread,Bakery,1,866.97
+936,C3853,Milk,Dairy,1,1120.52
+936,C3853,Butter,Dairy,1,906.7
+937,C5750,Chips,Snacks,3,1070.36
+937,C5750,Cola,Beverages,1,816.95
+937,C5750,Dip,Snacks,2,1078.74
+938,C4439,Shampoo,Personal Care,2,1153.13
+938,C4439,Conditioner,Personal Care,3,1161.1
+938,C4439,Eggs,Dairy,1,1022.53
+939,C3859,Shampoo,Personal Care,1,1153.13
+939,C3859,Conditioner,Personal Care,1,1161.1
+939,C3859,Laptop,Electronics,2,1135.49
+940,C5681,Milk,Dairy,2,1120.52
+940,C5681,Bread,Bakery,1,866.97
+940,C5681,Eggs,Dairy,3,1022.53
+941,C5094,Bread,Bakery,2,866.97
+941,C5094,Milk,Dairy,1,1120.52
+941,C5094,Butter,Dairy,1,906.7
+942,C3774,Shampoo,Personal Care,1,1153.13
+942,C3774,Conditioner,Personal Care,2,1161.1
+942,C3774,Bread,Bakery,1,866.97
+943,C3493,Laptop,Electronics,2,1135.49
+943,C3493,Mouse,Electronics,2,1087.39
+943,C3493,Keyboard,Electronics,3,737.0
+944,C2898,Laptop,Electronics,2,1135.49
+944,C2898,Keyboard,Electronics,1,737.0
+944,C2898,Mouse,Electronics,3,1087.39
+945,C4800,Bread,Bakery,3,866.97
+945,C4800,Milk,Dairy,2,1120.52
+945,C4800,Butter,Dairy,3,906.7
+946,C4130,Shampoo,Personal Care,2,1153.13
+946,C4130,Conditioner,Personal Care,1,1161.1
+946,C4130,Mouse,Electronics,2,1087.39
+947,C1782,Shampoo,Personal Care,1,1153.13
+947,C1782,Conditioner,Personal Care,2,1161.1
+947,C1782,Laptop,Electronics,2,1135.49
+948,C4518,Laptop,Electronics,3,1135.49
+948,C4518,Keyboard,Electronics,1,737.0
+948,C4518,Mouse,Electronics,3,1087.39
+949,C5466,Chips,Snacks,2,1070.36
+949,C5466,Cola,Beverages,1,816.95
+949,C5466,Dip,Snacks,2,1078.74
+950,C5193,Shampoo,Personal Care,1,1153.13
+950,C5193,Conditioner,Personal Care,3,1161.1
+950,C5193,Butter,Dairy,2,906.7
+951,C4632,Laptop,Electronics,1,1135.49
+951,C4632,Mouse,Electronics,2,1087.39
+951,C4632,Keyboard,Electronics,3,737.0
+952,C1869,Laptop,Electronics,1,1135.49
+952,C1869,Mouse,Electronics,1,1087.39
+952,C1869,Keyboard,Electronics,1,737.0
+953,C2297,Chips,Snacks,1,1070.36
+953,C2297,Cola,Beverages,1,816.95
+953,C2297,Dip,Snacks,1,1078.74
+954,C2838,Shampoo,Personal Care,3,1153.13
+954,C2838,Conditioner,Personal Care,1,1161.1
+954,C2838,Laptop,Electronics,3,1135.49
+955,C2422,Laptop,Electronics,2,1135.49
+955,C2422,Mouse,Electronics,1,1087.39
+955,C2422,Keyboard,Electronics,2,737.0
+956,C3019,Bread,Bakery,1,866.97
+956,C3019,Milk,Dairy,2,1120.52
+956,C3019,Butter,Dairy,1,906.7
+957,C4896,Laptop,Electronics,2,1135.49
+957,C4896,Keyboard,Electronics,3,737.0
+957,C4896,Mouse,Electronics,2,1087.39
+958,C3330,Chips,Snacks,1,1070.36
+958,C3330,Cola,Beverages,2,816.95
+958,C3330,Dip,Snacks,1,1078.74
+959,C1480,Milk,Dairy,1,1120.52
+959,C1480,Bread,Bakery,1,866.97
+959,C1480,Eggs,Dairy,1,1022.53
+960,C4582,Chips,Snacks,1,1070.36
+960,C4582,Cola,Beverages,1,816.95
+960,C4582,Dip,Snacks,2,1078.74
+961,C4852,Shampoo,Personal Care,1,1153.13
+961,C4852,Conditioner,Personal Care,1,1161.1
+961,C4852,Keyboard,Electronics,1,737.0
+962,C1191,Bread,Bakery,3,866.97
+962,C1191,Milk,Dairy,1,1120.52
+962,C1191,Butter,Dairy,2,906.7
+963,C2184,Chips,Snacks,2,1070.36
+963,C2184,Cola,Beverages,1,816.95
+963,C2184,Dip,Snacks,3,1078.74
+964,C4175,Laptop,Electronics,3,1135.49
+964,C4175,Keyboard,Electronics,1,737.0
+964,C4175,Mouse,Electronics,1,1087.39
+965,C5621,Laptop,Electronics,1,1135.49
+965,C5621,Mouse,Electronics,2,1087.39
+965,C5621,Keyboard,Electronics,1,737.0
+966,C2540,Shampoo,Personal Care,1,1153.13
+966,C2540,Conditioner,Personal Care,2,1161.1
+966,C2540,Keyboard,Electronics,1,737.0
+967,C3952,Shampoo,Personal Care,1,1153.13
+967,C3952,Conditioner,Personal Care,1,1161.1
+967,C3952,Chips,Snacks,3,1070.36
+968,C3119,Shampoo,Personal Care,1,1153.13
+968,C3119,Conditioner,Personal Care,1,1161.1
+968,C3119,Milk,Dairy,1,1120.52
+969,C3617,Shampoo,Personal Care,2,1153.13
+969,C3617,Conditioner,Personal Care,2,1161.1
+969,C3617,Butter,Dairy,2,906.7
+970,C5444,Bread,Bakery,1,866.97
+970,C5444,Milk,Dairy,1,1120.52
+970,C5444,Butter,Dairy,3,906.7
+971,C1865,Shampoo,Personal Care,1,1153.13
+971,C1865,Conditioner,Personal Care,1,1161.1
+971,C1865,Mouse,Electronics,2,1087.39
+972,C1416,Milk,Dairy,3,1120.52
+972,C1416,Bread,Bakery,1,866.97
+972,C1416,Eggs,Dairy,2,1022.53
+973,C3603,Laptop,Electronics,1,1135.49
+973,C3603,Keyboard,Electronics,1,737.0
+973,C3603,Mouse,Electronics,1,1087.39
+974,C2743,Laptop,Electronics,1,1135.49
+974,C2743,Keyboard,Electronics,2,737.0
+974,C2743,Mouse,Electronics,2,1087.39
+975,C1582,Shampoo,Personal Care,1,1153.13
+975,C1582,Conditioner,Personal Care,2,1161.1
+975,C1582,Milk,Dairy,1,1120.52
+976,C1880,Milk,Dairy,3,1120.52
+976,C1880,Bread,Bakery,2,866.97
+976,C1880,Eggs,Dairy,1,1022.53
+977,C1325,Chips,Snacks,1,1070.36
+977,C1325,Cola,Beverages,2,816.95
+977,C1325,Dip,Snacks,1,1078.74
+978,C2912,Milk,Dairy,1,1120.52
+978,C2912,Bread,Bakery,2,866.97
+978,C2912,Eggs,Dairy,2,1022.53
+979,C1988,Laptop,Electronics,2,1135.49
+979,C1988,Keyboard,Electronics,3,737.0
+979,C1988,Mouse,Electronics,1,1087.39
+980,C4616,Laptop,Electronics,1,1135.49
+980,C4616,Keyboard,Electronics,3,737.0
+980,C4616,Mouse,Electronics,3,1087.39
+981,C5898,Laptop,Electronics,1,1135.49
+981,C5898,Mouse,Electronics,1,1087.39
+981,C5898,Keyboard,Electronics,1,737.0
+982,C5684,Bread,Bakery,2,866.97
+982,C5684,Milk,Dairy,2,1120.52
+982,C5684,Butter,Dairy,1,906.7
+983,C2913,Chips,Snacks,1,1070.36
+983,C2913,Cola,Beverages,1,816.95
+983,C2913,Dip,Snacks,1,1078.74
+984,C3057,Shampoo,Personal Care,1,1153.13
+984,C3057,Conditioner,Personal Care,2,1161.1
+984,C3057,Bread,Bakery,1,866.97
+985,C4334,Bread,Bakery,1,866.97
+985,C4334,Milk,Dairy,2,1120.52
+985,C4334,Butter,Dairy,3,906.7
+986,C1002,Chips,Snacks,1,1070.36
+986,C1002,Cola,Beverages,1,816.95
+986,C1002,Dip,Snacks,2,1078.74
+987,C1662,Bread,Bakery,2,866.97
+987,C1662,Milk,Dairy,1,1120.52
+987,C1662,Butter,Dairy,1,906.7
+988,C2238,Shampoo,Personal Care,1,1153.13
+988,C2238,Conditioner,Personal Care,2,1161.1
+988,C2238,Milk,Dairy,1,1120.52
+989,C5740,Shampoo,Personal Care,2,1153.13
+989,C5740,Conditioner,Personal Care,1,1161.1
+989,C5740,Milk,Dairy,1,1120.52
+990,C2665,Shampoo,Personal Care,2,1153.13
+990,C2665,Conditioner,Personal Care,1,1161.1
+990,C2665,Chips,Snacks,2,1070.36
+991,C2317,Bread,Bakery,1,866.97
+991,C2317,Milk,Dairy,1,1120.52
+991,C2317,Butter,Dairy,3,906.7
+992,C2366,Laptop,Electronics,3,1135.49
+992,C2366,Mouse,Electronics,2,1087.39
+992,C2366,Keyboard,Electronics,1,737.0
+993,C1810,Shampoo,Personal Care,1,1153.13
+993,C1810,Conditioner,Personal Care,2,1161.1
+993,C1810,Mouse,Electronics,1,1087.39
+994,C1783,Laptop,Electronics,2,1135.49
+994,C1783,Keyboard,Electronics,1,737.0
+994,C1783,Mouse,Electronics,1,1087.39
+995,C2327,Milk,Dairy,2,1120.52
+995,C2327,Bread,Bakery,2,866.97
+995,C2327,Eggs,Dairy,2,1022.53
+996,C4866,Bread,Bakery,2,866.97
+996,C4866,Milk,Dairy,1,1120.52
+996,C4866,Butter,Dairy,2,906.7
+997,C4832,Shampoo,Personal Care,2,1153.13
+997,C4832,Conditioner,Personal Care,1,1161.1
+997,C4832,Dip,Snacks,2,1078.74
+998,C2792,Laptop,Electronics,3,1135.49
+998,C2792,Mouse,Electronics,1,1087.39
+998,C2792,Keyboard,Electronics,3,737.0
+999,C2049,Bread,Bakery,1,866.97
+999,C2049,Milk,Dairy,2,1120.52
+999,C2049,Butter,Dairy,1,906.7
+1000,C1215,Chips,Snacks,1,1070.36
+1000,C1215,Cola,Beverages,1,816.95
+1000,C1215,Dip,Snacks,1,1078.74
+1001,C4446,Shampoo,Personal Care,1,1153.13
+1001,C4446,Conditioner,Personal Care,2,1161.1
+1001,C4446,Butter,Dairy,3,906.7
+1002,C1985,Bread,Bakery,2,866.97
+1002,C1985,Milk,Dairy,1,1120.52
+1002,C1985,Butter,Dairy,3,906.7
+1003,C4261,Laptop,Electronics,2,1135.49
+1003,C4261,Keyboard,Electronics,2,737.0
+1003,C4261,Mouse,Electronics,2,1087.39
+1004,C5848,Chips,Snacks,1,1070.36
+1004,C5848,Cola,Beverages,1,816.95
+1004,C5848,Dip,Snacks,2,1078.74
+1005,C5904,Milk,Dairy,1,1120.52
+1005,C5904,Bread,Bakery,1,866.97
+1005,C5904,Eggs,Dairy,2,1022.53
+1006,C4924,Bread,Bakery,1,866.97
+1006,C4924,Milk,Dairy,2,1120.52
+1006,C4924,Butter,Dairy,1,906.7
+1007,C5953,Laptop,Electronics,2,1135.49
+1007,C5953,Mouse,Electronics,2,1087.39
+1007,C5953,Keyboard,Electronics,2,737.0
+1008,C5860,Bread,Bakery,1,866.97
+1008,C5860,Milk,Dairy,3,1120.52
+1008,C5860,Butter,Dairy,1,906.7
+1009,C5868,Shampoo,Personal Care,2,1153.13
+1009,C5868,Conditioner,Personal Care,1,1161.1
+1009,C5868,Milk,Dairy,2,1120.52
+1010,C4302,Milk,Dairy,2,1120.52
+1010,C4302,Bread,Bakery,1,866.97
+1010,C4302,Eggs,Dairy,1,1022.53
+1011,C1109,Laptop,Electronics,2,1135.49
+1011,C1109,Keyboard,Electronics,1,737.0
+1011,C1109,Mouse,Electronics,1,1087.39
+1012,C4114,Milk,Dairy,2,1120.52
+1012,C4114,Bread,Bakery,2,866.97
+1012,C4114,Eggs,Dairy,1,1022.53
+1013,C2078,Laptop,Electronics,1,1135.49
+1013,C2078,Keyboard,Electronics,3,737.0
+1013,C2078,Mouse,Electronics,1,1087.39
+1014,C3429,Chips,Snacks,2,1070.36
+1014,C3429,Cola,Beverages,1,816.95
+1014,C3429,Dip,Snacks,1,1078.74
+1015,C3366,Bread,Bakery,2,866.97
+1015,C3366,Milk,Dairy,2,1120.52
+1015,C3366,Butter,Dairy,1,906.7
+1016,C5822,Shampoo,Personal Care,3,1153.13
+1016,C5822,Conditioner,Personal Care,1,1161.1
+1016,C5822,Eggs,Dairy,2,1022.53
+1017,C3491,Bread,Bakery,1,866.97
+1017,C3491,Milk,Dairy,2,1120.52
+1017,C3491,Butter,Dairy,1,906.7
+1018,C2442,Laptop,Electronics,1,1135.49
+1018,C2442,Mouse,Electronics,3,1087.39
+1018,C2442,Keyboard,Electronics,2,737.0
+1019,C2978,Bread,Bakery,1,866.97
+1019,C2978,Milk,Dairy,1,1120.52
+1019,C2978,Butter,Dairy,3,906.7
+1020,C5230,Shampoo,Personal Care,2,1153.13
+1020,C5230,Conditioner,Personal Care,1,1161.1
+1020,C5230,Butter,Dairy,1,906.7
+1021,C2725,Laptop,Electronics,1,1135.49
+1021,C2725,Keyboard,Electronics,2,737.0
+1021,C2725,Mouse,Electronics,2,1087.39
+1022,C2380,Shampoo,Personal Care,1,1153.13
+1022,C2380,Conditioner,Personal Care,2,1161.1
+1022,C2380,Mouse,Electronics,2,1087.39
+1023,C4478,Bread,Bakery,1,866.97
+1023,C4478,Milk,Dairy,1,1120.52
+1023,C4478,Butter,Dairy,2,906.7
+1024,C3026,Chips,Snacks,1,1070.36
+1024,C3026,Cola,Beverages,3,816.95
+1024,C3026,Dip,Snacks,1,1078.74
+1025,C3825,Laptop,Electronics,1,1135.49
+1025,C3825,Mouse,Electronics,1,1087.39
+1025,C3825,Keyboard,Electronics,2,737.0
+1026,C4264,Chips,Snacks,1,1070.36
+1026,C4264,Cola,Beverages,3,816.95
+1026,C4264,Dip,Snacks,1,1078.74
+1027,C2557,Laptop,Electronics,1,1135.49
+1027,C2557,Mouse,Electronics,1,1087.39
+1027,C2557,Keyboard,Electronics,1,737.0
+1028,C3305,Chips,Snacks,3,1070.36
+1028,C3305,Cola,Beverages,3,816.95
+1028,C3305,Dip,Snacks,1,1078.74
+1029,C3192,Shampoo,Personal Care,1,1153.13
+1029,C3192,Conditioner,Personal Care,1,1161.1
+1029,C3192,Mouse,Electronics,1,1087.39
+1030,C3103,Milk,Dairy,2,1120.52
+1030,C3103,Bread,Bakery,2,866.97
+1030,C3103,Eggs,Dairy,1,1022.53
+1031,C3480,Laptop,Electronics,2,1135.49
+1031,C3480,Keyboard,Electronics,3,737.0
+1031,C3480,Mouse,Electronics,2,1087.39
+1032,C3131,Shampoo,Personal Care,1,1153.13
+1032,C3131,Conditioner,Personal Care,1,1161.1
+1032,C3131,Mouse,Electronics,2,1087.39
+1033,C3523,Shampoo,Personal Care,1,1153.13
+1033,C3523,Conditioner,Personal Care,1,1161.1
+1033,C3523,Mouse,Electronics,3,1087.39
+1034,C5817,Milk,Dairy,1,1120.52
+1034,C5817,Bread,Bakery,2,866.97
+1034,C5817,Eggs,Dairy,1,1022.53
+1035,C1873,Bread,Bakery,2,866.97
+1035,C1873,Milk,Dairy,1,1120.52
+1035,C1873,Butter,Dairy,1,906.7
+1036,C3146,Chips,Snacks,1,1070.36
+1036,C3146,Cola,Beverages,1,816.95
+1036,C3146,Dip,Snacks,1,1078.74
+1037,C5598,Shampoo,Personal Care,3,1153.13
+1037,C5598,Conditioner,Personal Care,2,1161.1
+1037,C5598,Bread,Bakery,2,866.97
+1038,C3410,Shampoo,Personal Care,2,1153.13
+1038,C3410,Conditioner,Personal Care,1,1161.1
+1038,C3410,Laptop,Electronics,1,1135.49
+1039,C1692,Shampoo,Personal Care,2,1153.13
+1039,C1692,Conditioner,Personal Care,1,1161.1
+1039,C1692,Eggs,Dairy,1,1022.53
+1040,C4602,Milk,Dairy,1,1120.52
+1040,C4602,Bread,Bakery,1,866.97
+1040,C4602,Eggs,Dairy,3,1022.53
+1041,C1373,Laptop,Electronics,1,1135.49
+1041,C1373,Mouse,Electronics,2,1087.39
+1041,C1373,Keyboard,Electronics,1,737.0
+1042,C1140,Shampoo,Personal Care,2,1153.13
+1042,C1140,Conditioner,Personal Care,1,1161.1
+1042,C1140,Mouse,Electronics,1,1087.39
+1043,C4082,Laptop,Electronics,2,1135.49
+1043,C4082,Mouse,Electronics,2,1087.39
+1043,C4082,Keyboard,Electronics,1,737.0
+1044,C2970,Shampoo,Personal Care,2,1153.13
+1044,C2970,Conditioner,Personal Care,2,1161.1
+1044,C2970,Milk,Dairy,1,1120.52
+1045,C4282,Milk,Dairy,1,1120.52
+1045,C4282,Bread,Bakery,2,866.97
+1045,C4282,Eggs,Dairy,1,1022.53
+1046,C4848,Shampoo,Personal Care,2,1153.13
+1046,C4848,Conditioner,Personal Care,1,1161.1
+1046,C4848,Cola,Beverages,2,816.95
+1047,C3301,Bread,Bakery,1,866.97
+1047,C3301,Milk,Dairy,3,1120.52
+1047,C3301,Butter,Dairy,3,906.7
+1048,C3803,Laptop,Electronics,2,1135.49
+1048,C3803,Mouse,Electronics,2,1087.39
+1048,C3803,Keyboard,Electronics,1,737.0
+1049,C2672,Shampoo,Personal Care,1,1153.13
+1049,C2672,Conditioner,Personal Care,3,1161.1
+1049,C2672,Chips,Snacks,2,1070.36
+1050,C5506,Laptop,Electronics,3,1135.49
+1050,C5506,Keyboard,Electronics,3,737.0
+1050,C5506,Mouse,Electronics,3,1087.39
+1051,C4215,Shampoo,Personal Care,1,1153.13
+1051,C4215,Conditioner,Personal Care,1,1161.1
+1051,C4215,Laptop,Electronics,2,1135.49
+1052,C5022,Bread,Bakery,3,866.97
+1052,C5022,Milk,Dairy,2,1120.52
+1052,C5022,Butter,Dairy,2,906.7
+1053,C3172,Laptop,Electronics,3,1135.49
+1053,C3172,Mouse,Electronics,2,1087.39
+1053,C3172,Keyboard,Electronics,1,737.0
+1054,C5219,Shampoo,Personal Care,2,1153.13
+1054,C5219,Conditioner,Personal Care,2,1161.1
+1054,C5219,Eggs,Dairy,1,1022.53
+1055,C4612,Bread,Bakery,3,866.97
+1055,C4612,Milk,Dairy,1,1120.52
+1055,C4612,Butter,Dairy,1,906.7
+1056,C3235,Milk,Dairy,3,1120.52
+1056,C3235,Bread,Bakery,1,866.97
+1056,C3235,Eggs,Dairy,1,1022.53
+1057,C5289,Shampoo,Personal Care,1,1153.13
+1057,C5289,Conditioner,Personal Care,1,1161.1
+1057,C5289,Dip,Snacks,3,1078.74
+1058,C5434,Shampoo,Personal Care,1,1153.13
+1058,C5434,Conditioner,Personal Care,1,1161.1
+1058,C5434,Laptop,Electronics,2,1135.49
+1059,C1329,Shampoo,Personal Care,2,1153.13
+1059,C1329,Conditioner,Personal Care,1,1161.1
+1059,C1329,Bread,Bakery,2,866.97
+1060,C4208,Shampoo,Personal Care,2,1153.13
+1060,C4208,Conditioner,Personal Care,3,1161.1
+1060,C4208,Eggs,Dairy,1,1022.53
+1061,C2892,Laptop,Electronics,2,1135.49
+1061,C2892,Mouse,Electronics,3,1087.39
+1061,C2892,Keyboard,Electronics,1,737.0
+1062,C1921,Shampoo,Personal Care,3,1153.13
+1062,C1921,Conditioner,Personal Care,3,1161.1
+1062,C1921,Cola,Beverages,2,816.95
+1063,C2307,Milk,Dairy,1,1120.52
+1063,C2307,Bread,Bakery,1,866.97
+1063,C2307,Eggs,Dairy,1,1022.53
+1064,C3184,Chips,Snacks,1,1070.36
+1064,C3184,Cola,Beverages,3,816.95
+1064,C3184,Dip,Snacks,1,1078.74
+1065,C3326,Chips,Snacks,1,1070.36
+1065,C3326,Cola,Beverages,3,816.95
+1065,C3326,Dip,Snacks,2,1078.74
+1066,C2325,Shampoo,Personal Care,1,1153.13
+1066,C2325,Conditioner,Personal Care,2,1161.1
+1066,C2325,Cola,Beverages,1,816.95
+1067,C1754,Chips,Snacks,2,1070.36
+1067,C1754,Cola,Beverages,2,816.95
+1067,C1754,Dip,Snacks,2,1078.74
+1068,C5527,Shampoo,Personal Care,1,1153.13
+1068,C5527,Conditioner,Personal Care,3,1161.1
+1068,C5527,Laptop,Electronics,1,1135.49
+1069,C3059,Chips,Snacks,1,1070.36
+1069,C3059,Cola,Beverages,3,816.95
+1069,C3059,Dip,Snacks,2,1078.74
+1070,C3098,Shampoo,Personal Care,2,1153.13
+1070,C3098,Conditioner,Personal Care,2,1161.1
+1070,C3098,Laptop,Electronics,1,1135.49
+1071,C4444,Laptop,Electronics,3,1135.49
+1071,C4444,Keyboard,Electronics,2,737.0
+1071,C4444,Mouse,Electronics,2,1087.39
+1072,C4816,Shampoo,Personal Care,1,1153.13
+1072,C4816,Conditioner,Personal Care,1,1161.1
+1072,C4816,Butter,Dairy,2,906.7
+1073,C5418,Laptop,Electronics,1,1135.49
+1073,C5418,Mouse,Electronics,1,1087.39
+1073,C5418,Keyboard,Electronics,1,737.0
+1074,C5713,Bread,Bakery,1,866.97
+1074,C5713,Milk,Dairy,2,1120.52
+1074,C5713,Butter,Dairy,3,906.7
+1075,C3830,Chips,Snacks,1,1070.36
+1075,C3830,Cola,Beverages,1,816.95
+1075,C3830,Dip,Snacks,2,1078.74
+1076,C3160,Shampoo,Personal Care,1,1153.13
+1076,C3160,Conditioner,Personal Care,3,1161.1
+1076,C3160,Bread,Bakery,3,866.97
+1077,C4126,Shampoo,Personal Care,1,1153.13
+1077,C4126,Conditioner,Personal Care,1,1161.1
+1077,C4126,Cola,Beverages,1,816.95
+1078,C3766,Bread,Bakery,1,866.97
+1078,C3766,Milk,Dairy,2,1120.52
+1078,C3766,Butter,Dairy,1,906.7
+1079,C1258,Shampoo,Personal Care,1,1153.13
+1079,C1258,Conditioner,Personal Care,3,1161.1
+1079,C1258,Chips,Snacks,1,1070.36
+1080,C5216,Milk,Dairy,1,1120.52
+1080,C5216,Bread,Bakery,2,866.97
+1080,C5216,Eggs,Dairy,1,1022.53
+1081,C2480,Bread,Bakery,2,866.97
+1081,C2480,Milk,Dairy,3,1120.52
+1081,C2480,Butter,Dairy,1,906.7
+1082,C5104,Bread,Bakery,1,866.97
+1082,C5104,Milk,Dairy,2,1120.52
+1082,C5104,Butter,Dairy,2,906.7
+1083,C2826,Shampoo,Personal Care,2,1153.13
+1083,C2826,Conditioner,Personal Care,1,1161.1
+1083,C2826,Keyboard,Electronics,2,737.0
+1084,C1866,Milk,Dairy,1,1120.52
+1084,C1866,Bread,Bakery,3,866.97
+1084,C1866,Eggs,Dairy,2,1022.53
+1085,C1716,Laptop,Electronics,1,1135.49
+1085,C1716,Mouse,Electronics,3,1087.39
+1085,C1716,Keyboard,Electronics,3,737.0
+1086,C2008,Bread,Bakery,1,866.97
+1086,C2008,Milk,Dairy,1,1120.52
+1086,C2008,Butter,Dairy,2,906.7
+1087,C5926,Milk,Dairy,1,1120.52
+1087,C5926,Bread,Bakery,1,866.97
+1087,C5926,Eggs,Dairy,1,1022.53
+1088,C4005,Bread,Bakery,1,866.97
+1088,C4005,Milk,Dairy,2,1120.52
+1088,C4005,Butter,Dairy,1,906.7
+1089,C3318,Laptop,Electronics,1,1135.49
+1089,C3318,Keyboard,Electronics,1,737.0
+1089,C3318,Mouse,Electronics,2,1087.39
+1090,C5068,Chips,Snacks,3,1070.36
+1090,C5068,Cola,Beverages,1,816.95
+1090,C5068,Dip,Snacks,1,1078.74
+1091,C1533,Laptop,Electronics,1,1135.49
+1091,C1533,Mouse,Electronics,1,1087.39
+1091,C1533,Keyboard,Electronics,2,737.0
+1092,C1973,Laptop,Electronics,1,1135.49
+1092,C1973,Mouse,Electronics,2,1087.39
+1092,C1973,Keyboard,Electronics,2,737.0
+1093,C2043,Shampoo,Personal Care,1,1153.13
+1093,C2043,Conditioner,Personal Care,2,1161.1
+1093,C2043,Butter,Dairy,1,906.7
+1094,C3107,Laptop,Electronics,1,1135.49
+1094,C3107,Mouse,Electronics,1,1087.39
+1094,C3107,Keyboard,Electronics,2,737.0
+1095,C3170,Chips,Snacks,1,1070.36
+1095,C3170,Cola,Beverages,3,816.95
+1095,C3170,Dip,Snacks,2,1078.74
+1096,C5654,Chips,Snacks,1,1070.36
+1096,C5654,Cola,Beverages,1,816.95
+1096,C5654,Dip,Snacks,1,1078.74
+1097,C2014,Bread,Bakery,1,866.97
+1097,C2014,Milk,Dairy,3,1120.52
+1097,C2014,Butter,Dairy,2,906.7
+1098,C1590,Milk,Dairy,1,1120.52
+1098,C1590,Bread,Bakery,2,866.97
+1098,C1590,Eggs,Dairy,2,1022.53
+1099,C4347,Milk,Dairy,1,1120.52
+1099,C4347,Bread,Bakery,2,866.97
+1099,C4347,Eggs,Dairy,1,1022.53
+1100,C1112,Shampoo,Personal Care,1,1153.13
+1100,C1112,Conditioner,Personal Care,1,1161.1
+1100,C1112,Keyboard,Electronics,1,737.0
+1101,C1648,Bread,Bakery,1,866.97
+1101,C1648,Milk,Dairy,3,1120.52
+1101,C1648,Butter,Dairy,1,906.7
+1102,C3962,Shampoo,Personal Care,1,1153.13
+1102,C3962,Conditioner,Personal Care,1,1161.1
+1102,C3962,Cola,Beverages,1,816.95
+1103,C5583,Milk,Dairy,2,1120.52
+1103,C5583,Bread,Bakery,2,866.97
+1103,C5583,Eggs,Dairy,2,1022.53
+1104,C1602,Bread,Bakery,2,866.97
+1104,C1602,Milk,Dairy,3,1120.52
+1104,C1602,Butter,Dairy,1,906.7
+1105,C2224,Shampoo,Personal Care,2,1153.13
+1105,C2224,Conditioner,Personal Care,2,1161.1
+1105,C2224,Keyboard,Electronics,1,737.0
+1106,C5554,Milk,Dairy,2,1120.52
+1106,C5554,Bread,Bakery,3,866.97
+1106,C5554,Eggs,Dairy,2,1022.53
+1107,C5261,Laptop,Electronics,1,1135.49
+1107,C5261,Keyboard,Electronics,1,737.0
+1107,C5261,Mouse,Electronics,1,1087.39
+1108,C4450,Laptop,Electronics,2,1135.49
+1108,C4450,Mouse,Electronics,1,1087.39
+1108,C4450,Keyboard,Electronics,1,737.0
+1109,C2821,Milk,Dairy,2,1120.52
+1109,C2821,Bread,Bakery,1,866.97
+1109,C2821,Eggs,Dairy,1,1022.53
+1110,C5616,Shampoo,Personal Care,1,1153.13
+1110,C5616,Conditioner,Personal Care,1,1161.1
+1110,C5616,Chips,Snacks,1,1070.36
+1111,C4336,Laptop,Electronics,3,1135.49
+1111,C4336,Mouse,Electronics,2,1087.39
+1111,C4336,Keyboard,Electronics,2,737.0
+1112,C1493,Chips,Snacks,2,1070.36
+1112,C1493,Cola,Beverages,2,816.95
+1112,C1493,Dip,Snacks,2,1078.74
+1113,C5605,Shampoo,Personal Care,1,1153.13
+1113,C5605,Conditioner,Personal Care,1,1161.1
+1113,C5605,Dip,Snacks,2,1078.74
+1114,C4575,Bread,Bakery,2,866.97
+1114,C4575,Milk,Dairy,1,1120.52
+1114,C4575,Butter,Dairy,1,906.7
+1115,C3038,Chips,Snacks,3,1070.36
+1115,C3038,Cola,Beverages,1,816.95
+1115,C3038,Dip,Snacks,1,1078.74
+1116,C4091,Shampoo,Personal Care,3,1153.13
+1116,C4091,Conditioner,Personal Care,2,1161.1
+1116,C4091,Dip,Snacks,3,1078.74
+1117,C3007,Laptop,Electronics,1,1135.49
+1117,C3007,Keyboard,Electronics,2,737.0
+1117,C3007,Mouse,Electronics,2,1087.39
+1118,C3842,Shampoo,Personal Care,2,1153.13
+1118,C3842,Conditioner,Personal Care,1,1161.1
+1118,C3842,Dip,Snacks,1,1078.74
+1119,C4951,Shampoo,Personal Care,1,1153.13
+1119,C4951,Conditioner,Personal Care,1,1161.1
+1119,C4951,Keyboard,Electronics,1,737.0
+1120,C3113,Laptop,Electronics,1,1135.49
+1120,C3113,Mouse,Electronics,2,1087.39
+1120,C3113,Keyboard,Electronics,2,737.0
+1121,C5956,Shampoo,Personal Care,3,1153.13
+1121,C5956,Conditioner,Personal Care,2,1161.1
+1121,C5956,Eggs,Dairy,2,1022.53
+1122,C4675,Shampoo,Personal Care,3,1153.13
+1122,C4675,Conditioner,Personal Care,3,1161.1
+1122,C4675,Laptop,Electronics,1,1135.49
+1123,C1102,Shampoo,Personal Care,1,1153.13
+1123,C1102,Conditioner,Personal Care,3,1161.1
+1123,C1102,Eggs,Dairy,1,1022.53
+1124,C4272,Laptop,Electronics,2,1135.49
+1124,C4272,Mouse,Electronics,1,1087.39
+1124,C4272,Keyboard,Electronics,3,737.0
+1125,C1802,Milk,Dairy,1,1120.52
+1125,C1802,Bread,Bakery,3,866.97
+1125,C1802,Eggs,Dairy,1,1022.53
+1126,C2264,Shampoo,Personal Care,1,1153.13
+1126,C2264,Conditioner,Personal Care,1,1161.1
+1126,C2264,Eggs,Dairy,1,1022.53
+1127,C3931,Laptop,Electronics,2,1135.49
+1127,C3931,Mouse,Electronics,3,1087.39
+1127,C3931,Keyboard,Electronics,1,737.0
+1128,C2322,Bread,Bakery,2,866.97
+1128,C2322,Milk,Dairy,2,1120.52
+1128,C2322,Butter,Dairy,3,906.7
+1129,C1203,Shampoo,Personal Care,3,1153.13
+1129,C1203,Conditioner,Personal Care,3,1161.1
+1129,C1203,Mouse,Electronics,1,1087.39
+1130,C3943,Shampoo,Personal Care,3,1153.13
+1130,C3943,Conditioner,Personal Care,2,1161.1
+1130,C3943,Dip,Snacks,2,1078.74
+1131,C1048,Laptop,Electronics,1,1135.49
+1131,C1048,Keyboard,Electronics,2,737.0
+1131,C1048,Mouse,Electronics,1,1087.39
+1132,C4760,Laptop,Electronics,1,1135.49
+1132,C4760,Mouse,Electronics,1,1087.39
+1132,C4760,Keyboard,Electronics,1,737.0
+1133,C4184,Chips,Snacks,2,1070.36
+1133,C4184,Cola,Beverages,3,816.95
+1133,C4184,Dip,Snacks,2,1078.74
+1134,C2053,Laptop,Electronics,1,1135.49
+1134,C2053,Keyboard,Electronics,1,737.0
+1134,C2053,Mouse,Electronics,1,1087.39
+1135,C3243,Shampoo,Personal Care,1,1153.13
+1135,C3243,Conditioner,Personal Care,1,1161.1
+1135,C3243,Mouse,Electronics,3,1087.39
+1136,C1502,Laptop,Electronics,1,1135.49
+1136,C1502,Mouse,Electronics,1,1087.39
+1136,C1502,Keyboard,Electronics,3,737.0
+1137,C2513,Laptop,Electronics,1,1135.49
+1137,C2513,Mouse,Electronics,1,1087.39
+1137,C2513,Keyboard,Electronics,1,737.0
+1138,C2163,Chips,Snacks,1,1070.36
+1138,C2163,Cola,Beverages,1,816.95
+1138,C2163,Dip,Snacks,1,1078.74
+1139,C5961,Bread,Bakery,1,866.97
+1139,C5961,Milk,Dairy,2,1120.52
+1139,C5961,Butter,Dairy,2,906.7
+1140,C3243,Shampoo,Personal Care,2,1153.13
+1140,C3243,Conditioner,Personal Care,1,1161.1
+1140,C3243,Bread,Bakery,1,866.97
+1141,C3935,Shampoo,Personal Care,1,1153.13
+1141,C3935,Conditioner,Personal Care,2,1161.1
+1141,C3935,Laptop,Electronics,3,1135.49
+1142,C2364,Laptop,Electronics,3,1135.49
+1142,C2364,Keyboard,Electronics,1,737.0
+1142,C2364,Mouse,Electronics,1,1087.39
+1143,C5614,Laptop,Electronics,2,1135.49
+1143,C5614,Mouse,Electronics,2,1087.39
+1143,C5614,Keyboard,Electronics,2,737.0
+1144,C1353,Laptop,Electronics,3,1135.49
+1144,C1353,Mouse,Electronics,3,1087.39
+1144,C1353,Keyboard,Electronics,1,737.0
+1145,C1215,Shampoo,Personal Care,2,1153.13
+1145,C1215,Conditioner,Personal Care,3,1161.1
+1145,C1215,Bread,Bakery,1,866.97
+1146,C5317,Bread,Bakery,1,866.97
+1146,C5317,Milk,Dairy,1,1120.52
+1146,C5317,Butter,Dairy,1,906.7
+1147,C5629,Laptop,Electronics,1,1135.49
+1147,C5629,Keyboard,Electronics,2,737.0
+1147,C5629,Mouse,Electronics,1,1087.39
+1148,C3183,Shampoo,Personal Care,3,1153.13
+1148,C3183,Conditioner,Personal Care,2,1161.1
+1148,C3183,Cola,Beverages,1,816.95
+1149,C5377,Milk,Dairy,2,1120.52
+1149,C5377,Bread,Bakery,1,866.97
+1149,C5377,Eggs,Dairy,1,1022.53
+1150,C3360,Chips,Snacks,1,1070.36
+1150,C3360,Cola,Beverages,1,816.95
+1150,C3360,Dip,Snacks,1,1078.74
+1151,C5721,Chips,Snacks,2,1070.36
+1151,C5721,Cola,Beverages,1,816.95
+1151,C5721,Dip,Snacks,3,1078.74
+1152,C4589,Milk,Dairy,2,1120.52
+1152,C4589,Bread,Bakery,2,866.97
+1152,C4589,Eggs,Dairy,2,1022.53
+1153,C4082,Milk,Dairy,2,1120.52
+1153,C4082,Bread,Bakery,3,866.97
+1153,C4082,Eggs,Dairy,1,1022.53
+1154,C1158,Milk,Dairy,2,1120.52
+1154,C1158,Bread,Bakery,3,866.97
+1154,C1158,Eggs,Dairy,2,1022.53
+1155,C4031,Laptop,Electronics,1,1135.49
+1155,C4031,Mouse,Electronics,1,1087.39
+1155,C4031,Keyboard,Electronics,1,737.0
+1156,C1991,Milk,Dairy,1,1120.52
+1156,C1991,Bread,Bakery,3,866.97
+1156,C1991,Eggs,Dairy,2,1022.53
+1157,C5844,Bread,Bakery,1,866.97
+1157,C5844,Milk,Dairy,3,1120.52
+1157,C5844,Butter,Dairy,1,906.7
+1158,C5737,Laptop,Electronics,2,1135.49
+1158,C5737,Keyboard,Electronics,2,737.0
+1158,C5737,Mouse,Electronics,2,1087.39
+1159,C1890,Laptop,Electronics,1,1135.49
+1159,C1890,Mouse,Electronics,1,1087.39
+1159,C1890,Keyboard,Electronics,2,737.0
+1160,C3823,Laptop,Electronics,1,1135.49
+1160,C3823,Mouse,Electronics,1,1087.39
+1160,C3823,Keyboard,Electronics,3,737.0
+1161,C5319,Laptop,Electronics,1,1135.49
+1161,C5319,Keyboard,Electronics,2,737.0
+1161,C5319,Mouse,Electronics,2,1087.39
+1162,C4722,Laptop,Electronics,2,1135.49
+1162,C4722,Mouse,Electronics,1,1087.39
+1162,C4722,Keyboard,Electronics,1,737.0
+1163,C5016,Bread,Bakery,3,866.97
+1163,C5016,Milk,Dairy,3,1120.52
+1163,C5016,Butter,Dairy,2,906.7
+1164,C4905,Bread,Bakery,1,866.97
+1164,C4905,Milk,Dairy,3,1120.52
+1164,C4905,Butter,Dairy,1,906.7
+1165,C1466,Bread,Bakery,1,866.97
+1165,C1466,Milk,Dairy,1,1120.52
+1165,C1466,Butter,Dairy,2,906.7
+1166,C1571,Shampoo,Personal Care,3,1153.13
+1166,C1571,Conditioner,Personal Care,1,1161.1
+1166,C1571,Keyboard,Electronics,1,737.0
+1167,C5122,Laptop,Electronics,2,1135.49
+1167,C5122,Mouse,Electronics,1,1087.39
+1167,C5122,Keyboard,Electronics,1,737.0
+1168,C5329,Milk,Dairy,1,1120.52
+1168,C5329,Bread,Bakery,1,866.97
+1168,C5329,Eggs,Dairy,2,1022.53
+1169,C1050,Shampoo,Personal Care,1,1153.13
+1169,C1050,Conditioner,Personal Care,2,1161.1
+1169,C1050,Chips,Snacks,1,1070.36
+1170,C3121,Laptop,Electronics,2,1135.49
+1170,C3121,Mouse,Electronics,1,1087.39
+1170,C3121,Keyboard,Electronics,1,737.0
+1171,C5926,Laptop,Electronics,2,1135.49
+1171,C5926,Mouse,Electronics,1,1087.39
+1171,C5926,Keyboard,Electronics,1,737.0
+1172,C1906,Bread,Bakery,3,866.97
+1172,C1906,Milk,Dairy,3,1120.52
+1172,C1906,Butter,Dairy,1,906.7
+1173,C3912,Shampoo,Personal Care,2,1153.13
+1173,C3912,Conditioner,Personal Care,1,1161.1
+1173,C3912,Chips,Snacks,1,1070.36
+1174,C1014,Laptop,Electronics,1,1135.49
+1174,C1014,Mouse,Electronics,1,1087.39
+1174,C1014,Keyboard,Electronics,2,737.0
+1175,C5548,Shampoo,Personal Care,3,1153.13
+1175,C5548,Conditioner,Personal Care,2,1161.1
+1175,C5548,Mouse,Electronics,2,1087.39
+1176,C2852,Milk,Dairy,1,1120.52
+1176,C2852,Bread,Bakery,1,866.97
+1176,C2852,Eggs,Dairy,2,1022.53
+1177,C4386,Milk,Dairy,2,1120.52
+1177,C4386,Bread,Bakery,1,866.97
+1177,C4386,Eggs,Dairy,2,1022.53
+1178,C2119,Shampoo,Personal Care,2,1153.13
+1178,C2119,Conditioner,Personal Care,1,1161.1
+1178,C2119,Bread,Bakery,1,866.97
+1179,C1610,Chips,Snacks,3,1070.36
+1179,C1610,Cola,Beverages,2,816.95
+1179,C1610,Dip,Snacks,1,1078.74
+1180,C1270,Laptop,Electronics,1,1135.49
+1180,C1270,Keyboard,Electronics,2,737.0
+1180,C1270,Mouse,Electronics,1,1087.39
+1181,C5091,Milk,Dairy,2,1120.52
+1181,C5091,Bread,Bakery,1,866.97
+1181,C5091,Eggs,Dairy,2,1022.53
+1182,C4679,Bread,Bakery,2,866.97
+1182,C4679,Milk,Dairy,1,1120.52
+1182,C4679,Butter,Dairy,1,906.7
+1183,C2498,Shampoo,Personal Care,1,1153.13
+1183,C2498,Conditioner,Personal Care,3,1161.1
+1183,C2498,Milk,Dairy,3,1120.52
+1184,C2556,Laptop,Electronics,2,1135.49
+1184,C2556,Mouse,Electronics,2,1087.39
+1184,C2556,Keyboard,Electronics,2,737.0
+1185,C3510,Shampoo,Personal Care,2,1153.13
+1185,C3510,Conditioner,Personal Care,1,1161.1
+1185,C3510,Dip,Snacks,2,1078.74
+1186,C1666,Shampoo,Personal Care,2,1153.13
+1186,C1666,Conditioner,Personal Care,2,1161.1
+1186,C1666,Cola,Beverages,3,816.95
+1187,C4940,Chips,Snacks,1,1070.36
+1187,C4940,Cola,Beverages,1,816.95
+1187,C4940,Dip,Snacks,1,1078.74
+1188,C4580,Bread,Bakery,3,866.97
+1188,C4580,Milk,Dairy,1,1120.52
+1188,C4580,Butter,Dairy,1,906.7
+1189,C5247,Laptop,Electronics,3,1135.49
+1189,C5247,Keyboard,Electronics,1,737.0
+1189,C5247,Mouse,Electronics,2,1087.39
+1190,C4950,Laptop,Electronics,2,1135.49
+1190,C4950,Keyboard,Electronics,3,737.0
+1190,C4950,Mouse,Electronics,1,1087.39
+1191,C5433,Shampoo,Personal Care,3,1153.13
+1191,C5433,Conditioner,Personal Care,1,1161.1
+1191,C5433,Mouse,Electronics,1,1087.39
+1192,C2603,Laptop,Electronics,2,1135.49
+1192,C2603,Mouse,Electronics,2,1087.39
+1192,C2603,Keyboard,Electronics,1,737.0
+1193,C4208,Chips,Snacks,2,1070.36
+1193,C4208,Cola,Beverages,1,816.95
+1193,C4208,Dip,Snacks,1,1078.74
+1194,C3178,Bread,Bakery,3,866.97
+1194,C3178,Milk,Dairy,3,1120.52
+1194,C3178,Butter,Dairy,2,906.7
+1195,C3286,Shampoo,Personal Care,2,1153.13
+1195,C3286,Conditioner,Personal Care,2,1161.1
+1195,C3286,Butter,Dairy,1,906.7
+1196,C3968,Shampoo,Personal Care,1,1153.13
+1196,C3968,Conditioner,Personal Care,2,1161.1
+1196,C3968,Eggs,Dairy,2,1022.53
+1197,C2594,Laptop,Electronics,1,1135.49
+1197,C2594,Mouse,Electronics,1,1087.39
+1197,C2594,Keyboard,Electronics,3,737.0
+1198,C5429,Laptop,Electronics,1,1135.49
+1198,C5429,Keyboard,Electronics,2,737.0
+1198,C5429,Mouse,Electronics,1,1087.39
+1199,C3944,Chips,Snacks,1,1070.36
+1199,C3944,Cola,Beverages,2,816.95
+1199,C3944,Dip,Snacks,1,1078.74
+1200,C5461,Laptop,Electronics,3,1135.49
+1200,C5461,Mouse,Electronics,2,1087.39
+1200,C5461,Keyboard,Electronics,1,737.0
+1201,C1126,Chips,Snacks,1,1070.36
+1201,C1126,Cola,Beverages,2,816.95
+1201,C1126,Dip,Snacks,1,1078.74
+1202,C1615,Chips,Snacks,1,1070.36
+1202,C1615,Cola,Beverages,2,816.95
+1202,C1615,Dip,Snacks,2,1078.74
+1203,C5572,Chips,Snacks,1,1070.36
+1203,C5572,Cola,Beverages,1,816.95
+1203,C5572,Dip,Snacks,2,1078.74
+1204,C5896,Chips,Snacks,1,1070.36
+1204,C5896,Cola,Beverages,1,816.95
+1204,C5896,Dip,Snacks,1,1078.74
+1205,C5452,Chips,Snacks,1,1070.36
+1205,C5452,Cola,Beverages,1,816.95
+1205,C5452,Dip,Snacks,1,1078.74
+1206,C3657,Chips,Snacks,2,1070.36
+1206,C3657,Cola,Beverages,2,816.95
+1206,C3657,Dip,Snacks,1,1078.74
+1207,C1763,Laptop,Electronics,1,1135.49
+1207,C1763,Mouse,Electronics,2,1087.39
+1207,C1763,Keyboard,Electronics,3,737.0
+1208,C1398,Shampoo,Personal Care,2,1153.13
+1208,C1398,Conditioner,Personal Care,1,1161.1
+1208,C1398,Chips,Snacks,2,1070.36
+1209,C5195,Bread,Bakery,2,866.97
+1209,C5195,Milk,Dairy,2,1120.52
+1209,C5195,Butter,Dairy,1,906.7
+1210,C3625,Laptop,Electronics,2,1135.49
+1210,C3625,Keyboard,Electronics,1,737.0
+1210,C3625,Mouse,Electronics,1,1087.39
+1211,C2967,Laptop,Electronics,1,1135.49
+1211,C2967,Keyboard,Electronics,1,737.0
+1211,C2967,Mouse,Electronics,1,1087.39
+1212,C1353,Bread,Bakery,1,866.97
+1212,C1353,Milk,Dairy,1,1120.52
+1212,C1353,Butter,Dairy,1,906.7
+1213,C2600,Shampoo,Personal Care,1,1153.13
+1213,C2600,Conditioner,Personal Care,1,1161.1
+1213,C2600,Cola,Beverages,1,816.95
+1214,C4759,Laptop,Electronics,1,1135.49
+1214,C4759,Mouse,Electronics,2,1087.39
+1214,C4759,Keyboard,Electronics,2,737.0
+1215,C3727,Laptop,Electronics,2,1135.49
+1215,C3727,Keyboard,Electronics,2,737.0
+1215,C3727,Mouse,Electronics,3,1087.39
+1216,C4980,Laptop,Electronics,1,1135.49
+1216,C4980,Mouse,Electronics,1,1087.39
+1216,C4980,Keyboard,Electronics,2,737.0
+1217,C1073,Shampoo,Personal Care,3,1153.13
+1217,C1073,Conditioner,Personal Care,2,1161.1
+1217,C1073,Butter,Dairy,1,906.7
+1218,C2968,Laptop,Electronics,1,1135.49
+1218,C2968,Keyboard,Electronics,1,737.0
+1218,C2968,Mouse,Electronics,2,1087.39
+1219,C2525,Shampoo,Personal Care,1,1153.13
+1219,C2525,Conditioner,Personal Care,2,1161.1
+1219,C2525,Cola,Beverages,1,816.95
+1220,C2791,Shampoo,Personal Care,1,1153.13
+1220,C2791,Conditioner,Personal Care,1,1161.1
+1220,C2791,Butter,Dairy,2,906.7
+1221,C4859,Shampoo,Personal Care,1,1153.13
+1221,C4859,Conditioner,Personal Care,1,1161.1
+1221,C4859,Bread,Bakery,2,866.97
+1222,C1084,Laptop,Electronics,1,1135.49
+1222,C1084,Mouse,Electronics,1,1087.39
+1222,C1084,Keyboard,Electronics,1,737.0
+1223,C3998,Laptop,Electronics,3,1135.49
+1223,C3998,Keyboard,Electronics,1,737.0
+1223,C3998,Mouse,Electronics,1,1087.39
+1224,C1407,Laptop,Electronics,1,1135.49
+1224,C1407,Keyboard,Electronics,2,737.0
+1224,C1407,Mouse,Electronics,1,1087.39
+1225,C3068,Shampoo,Personal Care,3,1153.13
+1225,C3068,Conditioner,Personal Care,1,1161.1
+1225,C3068,Chips,Snacks,3,1070.36
+1226,C3955,Shampoo,Personal Care,2,1153.13
+1226,C3955,Conditioner,Personal Care,3,1161.1
+1226,C3955,Chips,Snacks,3,1070.36
+1227,C4298,Milk,Dairy,1,1120.52
+1227,C4298,Bread,Bakery,2,866.97
+1227,C4298,Eggs,Dairy,2,1022.53
+1228,C3379,Shampoo,Personal Care,1,1153.13
+1228,C3379,Conditioner,Personal Care,2,1161.1
+1228,C3379,Cola,Beverages,1,816.95
+1229,C1195,Bread,Bakery,1,866.97
+1229,C1195,Milk,Dairy,1,1120.52
+1229,C1195,Butter,Dairy,2,906.7
+1230,C5560,Shampoo,Personal Care,3,1153.13
+1230,C5560,Conditioner,Personal Care,1,1161.1
+1230,C5560,Eggs,Dairy,2,1022.53
+1231,C2925,Chips,Snacks,2,1070.36
+1231,C2925,Cola,Beverages,1,816.95
+1231,C2925,Dip,Snacks,1,1078.74
+1232,C2009,Chips,Snacks,1,1070.36
+1232,C2009,Cola,Beverages,2,816.95
+1232,C2009,Dip,Snacks,2,1078.74
+1233,C2903,Laptop,Electronics,1,1135.49
+1233,C2903,Mouse,Electronics,1,1087.39
+1233,C2903,Keyboard,Electronics,2,737.0
+1234,C2466,Milk,Dairy,1,1120.52
+1234,C2466,Bread,Bakery,2,866.97
+1234,C2466,Eggs,Dairy,2,1022.53
+1235,C1475,Shampoo,Personal Care,1,1153.13
+1235,C1475,Conditioner,Personal Care,2,1161.1
+1235,C1475,Bread,Bakery,2,866.97
+1236,C4791,Milk,Dairy,1,1120.52
+1236,C4791,Bread,Bakery,3,866.97
+1236,C4791,Eggs,Dairy,1,1022.53
+1237,C4937,Bread,Bakery,1,866.97
+1237,C4937,Milk,Dairy,1,1120.52
+1237,C4937,Butter,Dairy,2,906.7
+1238,C3909,Milk,Dairy,1,1120.52
+1238,C3909,Bread,Bakery,2,866.97
+1238,C3909,Eggs,Dairy,1,1022.53
+1239,C3539,Chips,Snacks,2,1070.36
+1239,C3539,Cola,Beverages,3,816.95
+1239,C3539,Dip,Snacks,1,1078.74
+1240,C5759,Shampoo,Personal Care,1,1153.13
+1240,C5759,Conditioner,Personal Care,1,1161.1
+1240,C5759,Bread,Bakery,1,866.97
+1241,C4319,Bread,Bakery,1,866.97
+1241,C4319,Milk,Dairy,1,1120.52
+1241,C4319,Butter,Dairy,3,906.7
+1242,C1105,Bread,Bakery,3,866.97
+1242,C1105,Milk,Dairy,1,1120.52
+1242,C1105,Butter,Dairy,2,906.7
+1243,C3631,Laptop,Electronics,1,1135.49
+1243,C3631,Keyboard,Electronics,3,737.0
+1243,C3631,Mouse,Electronics,2,1087.39
+1244,C5269,Bread,Bakery,2,866.97
+1244,C5269,Milk,Dairy,2,1120.52
+1244,C5269,Butter,Dairy,1,906.7
+1245,C2428,Milk,Dairy,1,1120.52
+1245,C2428,Bread,Bakery,1,866.97
+1245,C2428,Eggs,Dairy,1,1022.53
+1246,C3509,Shampoo,Personal Care,1,1153.13
+1246,C3509,Conditioner,Personal Care,1,1161.1
+1246,C3509,Dip,Snacks,2,1078.74
+1247,C3927,Milk,Dairy,1,1120.52
+1247,C3927,Bread,Bakery,1,866.97
+1247,C3927,Eggs,Dairy,1,1022.53
+1248,C2838,Shampoo,Personal Care,2,1153.13
+1248,C2838,Conditioner,Personal Care,3,1161.1
+1248,C2838,Laptop,Electronics,3,1135.49
+1249,C3449,Bread,Bakery,1,866.97
+1249,C3449,Milk,Dairy,1,1120.52
+1249,C3449,Butter,Dairy,2,906.7
+1250,C2857,Milk,Dairy,2,1120.52
+1250,C2857,Bread,Bakery,2,866.97
+1250,C2857,Eggs,Dairy,1,1022.53
+1251,C5306,Milk,Dairy,2,1120.52
+1251,C5306,Bread,Bakery,2,866.97
+1251,C5306,Eggs,Dairy,1,1022.53
+1252,C4753,Laptop,Electronics,1,1135.49
+1252,C4753,Keyboard,Electronics,2,737.0
+1252,C4753,Mouse,Electronics,2,1087.39
+1253,C4961,Shampoo,Personal Care,3,1153.13
+1253,C4961,Conditioner,Personal Care,1,1161.1
+1253,C4961,Chips,Snacks,1,1070.36
+1254,C2305,Shampoo,Personal Care,1,1153.13
+1254,C2305,Conditioner,Personal Care,1,1161.1
+1254,C2305,Butter,Dairy,2,906.7
+1255,C5916,Bread,Bakery,3,866.97
+1255,C5916,Milk,Dairy,3,1120.52
+1255,C5916,Butter,Dairy,2,906.7
+1256,C3548,Milk,Dairy,3,1120.52
+1256,C3548,Bread,Bakery,1,866.97
+1256,C3548,Eggs,Dairy,2,1022.53
+1257,C2278,Shampoo,Personal Care,2,1153.13
+1257,C2278,Conditioner,Personal Care,2,1161.1
+1257,C2278,Cola,Beverages,1,816.95
+1258,C2108,Milk,Dairy,1,1120.52
+1258,C2108,Bread,Bakery,1,866.97
+1258,C2108,Eggs,Dairy,2,1022.53
+1259,C2949,Laptop,Electronics,3,1135.49
+1259,C2949,Mouse,Electronics,1,1087.39
+1259,C2949,Keyboard,Electronics,3,737.0
+1260,C2854,Laptop,Electronics,2,1135.49
+1260,C2854,Keyboard,Electronics,2,737.0
+1260,C2854,Mouse,Electronics,1,1087.39
+1261,C2648,Bread,Bakery,1,866.97
+1261,C2648,Milk,Dairy,1,1120.52
+1261,C2648,Butter,Dairy,1,906.7
+1262,C2166,Laptop,Electronics,1,1135.49
+1262,C2166,Keyboard,Electronics,1,737.0
+1262,C2166,Mouse,Electronics,2,1087.39
+1263,C2101,Laptop,Electronics,1,1135.49
+1263,C2101,Mouse,Electronics,1,1087.39
+1263,C2101,Keyboard,Electronics,1,737.0
+1264,C5528,Laptop,Electronics,1,1135.49
+1264,C5528,Keyboard,Electronics,1,737.0
+1264,C5528,Mouse,Electronics,1,1087.39
+1265,C3317,Bread,Bakery,2,866.97
+1265,C3317,Milk,Dairy,1,1120.52
+1265,C3317,Butter,Dairy,1,906.7
+1266,C3588,Laptop,Electronics,2,1135.49
+1266,C3588,Mouse,Electronics,1,1087.39
+1266,C3588,Keyboard,Electronics,1,737.0
+1267,C4362,Milk,Dairy,2,1120.52
+1267,C4362,Bread,Bakery,2,866.97
+1267,C4362,Eggs,Dairy,2,1022.53
+1268,C3836,Bread,Bakery,1,866.97
+1268,C3836,Milk,Dairy,1,1120.52
+1268,C3836,Butter,Dairy,1,906.7
+1269,C1710,Bread,Bakery,1,866.97
+1269,C1710,Milk,Dairy,1,1120.52
+1269,C1710,Butter,Dairy,2,906.7
+1270,C5492,Shampoo,Personal Care,1,1153.13
+1270,C5492,Conditioner,Personal Care,2,1161.1
+1270,C5492,Milk,Dairy,2,1120.52
+1271,C5835,Shampoo,Personal Care,1,1153.13
+1271,C5835,Conditioner,Personal Care,3,1161.1
+1271,C5835,Butter,Dairy,2,906.7
+1272,C2988,Chips,Snacks,1,1070.36
+1272,C2988,Cola,Beverages,2,816.95
+1272,C2988,Dip,Snacks,2,1078.74
+1273,C5785,Shampoo,Personal Care,3,1153.13
+1273,C5785,Conditioner,Personal Care,1,1161.1
+1273,C5785,Dip,Snacks,2,1078.74
+1274,C4976,Laptop,Electronics,2,1135.49
+1274,C4976,Mouse,Electronics,1,1087.39
+1274,C4976,Keyboard,Electronics,2,737.0
+1275,C4111,Laptop,Electronics,1,1135.49
+1275,C4111,Mouse,Electronics,1,1087.39
+1275,C4111,Keyboard,Electronics,3,737.0
+1276,C2112,Shampoo,Personal Care,1,1153.13
+1276,C2112,Conditioner,Personal Care,1,1161.1
+1276,C2112,Mouse,Electronics,1,1087.39
+1277,C5631,Laptop,Electronics,2,1135.49
+1277,C5631,Keyboard,Electronics,1,737.0
+1277,C5631,Mouse,Electronics,3,1087.39
+1278,C3604,Milk,Dairy,3,1120.52
+1278,C3604,Bread,Bakery,1,866.97
+1278,C3604,Eggs,Dairy,1,1022.53
+1279,C3635,Laptop,Electronics,2,1135.49
+1279,C3635,Keyboard,Electronics,2,737.0
+1279,C3635,Mouse,Electronics,3,1087.39
+1280,C1360,Bread,Bakery,1,866.97
+1280,C1360,Milk,Dairy,2,1120.52
+1280,C1360,Butter,Dairy,2,906.7
+1281,C4726,Laptop,Electronics,2,1135.49
+1281,C4726,Mouse,Electronics,2,1087.39
+1281,C4726,Keyboard,Electronics,2,737.0
+1282,C3182,Shampoo,Personal Care,2,1153.13
+1282,C3182,Conditioner,Personal Care,1,1161.1
+1282,C3182,Cola,Beverages,2,816.95
+1283,C4333,Milk,Dairy,1,1120.52
+1283,C4333,Bread,Bakery,2,866.97
+1283,C4333,Eggs,Dairy,1,1022.53
+1284,C5059,Laptop,Electronics,3,1135.49
+1284,C5059,Keyboard,Electronics,3,737.0
+1284,C5059,Mouse,Electronics,1,1087.39
+1285,C2401,Shampoo,Personal Care,2,1153.13
+1285,C2401,Conditioner,Personal Care,2,1161.1
+1285,C2401,Butter,Dairy,2,906.7
+1286,C1823,Laptop,Electronics,2,1135.49
+1286,C1823,Keyboard,Electronics,2,737.0
+1286,C1823,Mouse,Electronics,1,1087.39
+1287,C3543,Chips,Snacks,2,1070.36
+1287,C3543,Cola,Beverages,1,816.95
+1287,C3543,Dip,Snacks,1,1078.74
+1288,C2703,Laptop,Electronics,1,1135.49
+1288,C2703,Mouse,Electronics,2,1087.39
+1288,C2703,Keyboard,Electronics,3,737.0
+1289,C1245,Shampoo,Personal Care,3,1153.13
+1289,C1245,Conditioner,Personal Care,2,1161.1
+1289,C1245,Chips,Snacks,1,1070.36
+1290,C4615,Bread,Bakery,3,866.97
+1290,C4615,Milk,Dairy,2,1120.52
+1290,C4615,Butter,Dairy,1,906.7
+1291,C4428,Milk,Dairy,2,1120.52
+1291,C4428,Bread,Bakery,1,866.97
+1291,C4428,Eggs,Dairy,2,1022.53
+1292,C5409,Shampoo,Personal Care,2,1153.13
+1292,C5409,Conditioner,Personal Care,2,1161.1
+1292,C5409,Keyboard,Electronics,1,737.0
+1293,C2310,Shampoo,Personal Care,2,1153.13
+1293,C2310,Conditioner,Personal Care,3,1161.1
+1293,C2310,Chips,Snacks,1,1070.36
+1294,C3742,Chips,Snacks,1,1070.36
+1294,C3742,Cola,Beverages,2,816.95
+1294,C3742,Dip,Snacks,3,1078.74
+1295,C4865,Bread,Bakery,2,866.97
+1295,C4865,Milk,Dairy,3,1120.52
+1295,C4865,Butter,Dairy,2,906.7
+1296,C5880,Shampoo,Personal Care,2,1153.13
+1296,C5880,Conditioner,Personal Care,3,1161.1
+1296,C5880,Dip,Snacks,3,1078.74
+1297,C5835,Shampoo,Personal Care,1,1153.13
+1297,C5835,Conditioner,Personal Care,1,1161.1
+1297,C5835,Dip,Snacks,3,1078.74
+1298,C3142,Milk,Dairy,2,1120.52
+1298,C3142,Bread,Bakery,1,866.97
+1298,C3142,Eggs,Dairy,1,1022.53
+1299,C2441,Laptop,Electronics,3,1135.49
+1299,C2441,Mouse,Electronics,2,1087.39
+1299,C2441,Keyboard,Electronics,1,737.0
+1300,C2213,Bread,Bakery,3,866.97
+1300,C2213,Milk,Dairy,1,1120.52
+1300,C2213,Butter,Dairy,1,906.7
+1301,C1878,Bread,Bakery,2,866.97
+1301,C1878,Milk,Dairy,2,1120.52
+1301,C1878,Butter,Dairy,1,906.7
+1302,C4333,Bread,Bakery,1,866.97
+1302,C4333,Milk,Dairy,3,1120.52
+1302,C4333,Butter,Dairy,2,906.7
+1303,C3689,Laptop,Electronics,3,1135.49
+1303,C3689,Mouse,Electronics,1,1087.39
+1303,C3689,Keyboard,Electronics,2,737.0
+1304,C5050,Milk,Dairy,2,1120.52
+1304,C5050,Bread,Bakery,2,866.97
+1304,C5050,Eggs,Dairy,2,1022.53
+1305,C4519,Shampoo,Personal Care,1,1153.13
+1305,C4519,Conditioner,Personal Care,3,1161.1
+1305,C4519,Cola,Beverages,3,816.95
+1306,C3806,Bread,Bakery,2,866.97
+1306,C3806,Milk,Dairy,1,1120.52
+1306,C3806,Butter,Dairy,2,906.7
+1307,C5356,Laptop,Electronics,1,1135.49
+1307,C5356,Keyboard,Electronics,2,737.0
+1307,C5356,Mouse,Electronics,2,1087.39
+1308,C4131,Shampoo,Personal Care,3,1153.13
+1308,C4131,Conditioner,Personal Care,1,1161.1
+1308,C4131,Dip,Snacks,3,1078.74
+1309,C2372,Chips,Snacks,1,1070.36
+1309,C2372,Cola,Beverages,2,816.95
+1309,C2372,Dip,Snacks,3,1078.74
+1310,C5918,Bread,Bakery,2,866.97
+1310,C5918,Milk,Dairy,1,1120.52
+1310,C5918,Butter,Dairy,2,906.7
+1311,C1272,Laptop,Electronics,1,1135.49
+1311,C1272,Keyboard,Electronics,1,737.0
+1311,C1272,Mouse,Electronics,2,1087.39
+1312,C1639,Shampoo,Personal Care,1,1153.13
+1312,C1639,Conditioner,Personal Care,1,1161.1
+1312,C1639,Laptop,Electronics,2,1135.49
+1313,C3593,Shampoo,Personal Care,2,1153.13
+1313,C3593,Conditioner,Personal Care,2,1161.1
+1313,C3593,Chips,Snacks,1,1070.36
+1314,C5336,Laptop,Electronics,2,1135.49
+1314,C5336,Keyboard,Electronics,2,737.0
+1314,C5336,Mouse,Electronics,1,1087.39
+1315,C3591,Shampoo,Personal Care,2,1153.13
+1315,C3591,Conditioner,Personal Care,1,1161.1
+1315,C3591,Keyboard,Electronics,2,737.0
+1316,C3577,Shampoo,Personal Care,2,1153.13
+1316,C3577,Conditioner,Personal Care,1,1161.1
+1316,C3577,Keyboard,Electronics,2,737.0
+1317,C4744,Shampoo,Personal Care,1,1153.13
+1317,C4744,Conditioner,Personal Care,3,1161.1
+1317,C4744,Keyboard,Electronics,2,737.0
+1318,C2267,Shampoo,Personal Care,1,1153.13
+1318,C2267,Conditioner,Personal Care,2,1161.1
+1318,C2267,Milk,Dairy,2,1120.52
+1319,C1368,Chips,Snacks,3,1070.36
+1319,C1368,Cola,Beverages,3,816.95
+1319,C1368,Dip,Snacks,2,1078.74
+1320,C4590,Shampoo,Personal Care,2,1153.13
+1320,C4590,Conditioner,Personal Care,1,1161.1
+1320,C4590,Cola,Beverages,2,816.95
+1321,C2907,Shampoo,Personal Care,2,1153.13
+1321,C2907,Conditioner,Personal Care,1,1161.1
+1321,C2907,Bread,Bakery,2,866.97
+1322,C3766,Shampoo,Personal Care,2,1153.13
+1322,C3766,Conditioner,Personal Care,3,1161.1
+1322,C3766,Milk,Dairy,2,1120.52
+1323,C5630,Shampoo,Personal Care,1,1153.13
+1323,C5630,Conditioner,Personal Care,2,1161.1
+1323,C5630,Cola,Beverages,1,816.95
+1324,C3610,Laptop,Electronics,1,1135.49
+1324,C3610,Mouse,Electronics,2,1087.39
+1324,C3610,Keyboard,Electronics,1,737.0
+1325,C4325,Laptop,Electronics,2,1135.49
+1325,C4325,Mouse,Electronics,3,1087.39
+1325,C4325,Keyboard,Electronics,3,737.0
+1326,C1004,Laptop,Electronics,2,1135.49
+1326,C1004,Keyboard,Electronics,1,737.0
+1326,C1004,Mouse,Electronics,1,1087.39
+1327,C3279,Laptop,Electronics,1,1135.49
+1327,C3279,Mouse,Electronics,2,1087.39
+1327,C3279,Keyboard,Electronics,1,737.0
+1328,C4129,Chips,Snacks,1,1070.36
+1328,C4129,Cola,Beverages,1,816.95
+1328,C4129,Dip,Snacks,2,1078.74
+1329,C2307,Laptop,Electronics,3,1135.49
+1329,C2307,Keyboard,Electronics,1,737.0
+1329,C2307,Mouse,Electronics,3,1087.39
+1330,C1986,Shampoo,Personal Care,1,1153.13
+1330,C1986,Conditioner,Personal Care,1,1161.1
+1330,C1986,Milk,Dairy,1,1120.52
+1331,C1494,Laptop,Electronics,3,1135.49
+1331,C1494,Mouse,Electronics,3,1087.39
+1331,C1494,Keyboard,Electronics,3,737.0
+1332,C2909,Laptop,Electronics,1,1135.49
+1332,C2909,Mouse,Electronics,1,1087.39
+1332,C2909,Keyboard,Electronics,1,737.0
+1333,C3425,Chips,Snacks,1,1070.36
+1333,C3425,Cola,Beverages,3,816.95
+1333,C3425,Dip,Snacks,3,1078.74
+1334,C2106,Bread,Bakery,2,866.97
+1334,C2106,Milk,Dairy,1,1120.52
+1334,C2106,Butter,Dairy,3,906.7
+1335,C1198,Chips,Snacks,1,1070.36
+1335,C1198,Cola,Beverages,1,816.95
+1335,C1198,Dip,Snacks,1,1078.74
+1336,C5283,Bread,Bakery,3,866.97
+1336,C5283,Milk,Dairy,1,1120.52
+1336,C5283,Butter,Dairy,3,906.7
+1337,C2534,Milk,Dairy,1,1120.52
+1337,C2534,Bread,Bakery,1,866.97
+1337,C2534,Eggs,Dairy,1,1022.53
+1338,C1348,Shampoo,Personal Care,1,1153.13
+1338,C1348,Conditioner,Personal Care,1,1161.1
+1338,C1348,Milk,Dairy,1,1120.52
+1339,C2883,Bread,Bakery,1,866.97
+1339,C2883,Milk,Dairy,2,1120.52
+1339,C2883,Butter,Dairy,3,906.7
+1340,C3610,Laptop,Electronics,3,1135.49
+1340,C3610,Keyboard,Electronics,1,737.0
+1340,C3610,Mouse,Electronics,1,1087.39
+1341,C1462,Shampoo,Personal Care,2,1153.13
+1341,C1462,Conditioner,Personal Care,2,1161.1
+1341,C1462,Dip,Snacks,1,1078.74
+1342,C2517,Milk,Dairy,1,1120.52
+1342,C2517,Bread,Bakery,2,866.97
+1342,C2517,Eggs,Dairy,1,1022.53
+1343,C2973,Laptop,Electronics,1,1135.49
+1343,C2973,Keyboard,Electronics,2,737.0
+1343,C2973,Mouse,Electronics,1,1087.39
+1344,C5967,Chips,Snacks,1,1070.36
+1344,C5967,Cola,Beverages,1,816.95
+1344,C5967,Dip,Snacks,1,1078.74
+1345,C5194,Shampoo,Personal Care,1,1153.13
+1345,C5194,Conditioner,Personal Care,2,1161.1
+1345,C5194,Chips,Snacks,3,1070.36
+1346,C5692,Laptop,Electronics,2,1135.49
+1346,C5692,Mouse,Electronics,2,1087.39
+1346,C5692,Keyboard,Electronics,2,737.0
+1347,C4728,Laptop,Electronics,1,1135.49
+1347,C4728,Mouse,Electronics,1,1087.39
+1347,C4728,Keyboard,Electronics,1,737.0
+1348,C5894,Laptop,Electronics,1,1135.49
+1348,C5894,Mouse,Electronics,1,1087.39
+1348,C5894,Keyboard,Electronics,1,737.0
+1349,C3868,Milk,Dairy,2,1120.52
+1349,C3868,Bread,Bakery,3,866.97
+1349,C3868,Eggs,Dairy,1,1022.53
+1350,C5554,Laptop,Electronics,2,1135.49
+1350,C5554,Keyboard,Electronics,1,737.0
+1350,C5554,Mouse,Electronics,1,1087.39
+1351,C3394,Milk,Dairy,1,1120.52
+1351,C3394,Bread,Bakery,1,866.97
+1351,C3394,Eggs,Dairy,1,1022.53
+1352,C4913,Laptop,Electronics,1,1135.49
+1352,C4913,Mouse,Electronics,3,1087.39
+1352,C4913,Keyboard,Electronics,1,737.0
+1353,C2280,Laptop,Electronics,2,1135.49
+1353,C2280,Keyboard,Electronics,2,737.0
+1353,C2280,Mouse,Electronics,3,1087.39
+1354,C2794,Shampoo,Personal Care,1,1153.13
+1354,C2794,Conditioner,Personal Care,3,1161.1
+1354,C2794,Chips,Snacks,2,1070.36
+1355,C1790,Shampoo,Personal Care,1,1153.13
+1355,C1790,Conditioner,Personal Care,1,1161.1
+1355,C1790,Bread,Bakery,1,866.97
+1356,C3817,Shampoo,Personal Care,2,1153.13
+1356,C3817,Conditioner,Personal Care,2,1161.1
+1356,C3817,Laptop,Electronics,2,1135.49
+1357,C4885,Shampoo,Personal Care,2,1153.13
+1357,C4885,Conditioner,Personal Care,2,1161.1
+1357,C4885,Bread,Bakery,3,866.97
+1358,C2913,Milk,Dairy,1,1120.52
+1358,C2913,Bread,Bakery,2,866.97
+1358,C2913,Eggs,Dairy,3,1022.53
+1359,C2467,Laptop,Electronics,2,1135.49
+1359,C2467,Mouse,Electronics,2,1087.39
+1359,C2467,Keyboard,Electronics,1,737.0
+1360,C1033,Milk,Dairy,1,1120.52
+1360,C1033,Bread,Bakery,3,866.97
+1360,C1033,Eggs,Dairy,2,1022.53
+1361,C2454,Shampoo,Personal Care,3,1153.13
+1361,C2454,Conditioner,Personal Care,3,1161.1
+1361,C2454,Mouse,Electronics,3,1087.39
+1362,C5007,Bread,Bakery,1,866.97
+1362,C5007,Milk,Dairy,3,1120.52
+1362,C5007,Butter,Dairy,3,906.7
+1363,C2522,Chips,Snacks,3,1070.36
+1363,C2522,Cola,Beverages,1,816.95
+1363,C2522,Dip,Snacks,1,1078.74
+1364,C5683,Milk,Dairy,1,1120.52
+1364,C5683,Bread,Bakery,3,866.97
+1364,C5683,Eggs,Dairy,1,1022.53
+1365,C3312,Shampoo,Personal Care,2,1153.13
+1365,C3312,Conditioner,Personal Care,2,1161.1
+1365,C3312,Chips,Snacks,1,1070.36
+1366,C2163,Chips,Snacks,1,1070.36
+1366,C2163,Cola,Beverages,2,816.95
+1366,C2163,Dip,Snacks,2,1078.74
+1367,C4011,Laptop,Electronics,1,1135.49
+1367,C4011,Mouse,Electronics,1,1087.39
+1367,C4011,Keyboard,Electronics,2,737.0
+1368,C4827,Laptop,Electronics,1,1135.49
+1368,C4827,Mouse,Electronics,1,1087.39
+1368,C4827,Keyboard,Electronics,2,737.0
+1369,C3815,Laptop,Electronics,2,1135.49
+1369,C3815,Keyboard,Electronics,1,737.0
+1369,C3815,Mouse,Electronics,1,1087.39
+1370,C4819,Bread,Bakery,1,866.97
+1370,C4819,Milk,Dairy,2,1120.52
+1370,C4819,Butter,Dairy,1,906.7
+1371,C2049,Milk,Dairy,2,1120.52
+1371,C2049,Bread,Bakery,1,866.97
+1371,C2049,Eggs,Dairy,2,1022.53
+1372,C5194,Shampoo,Personal Care,2,1153.13
+1372,C5194,Conditioner,Personal Care,3,1161.1
+1372,C5194,Laptop,Electronics,2,1135.49
+1373,C2886,Shampoo,Personal Care,3,1153.13
+1373,C2886,Conditioner,Personal Care,3,1161.1
+1373,C2886,Dip,Snacks,3,1078.74
+1374,C1965,Chips,Snacks,1,1070.36
+1374,C1965,Cola,Beverages,1,816.95
+1374,C1965,Dip,Snacks,3,1078.74
+1375,C2759,Milk,Dairy,1,1120.52
+1375,C2759,Bread,Bakery,1,866.97
+1375,C2759,Eggs,Dairy,2,1022.53
+1376,C4990,Bread,Bakery,1,866.97
+1376,C4990,Milk,Dairy,3,1120.52
+1376,C4990,Butter,Dairy,1,906.7
+1377,C2703,Bread,Bakery,2,866.97
+1377,C2703,Milk,Dairy,2,1120.52
+1377,C2703,Butter,Dairy,1,906.7
+1378,C3672,Chips,Snacks,1,1070.36
+1378,C3672,Cola,Beverages,1,816.95
+1378,C3672,Dip,Snacks,1,1078.74
+1379,C2302,Chips,Snacks,2,1070.36
+1379,C2302,Cola,Beverages,1,816.95
+1379,C2302,Dip,Snacks,2,1078.74
+1380,C4247,Laptop,Electronics,3,1135.49
+1380,C4247,Mouse,Electronics,1,1087.39
+1380,C4247,Keyboard,Electronics,1,737.0
+1381,C1577,Shampoo,Personal Care,3,1153.13
+1381,C1577,Conditioner,Personal Care,3,1161.1
+1381,C1577,Cola,Beverages,3,816.95
+1382,C3232,Shampoo,Personal Care,1,1153.13
+1382,C3232,Conditioner,Personal Care,3,1161.1
+1382,C3232,Chips,Snacks,1,1070.36
+1383,C4449,Bread,Bakery,1,866.97
+1383,C4449,Milk,Dairy,1,1120.52
+1383,C4449,Butter,Dairy,1,906.7
+1384,C3013,Shampoo,Personal Care,3,1153.13
+1384,C3013,Conditioner,Personal Care,1,1161.1
+1384,C3013,Milk,Dairy,2,1120.52
+1385,C2513,Bread,Bakery,1,866.97
+1385,C2513,Milk,Dairy,2,1120.52
+1385,C2513,Butter,Dairy,2,906.7
+1386,C3633,Bread,Bakery,1,866.97
+1386,C3633,Milk,Dairy,1,1120.52
+1386,C3633,Butter,Dairy,2,906.7
+1387,C1329,Chips,Snacks,1,1070.36
+1387,C1329,Cola,Beverages,1,816.95
+1387,C1329,Dip,Snacks,2,1078.74
+1388,C5779,Bread,Bakery,2,866.97
+1388,C5779,Milk,Dairy,1,1120.52
+1388,C5779,Butter,Dairy,1,906.7
+1389,C4523,Shampoo,Personal Care,2,1153.13
+1389,C4523,Conditioner,Personal Care,2,1161.1
+1389,C4523,Chips,Snacks,1,1070.36
+1390,C2741,Bread,Bakery,1,866.97
+1390,C2741,Milk,Dairy,3,1120.52
+1390,C2741,Butter,Dairy,1,906.7
+1391,C5911,Chips,Snacks,3,1070.36
+1391,C5911,Cola,Beverages,2,816.95
+1391,C5911,Dip,Snacks,3,1078.74
+1392,C4056,Bread,Bakery,2,866.97
+1392,C4056,Milk,Dairy,1,1120.52
+1392,C4056,Butter,Dairy,1,906.7
+1393,C2774,Shampoo,Personal Care,2,1153.13
+1393,C2774,Conditioner,Personal Care,2,1161.1
+1393,C2774,Mouse,Electronics,2,1087.39
+1394,C4293,Shampoo,Personal Care,3,1153.13
+1394,C4293,Conditioner,Personal Care,2,1161.1
+1394,C4293,Laptop,Electronics,2,1135.49
+1395,C5344,Laptop,Electronics,1,1135.49
+1395,C5344,Keyboard,Electronics,3,737.0
+1395,C5344,Mouse,Electronics,2,1087.39
+1396,C5634,Shampoo,Personal Care,1,1153.13
+1396,C5634,Conditioner,Personal Care,1,1161.1
+1396,C5634,Dip,Snacks,1,1078.74
+1397,C2069,Laptop,Electronics,1,1135.49
+1397,C2069,Mouse,Electronics,1,1087.39
+1397,C2069,Keyboard,Electronics,1,737.0
+1398,C4966,Chips,Snacks,1,1070.36
+1398,C4966,Cola,Beverages,2,816.95
+1398,C4966,Dip,Snacks,2,1078.74
+1399,C1525,Milk,Dairy,2,1120.52
+1399,C1525,Bread,Bakery,1,866.97
+1399,C1525,Eggs,Dairy,1,1022.53
+1400,C5265,Bread,Bakery,1,866.97
+1400,C5265,Milk,Dairy,2,1120.52
+1400,C5265,Butter,Dairy,3,906.7
+1401,C1478,Shampoo,Personal Care,1,1153.13
+1401,C1478,Conditioner,Personal Care,2,1161.1
+1401,C1478,Chips,Snacks,1,1070.36
+1402,C2869,Milk,Dairy,2,1120.52
+1402,C2869,Bread,Bakery,2,866.97
+1402,C2869,Eggs,Dairy,2,1022.53
+1403,C5774,Laptop,Electronics,1,1135.49
+1403,C5774,Keyboard,Electronics,2,737.0
+1403,C5774,Mouse,Electronics,2,1087.39
+1404,C3410,Laptop,Electronics,1,1135.49
+1404,C3410,Keyboard,Electronics,3,737.0
+1404,C3410,Mouse,Electronics,3,1087.39
+1405,C1517,Chips,Snacks,1,1070.36
+1405,C1517,Cola,Beverages,1,816.95
+1405,C1517,Dip,Snacks,2,1078.74
+1406,C5100,Milk,Dairy,1,1120.52
+1406,C5100,Bread,Bakery,1,866.97
+1406,C5100,Eggs,Dairy,2,1022.53
+1407,C5395,Shampoo,Personal Care,1,1153.13
+1407,C5395,Conditioner,Personal Care,1,1161.1
+1407,C5395,Butter,Dairy,3,906.7
+1408,C5863,Laptop,Electronics,2,1135.49
+1408,C5863,Keyboard,Electronics,2,737.0
+1408,C5863,Mouse,Electronics,2,1087.39
+1409,C3569,Chips,Snacks,1,1070.36
+1409,C3569,Cola,Beverages,3,816.95
+1409,C3569,Dip,Snacks,1,1078.74
+1410,C4346,Milk,Dairy,2,1120.52
+1410,C4346,Bread,Bakery,2,866.97
+1410,C4346,Eggs,Dairy,1,1022.53
+1411,C3241,Bread,Bakery,1,866.97
+1411,C3241,Milk,Dairy,3,1120.52
+1411,C3241,Butter,Dairy,3,906.7
+1412,C2761,Milk,Dairy,1,1120.52
+1412,C2761,Bread,Bakery,2,866.97
+1412,C2761,Eggs,Dairy,3,1022.53
+1413,C5133,Chips,Snacks,3,1070.36
+1413,C5133,Cola,Beverages,2,816.95
+1413,C5133,Dip,Snacks,1,1078.74
+1414,C1768,Shampoo,Personal Care,1,1153.13
+1414,C1768,Conditioner,Personal Care,3,1161.1
+1414,C1768,Bread,Bakery,1,866.97
+1415,C4144,Bread,Bakery,1,866.97
+1415,C4144,Milk,Dairy,3,1120.52
+1415,C4144,Butter,Dairy,2,906.7
+1416,C2333,Bread,Bakery,3,866.97
+1416,C2333,Milk,Dairy,2,1120.52
+1416,C2333,Butter,Dairy,3,906.7
+1417,C1105,Bread,Bakery,3,866.97
+1417,C1105,Milk,Dairy,1,1120.52
+1417,C1105,Butter,Dairy,3,906.7
+1418,C2158,Milk,Dairy,2,1120.52
+1418,C2158,Bread,Bakery,1,866.97
+1418,C2158,Eggs,Dairy,1,1022.53
+1419,C4283,Bread,Bakery,2,866.97
+1419,C4283,Milk,Dairy,2,1120.52
+1419,C4283,Butter,Dairy,1,906.7
+1420,C1800,Laptop,Electronics,2,1135.49
+1420,C1800,Keyboard,Electronics,1,737.0
+1420,C1800,Mouse,Electronics,1,1087.39
+1421,C1791,Laptop,Electronics,2,1135.49
+1421,C1791,Keyboard,Electronics,1,737.0
+1421,C1791,Mouse,Electronics,1,1087.39
+1422,C5567,Shampoo,Personal Care,1,1153.13
+1422,C5567,Conditioner,Personal Care,2,1161.1
+1422,C5567,Mouse,Electronics,3,1087.39
+1423,C3871,Shampoo,Personal Care,3,1153.13
+1423,C3871,Conditioner,Personal Care,1,1161.1
+1423,C3871,Chips,Snacks,1,1070.36
+1424,C2022,Bread,Bakery,1,866.97
+1424,C2022,Milk,Dairy,1,1120.52
+1424,C2022,Butter,Dairy,2,906.7
+1425,C1722,Laptop,Electronics,2,1135.49
+1425,C1722,Keyboard,Electronics,2,737.0
+1425,C1722,Mouse,Electronics,2,1087.39
+1426,C1164,Shampoo,Personal Care,1,1153.13
+1426,C1164,Conditioner,Personal Care,2,1161.1
+1426,C1164,Dip,Snacks,3,1078.74
+1427,C4215,Bread,Bakery,1,866.97
+1427,C4215,Milk,Dairy,1,1120.52
+1427,C4215,Butter,Dairy,2,906.7
+1428,C1570,Milk,Dairy,3,1120.52
+1428,C1570,Bread,Bakery,3,866.97
+1428,C1570,Eggs,Dairy,1,1022.53
+1429,C3656,Bread,Bakery,2,866.97
+1429,C3656,Milk,Dairy,1,1120.52
+1429,C3656,Butter,Dairy,1,906.7
+1430,C1853,Shampoo,Personal Care,1,1153.13
+1430,C1853,Conditioner,Personal Care,1,1161.1
+1430,C1853,Butter,Dairy,1,906.7
+1431,C2400,Chips,Snacks,1,1070.36
+1431,C2400,Cola,Beverages,1,816.95
+1431,C2400,Dip,Snacks,2,1078.74
+1432,C2607,Milk,Dairy,1,1120.52
+1432,C2607,Bread,Bakery,2,866.97
+1432,C2607,Eggs,Dairy,1,1022.53
+1433,C5346,Laptop,Electronics,1,1135.49
+1433,C5346,Keyboard,Electronics,3,737.0
+1433,C5346,Mouse,Electronics,1,1087.39
+1434,C4336,Chips,Snacks,1,1070.36
+1434,C4336,Cola,Beverages,1,816.95
+1434,C4336,Dip,Snacks,1,1078.74
+1435,C1184,Laptop,Electronics,1,1135.49
+1435,C1184,Keyboard,Electronics,1,737.0
+1435,C1184,Mouse,Electronics,3,1087.39
+1436,C3714,Shampoo,Personal Care,1,1153.13
+1436,C3714,Conditioner,Personal Care,1,1161.1
+1436,C3714,Dip,Snacks,3,1078.74
+1437,C3143,Bread,Bakery,1,866.97
+1437,C3143,Milk,Dairy,1,1120.52
+1437,C3143,Butter,Dairy,2,906.7
+1438,C3929,Bread,Bakery,1,866.97
+1438,C3929,Milk,Dairy,1,1120.52
+1438,C3929,Butter,Dairy,3,906.7
+1439,C2805,Chips,Snacks,1,1070.36
+1439,C2805,Cola,Beverages,2,816.95
+1439,C2805,Dip,Snacks,2,1078.74
+1440,C5654,Bread,Bakery,3,866.97
+1440,C5654,Milk,Dairy,1,1120.52
+1440,C5654,Butter,Dairy,2,906.7
+1441,C1150,Shampoo,Personal Care,1,1153.13
+1441,C1150,Conditioner,Personal Care,2,1161.1
+1441,C1150,Eggs,Dairy,3,1022.53
+1442,C3484,Shampoo,Personal Care,1,1153.13
+1442,C3484,Conditioner,Personal Care,2,1161.1
+1442,C3484,Bread,Bakery,3,866.97
+1443,C1272,Laptop,Electronics,1,1135.49
+1443,C1272,Mouse,Electronics,1,1087.39
+1443,C1272,Keyboard,Electronics,2,737.0
+1444,C1089,Chips,Snacks,1,1070.36
+1444,C1089,Cola,Beverages,2,816.95
+1444,C1089,Dip,Snacks,1,1078.74
+1445,C2321,Chips,Snacks,1,1070.36
+1445,C2321,Cola,Beverages,1,816.95
+1445,C2321,Dip,Snacks,1,1078.74
+1446,C3868,Shampoo,Personal Care,3,1153.13
+1446,C3868,Conditioner,Personal Care,2,1161.1
+1446,C3868,Butter,Dairy,2,906.7
+1447,C5455,Shampoo,Personal Care,1,1153.13
+1447,C5455,Conditioner,Personal Care,2,1161.1
+1447,C5455,Eggs,Dairy,2,1022.53
+1448,C1706,Laptop,Electronics,1,1135.49
+1448,C1706,Mouse,Electronics,1,1087.39
+1448,C1706,Keyboard,Electronics,1,737.0
+1449,C3862,Milk,Dairy,1,1120.52
+1449,C3862,Bread,Bakery,2,866.97
+1449,C3862,Eggs,Dairy,2,1022.53
+1450,C5485,Milk,Dairy,1,1120.52
+1450,C5485,Bread,Bakery,2,866.97
+1450,C5485,Eggs,Dairy,1,1022.53
+1451,C1728,Laptop,Electronics,1,1135.49
+1451,C1728,Mouse,Electronics,3,1087.39
+1451,C1728,Keyboard,Electronics,1,737.0
+1452,C4917,Laptop,Electronics,1,1135.49
+1452,C4917,Keyboard,Electronics,3,737.0
+1452,C4917,Mouse,Electronics,3,1087.39
+1453,C2491,Shampoo,Personal Care,1,1153.13
+1453,C2491,Conditioner,Personal Care,3,1161.1
+1453,C2491,Eggs,Dairy,3,1022.53
+1454,C1354,Chips,Snacks,2,1070.36
+1454,C1354,Cola,Beverages,1,816.95
+1454,C1354,Dip,Snacks,2,1078.74
+1455,C1729,Milk,Dairy,1,1120.52
+1455,C1729,Bread,Bakery,1,866.97
+1455,C1729,Eggs,Dairy,3,1022.53
+1456,C3129,Shampoo,Personal Care,1,1153.13
+1456,C3129,Conditioner,Personal Care,1,1161.1
+1456,C3129,Eggs,Dairy,2,1022.53
+1457,C4080,Bread,Bakery,1,866.97
+1457,C4080,Milk,Dairy,2,1120.52
+1457,C4080,Butter,Dairy,3,906.7
+1458,C1313,Laptop,Electronics,2,1135.49
+1458,C1313,Mouse,Electronics,1,1087.39
+1458,C1313,Keyboard,Electronics,1,737.0
+1459,C3089,Laptop,Electronics,2,1135.49
+1459,C3089,Keyboard,Electronics,2,737.0
+1459,C3089,Mouse,Electronics,1,1087.39
+1460,C1172,Chips,Snacks,1,1070.36
+1460,C1172,Cola,Beverages,1,816.95
+1460,C1172,Dip,Snacks,3,1078.74
+1461,C2000,Laptop,Electronics,1,1135.49
+1461,C2000,Mouse,Electronics,1,1087.39
+1461,C2000,Keyboard,Electronics,1,737.0
+1462,C4691,Laptop,Electronics,3,1135.49
+1462,C4691,Mouse,Electronics,3,1087.39
+1462,C4691,Keyboard,Electronics,3,737.0
+1463,C2949,Shampoo,Personal Care,2,1153.13
+1463,C2949,Conditioner,Personal Care,1,1161.1
+1463,C2949,Eggs,Dairy,2,1022.53
+1464,C4846,Shampoo,Personal Care,3,1153.13
+1464,C4846,Conditioner,Personal Care,2,1161.1
+1464,C4846,Mouse,Electronics,1,1087.39
+1465,C1839,Laptop,Electronics,1,1135.49
+1465,C1839,Mouse,Electronics,2,1087.39
+1465,C1839,Keyboard,Electronics,2,737.0
+1466,C3710,Laptop,Electronics,2,1135.49
+1466,C3710,Mouse,Electronics,1,1087.39
+1466,C3710,Keyboard,Electronics,1,737.0
+1467,C3878,Shampoo,Personal Care,3,1153.13
+1467,C3878,Conditioner,Personal Care,2,1161.1
+1467,C3878,Dip,Snacks,2,1078.74
+1468,C5053,Laptop,Electronics,2,1135.49
+1468,C5053,Mouse,Electronics,1,1087.39
+1468,C5053,Keyboard,Electronics,2,737.0
+1469,C1475,Laptop,Electronics,1,1135.49
+1469,C1475,Keyboard,Electronics,2,737.0
+1469,C1475,Mouse,Electronics,2,1087.39
+1470,C2866,Milk,Dairy,3,1120.52
+1470,C2866,Bread,Bakery,1,866.97
+1470,C2866,Eggs,Dairy,1,1022.53
+1471,C4535,Shampoo,Personal Care,1,1153.13
+1471,C4535,Conditioner,Personal Care,1,1161.1
+1471,C4535,Keyboard,Electronics,1,737.0
+1472,C1528,Laptop,Electronics,2,1135.49
+1472,C1528,Mouse,Electronics,1,1087.39
+1472,C1528,Keyboard,Electronics,1,737.0
+1473,C4497,Laptop,Electronics,1,1135.49
+1473,C4497,Mouse,Electronics,1,1087.39
+1473,C4497,Keyboard,Electronics,2,737.0
+1474,C1933,Chips,Snacks,2,1070.36
+1474,C1933,Cola,Beverages,3,816.95
+1474,C1933,Dip,Snacks,2,1078.74
+1475,C2547,Laptop,Electronics,2,1135.49
+1475,C2547,Mouse,Electronics,3,1087.39
+1475,C2547,Keyboard,Electronics,3,737.0
+1476,C4239,Shampoo,Personal Care,2,1153.13
+1476,C4239,Conditioner,Personal Care,2,1161.1
+1476,C4239,Bread,Bakery,2,866.97
+1477,C1048,Shampoo,Personal Care,1,1153.13
+1477,C1048,Conditioner,Personal Care,1,1161.1
+1477,C1048,Keyboard,Electronics,3,737.0
+1478,C2788,Shampoo,Personal Care,1,1153.13
+1478,C2788,Conditioner,Personal Care,1,1161.1
+1478,C2788,Eggs,Dairy,1,1022.53
+1479,C5400,Shampoo,Personal Care,2,1153.13
+1479,C5400,Conditioner,Personal Care,2,1161.1
+1479,C5400,Cola,Beverages,3,816.95
+1480,C4667,Milk,Dairy,1,1120.52
+1480,C4667,Bread,Bakery,2,866.97
+1480,C4667,Eggs,Dairy,1,1022.53
+1481,C4269,Laptop,Electronics,2,1135.49
+1481,C4269,Keyboard,Electronics,2,737.0
+1481,C4269,Mouse,Electronics,1,1087.39
+1482,C3980,Bread,Bakery,1,866.97
+1482,C3980,Milk,Dairy,1,1120.52
+1482,C3980,Butter,Dairy,1,906.7
+1483,C2199,Chips,Snacks,2,1070.36
+1483,C2199,Cola,Beverages,1,816.95
+1483,C2199,Dip,Snacks,1,1078.74
+1484,C1516,Bread,Bakery,2,866.97
+1484,C1516,Milk,Dairy,2,1120.52
+1484,C1516,Butter,Dairy,3,906.7
+1485,C3692,Laptop,Electronics,2,1135.49
+1485,C3692,Mouse,Electronics,2,1087.39
+1485,C3692,Keyboard,Electronics,2,737.0
+1486,C5253,Laptop,Electronics,1,1135.49
+1486,C5253,Keyboard,Electronics,1,737.0
+1486,C5253,Mouse,Electronics,2,1087.39
+1487,C3410,Chips,Snacks,1,1070.36
+1487,C3410,Cola,Beverages,2,816.95
+1487,C3410,Dip,Snacks,2,1078.74
+1488,C3868,Shampoo,Personal Care,3,1153.13
+1488,C3868,Conditioner,Personal Care,1,1161.1
+1488,C3868,Keyboard,Electronics,1,737.0
+1489,C2063,Milk,Dairy,1,1120.52
+1489,C2063,Bread,Bakery,1,866.97
+1489,C2063,Eggs,Dairy,3,1022.53
+1490,C2375,Laptop,Electronics,2,1135.49
+1490,C2375,Keyboard,Electronics,1,737.0
+1490,C2375,Mouse,Electronics,1,1087.39
+1491,C2767,Shampoo,Personal Care,2,1153.13
+1491,C2767,Conditioner,Personal Care,1,1161.1
+1491,C2767,Cola,Beverages,1,816.95
+1492,C3234,Bread,Bakery,2,866.97
+1492,C3234,Milk,Dairy,1,1120.52
+1492,C3234,Butter,Dairy,1,906.7
+1493,C2372,Chips,Snacks,1,1070.36
+1493,C2372,Cola,Beverages,1,816.95
+1493,C2372,Dip,Snacks,1,1078.74
+1494,C3514,Shampoo,Personal Care,1,1153.13
+1494,C3514,Conditioner,Personal Care,3,1161.1
+1494,C3514,Bread,Bakery,1,866.97
+1495,C1844,Chips,Snacks,2,1070.36
+1495,C1844,Cola,Beverages,1,816.95
+1495,C1844,Dip,Snacks,1,1078.74
+1496,C2321,Shampoo,Personal Care,3,1153.13
+1496,C2321,Conditioner,Personal Care,1,1161.1
+1496,C2321,Cola,Beverages,1,816.95
+1497,C1634,Laptop,Electronics,1,1135.49
+1497,C1634,Mouse,Electronics,1,1087.39
+1497,C1634,Keyboard,Electronics,3,737.0
+1498,C5999,Chips,Snacks,1,1070.36
+1498,C5999,Cola,Beverages,2,816.95
+1498,C5999,Dip,Snacks,1,1078.74
+1499,C5494,Shampoo,Personal Care,2,1153.13
+1499,C5494,Conditioner,Personal Care,2,1161.1
+1499,C5494,Milk,Dairy,3,1120.52
+1500,C4612,Bread,Bakery,2,866.97
+1500,C4612,Milk,Dairy,2,1120.52
+1500,C4612,Butter,Dairy,2,906.7
+1501,C1120,Chips,Snacks,1,1070.36
+1501,C1120,Cola,Beverages,2,816.95
+1501,C1120,Dip,Snacks,2,1078.74
+1502,C3860,Laptop,Electronics,1,1135.49
+1502,C3860,Keyboard,Electronics,1,737.0
+1502,C3860,Mouse,Electronics,1,1087.39
+1503,C4174,Shampoo,Personal Care,2,1153.13
+1503,C4174,Conditioner,Personal Care,1,1161.1
+1503,C4174,Bread,Bakery,3,866.97
+1504,C5241,Milk,Dairy,2,1120.52
+1504,C5241,Bread,Bakery,2,866.97
+1504,C5241,Eggs,Dairy,1,1022.53
+1505,C1647,Milk,Dairy,2,1120.52
+1505,C1647,Bread,Bakery,2,866.97
+1505,C1647,Eggs,Dairy,2,1022.53
+1506,C1296,Bread,Bakery,2,866.97
+1506,C1296,Milk,Dairy,2,1120.52
+1506,C1296,Butter,Dairy,1,906.7
+1507,C4895,Laptop,Electronics,2,1135.49
+1507,C4895,Keyboard,Electronics,1,737.0
+1507,C4895,Mouse,Electronics,3,1087.39
+1508,C4362,Chips,Snacks,3,1070.36
+1508,C4362,Cola,Beverages,1,816.95
+1508,C4362,Dip,Snacks,2,1078.74
+1509,C1295,Shampoo,Personal Care,2,1153.13
+1509,C1295,Conditioner,Personal Care,1,1161.1
+1509,C1295,Keyboard,Electronics,1,737.0
+1510,C5677,Chips,Snacks,1,1070.36
+1510,C5677,Cola,Beverages,1,816.95
+1510,C5677,Dip,Snacks,1,1078.74
+1511,C3859,Shampoo,Personal Care,2,1153.13
+1511,C3859,Conditioner,Personal Care,2,1161.1
+1511,C3859,Mouse,Electronics,2,1087.39
+1512,C2914,Laptop,Electronics,3,1135.49
+1512,C2914,Keyboard,Electronics,1,737.0
+1512,C2914,Mouse,Electronics,2,1087.39
+1513,C2080,Shampoo,Personal Care,1,1153.13
+1513,C2080,Conditioner,Personal Care,2,1161.1
+1513,C2080,Butter,Dairy,1,906.7
+1514,C2668,Laptop,Electronics,2,1135.49
+1514,C2668,Mouse,Electronics,3,1087.39
+1514,C2668,Keyboard,Electronics,2,737.0
+1515,C2681,Chips,Snacks,2,1070.36
+1515,C2681,Cola,Beverages,1,816.95
+1515,C2681,Dip,Snacks,1,1078.74
+1516,C2340,Laptop,Electronics,1,1135.49
+1516,C2340,Mouse,Electronics,3,1087.39
+1516,C2340,Keyboard,Electronics,2,737.0
+1517,C2057,Bread,Bakery,2,866.97
+1517,C2057,Milk,Dairy,1,1120.52
+1517,C2057,Butter,Dairy,3,906.7
+1518,C3753,Chips,Snacks,3,1070.36
+1518,C3753,Cola,Beverages,1,816.95
+1518,C3753,Dip,Snacks,1,1078.74
+1519,C2355,Chips,Snacks,1,1070.36
+1519,C2355,Cola,Beverages,1,816.95
+1519,C2355,Dip,Snacks,1,1078.74
+1520,C1035,Milk,Dairy,1,1120.52
+1520,C1035,Bread,Bakery,3,866.97
+1520,C1035,Eggs,Dairy,2,1022.53
+1521,C4342,Milk,Dairy,1,1120.52
+1521,C4342,Bread,Bakery,2,866.97
+1521,C4342,Eggs,Dairy,1,1022.53
+1522,C4415,Milk,Dairy,3,1120.52
+1522,C4415,Bread,Bakery,3,866.97
+1522,C4415,Eggs,Dairy,1,1022.53
+1523,C3735,Bread,Bakery,1,866.97
+1523,C3735,Milk,Dairy,2,1120.52
+1523,C3735,Butter,Dairy,3,906.7
+1524,C5466,Laptop,Electronics,3,1135.49
+1524,C5466,Mouse,Electronics,3,1087.39
+1524,C5466,Keyboard,Electronics,1,737.0
+1525,C1620,Bread,Bakery,1,866.97
+1525,C1620,Milk,Dairy,1,1120.52
+1525,C1620,Butter,Dairy,1,906.7
+1526,C5906,Shampoo,Personal Care,3,1153.13
+1526,C5906,Conditioner,Personal Care,3,1161.1
+1526,C5906,Chips,Snacks,1,1070.36
+1527,C4169,Milk,Dairy,1,1120.52
+1527,C4169,Bread,Bakery,3,866.97
+1527,C4169,Eggs,Dairy,1,1022.53
+1528,C4250,Shampoo,Personal Care,1,1153.13
+1528,C4250,Conditioner,Personal Care,3,1161.1
+1528,C4250,Butter,Dairy,2,906.7
+1529,C2796,Shampoo,Personal Care,1,1153.13
+1529,C2796,Conditioner,Personal Care,1,1161.1
+1529,C2796,Mouse,Electronics,3,1087.39
+1530,C5513,Shampoo,Personal Care,2,1153.13
+1530,C5513,Conditioner,Personal Care,1,1161.1
+1530,C5513,Bread,Bakery,2,866.97
+1531,C1706,Shampoo,Personal Care,1,1153.13
+1531,C1706,Conditioner,Personal Care,2,1161.1
+1531,C1706,Cola,Beverages,3,816.95
+1532,C1802,Chips,Snacks,3,1070.36
+1532,C1802,Cola,Beverages,2,816.95
+1532,C1802,Dip,Snacks,1,1078.74
+1533,C5819,Chips,Snacks,1,1070.36
+1533,C5819,Cola,Beverages,1,816.95
+1533,C5819,Dip,Snacks,1,1078.74
+1534,C5988,Milk,Dairy,2,1120.52
+1534,C5988,Bread,Bakery,2,866.97
+1534,C5988,Eggs,Dairy,1,1022.53
+1535,C1191,Chips,Snacks,1,1070.36
+1535,C1191,Cola,Beverages,2,816.95
+1535,C1191,Dip,Snacks,3,1078.74
+1536,C5055,Shampoo,Personal Care,1,1153.13
+1536,C5055,Conditioner,Personal Care,2,1161.1
+1536,C5055,Milk,Dairy,3,1120.52
+1537,C3604,Shampoo,Personal Care,2,1153.13
+1537,C3604,Conditioner,Personal Care,2,1161.1
+1537,C3604,Chips,Snacks,1,1070.36
+1538,C3999,Bread,Bakery,1,866.97
+1538,C3999,Milk,Dairy,3,1120.52
+1538,C3999,Butter,Dairy,1,906.7
+1539,C3563,Shampoo,Personal Care,1,1153.13
+1539,C3563,Conditioner,Personal Care,2,1161.1
+1539,C3563,Milk,Dairy,1,1120.52
+1540,C5928,Shampoo,Personal Care,2,1153.13
+1540,C5928,Conditioner,Personal Care,2,1161.1
+1540,C5928,Milk,Dairy,1,1120.52
+1541,C2613,Shampoo,Personal Care,2,1153.13
+1541,C2613,Conditioner,Personal Care,3,1161.1
+1541,C2613,Cola,Beverages,1,816.95
+1542,C1297,Laptop,Electronics,2,1135.49
+1542,C1297,Keyboard,Electronics,1,737.0
+1542,C1297,Mouse,Electronics,2,1087.39
+1543,C3076,Bread,Bakery,1,866.97
+1543,C3076,Milk,Dairy,1,1120.52
+1543,C3076,Butter,Dairy,3,906.7
+1544,C2701,Laptop,Electronics,1,1135.49
+1544,C2701,Keyboard,Electronics,2,737.0
+1544,C2701,Mouse,Electronics,2,1087.39
+1545,C4631,Laptop,Electronics,3,1135.49
+1545,C4631,Mouse,Electronics,3,1087.39
+1545,C4631,Keyboard,Electronics,2,737.0
+1546,C2617,Bread,Bakery,2,866.97
+1546,C2617,Milk,Dairy,1,1120.52
+1546,C2617,Butter,Dairy,1,906.7
+1547,C1690,Milk,Dairy,3,1120.52
+1547,C1690,Bread,Bakery,1,866.97
+1547,C1690,Eggs,Dairy,1,1022.53
+1548,C5738,Shampoo,Personal Care,2,1153.13
+1548,C5738,Conditioner,Personal Care,3,1161.1
+1548,C5738,Mouse,Electronics,3,1087.39
+1549,C5191,Shampoo,Personal Care,1,1153.13
+1549,C5191,Conditioner,Personal Care,2,1161.1
+1549,C5191,Cola,Beverages,2,816.95
+1550,C5693,Milk,Dairy,3,1120.52
+1550,C5693,Bread,Bakery,2,866.97
+1550,C5693,Eggs,Dairy,2,1022.53
+1551,C1581,Bread,Bakery,2,866.97
+1551,C1581,Milk,Dairy,1,1120.52
+1551,C1581,Butter,Dairy,2,906.7
+1552,C4932,Chips,Snacks,3,1070.36
+1552,C4932,Cola,Beverages,2,816.95
+1552,C4932,Dip,Snacks,2,1078.74
+1553,C2864,Chips,Snacks,1,1070.36
+1553,C2864,Cola,Beverages,1,816.95
+1553,C2864,Dip,Snacks,2,1078.74
+1554,C2635,Shampoo,Personal Care,2,1153.13
+1554,C2635,Conditioner,Personal Care,2,1161.1
+1554,C2635,Milk,Dairy,2,1120.52
+1555,C1419,Milk,Dairy,1,1120.52
+1555,C1419,Bread,Bakery,1,866.97
+1555,C1419,Eggs,Dairy,1,1022.53
+1556,C2925,Bread,Bakery,3,866.97
+1556,C2925,Milk,Dairy,1,1120.52
+1556,C2925,Butter,Dairy,3,906.7
+1557,C4461,Milk,Dairy,2,1120.52
+1557,C4461,Bread,Bakery,3,866.97
+1557,C4461,Eggs,Dairy,1,1022.53
+1558,C3641,Bread,Bakery,3,866.97
+1558,C3641,Milk,Dairy,1,1120.52
+1558,C3641,Butter,Dairy,1,906.7
+1559,C2034,Laptop,Electronics,2,1135.49
+1559,C2034,Mouse,Electronics,1,1087.39
+1559,C2034,Keyboard,Electronics,2,737.0
+1560,C1711,Shampoo,Personal Care,1,1153.13
+1560,C1711,Conditioner,Personal Care,2,1161.1
+1560,C1711,Mouse,Electronics,2,1087.39
+1561,C1835,Bread,Bakery,3,866.97
+1561,C1835,Milk,Dairy,3,1120.52
+1561,C1835,Butter,Dairy,2,906.7
+1562,C5676,Milk,Dairy,1,1120.52
+1562,C5676,Bread,Bakery,1,866.97
+1562,C5676,Eggs,Dairy,2,1022.53
+1563,C4998,Chips,Snacks,2,1070.36
+1563,C4998,Cola,Beverages,1,816.95
+1563,C4998,Dip,Snacks,1,1078.74
+1564,C4162,Bread,Bakery,2,866.97
+1564,C4162,Milk,Dairy,2,1120.52
+1564,C4162,Butter,Dairy,2,906.7
+1565,C1869,Shampoo,Personal Care,2,1153.13
+1565,C1869,Conditioner,Personal Care,3,1161.1
+1565,C1869,Chips,Snacks,2,1070.36
+1566,C2742,Bread,Bakery,1,866.97
+1566,C2742,Milk,Dairy,1,1120.52
+1566,C2742,Butter,Dairy,2,906.7
+1567,C2326,Laptop,Electronics,2,1135.49
+1567,C2326,Mouse,Electronics,3,1087.39
+1567,C2326,Keyboard,Electronics,1,737.0
+1568,C5864,Shampoo,Personal Care,1,1153.13
+1568,C5864,Conditioner,Personal Care,3,1161.1
+1568,C5864,Bread,Bakery,2,866.97
+1569,C3816,Milk,Dairy,1,1120.52
+1569,C3816,Bread,Bakery,2,866.97
+1569,C3816,Eggs,Dairy,3,1022.53
+1570,C1119,Laptop,Electronics,2,1135.49
+1570,C1119,Keyboard,Electronics,3,737.0
+1570,C1119,Mouse,Electronics,2,1087.39
+1571,C2677,Chips,Snacks,2,1070.36
+1571,C2677,Cola,Beverages,2,816.95
+1571,C2677,Dip,Snacks,1,1078.74
+1572,C2843,Bread,Bakery,1,866.97
+1572,C2843,Milk,Dairy,1,1120.52
+1572,C2843,Butter,Dairy,1,906.7
+1573,C3552,Bread,Bakery,1,866.97
+1573,C3552,Milk,Dairy,3,1120.52
+1573,C3552,Butter,Dairy,1,906.7
+1574,C2236,Bread,Bakery,1,866.97
+1574,C2236,Milk,Dairy,2,1120.52
+1574,C2236,Butter,Dairy,1,906.7
+1575,C4354,Bread,Bakery,2,866.97
+1575,C4354,Milk,Dairy,1,1120.52
+1575,C4354,Butter,Dairy,1,906.7
+1576,C3888,Laptop,Electronics,3,1135.49
+1576,C3888,Mouse,Electronics,1,1087.39
+1576,C3888,Keyboard,Electronics,1,737.0
+1577,C5954,Chips,Snacks,2,1070.36
+1577,C5954,Cola,Beverages,3,816.95
+1577,C5954,Dip,Snacks,2,1078.74
+1578,C4850,Shampoo,Personal Care,2,1153.13
+1578,C4850,Conditioner,Personal Care,1,1161.1
+1578,C4850,Eggs,Dairy,1,1022.53
+1579,C3315,Milk,Dairy,2,1120.52
+1579,C3315,Bread,Bakery,1,866.97
+1579,C3315,Eggs,Dairy,1,1022.53
+1580,C1038,Milk,Dairy,1,1120.52
+1580,C1038,Bread,Bakery,1,866.97
+1580,C1038,Eggs,Dairy,2,1022.53
+1581,C3129,Laptop,Electronics,1,1135.49
+1581,C3129,Keyboard,Electronics,1,737.0
+1581,C3129,Mouse,Electronics,1,1087.39
+1582,C4802,Laptop,Electronics,1,1135.49
+1582,C4802,Mouse,Electronics,1,1087.39
+1582,C4802,Keyboard,Electronics,2,737.0
+1583,C5154,Laptop,Electronics,2,1135.49
+1583,C5154,Mouse,Electronics,2,1087.39
+1583,C5154,Keyboard,Electronics,1,737.0
+1584,C3127,Chips,Snacks,1,1070.36
+1584,C3127,Cola,Beverages,2,816.95
+1584,C3127,Dip,Snacks,3,1078.74
+1585,C1283,Laptop,Electronics,2,1135.49
+1585,C1283,Mouse,Electronics,1,1087.39
+1585,C1283,Keyboard,Electronics,2,737.0
+1586,C5753,Laptop,Electronics,1,1135.49
+1586,C5753,Keyboard,Electronics,3,737.0
+1586,C5753,Mouse,Electronics,1,1087.39
+1587,C2329,Bread,Bakery,3,866.97
+1587,C2329,Milk,Dairy,2,1120.52
+1587,C2329,Butter,Dairy,1,906.7
+1588,C4914,Laptop,Electronics,2,1135.49
+1588,C4914,Mouse,Electronics,3,1087.39
+1588,C4914,Keyboard,Electronics,1,737.0
+1589,C2671,Laptop,Electronics,2,1135.49
+1589,C2671,Mouse,Electronics,1,1087.39
+1589,C2671,Keyboard,Electronics,1,737.0
+1590,C3652,Laptop,Electronics,1,1135.49
+1590,C3652,Keyboard,Electronics,2,737.0
+1590,C3652,Mouse,Electronics,2,1087.39
+1591,C2271,Shampoo,Personal Care,1,1153.13
+1591,C2271,Conditioner,Personal Care,1,1161.1
+1591,C2271,Eggs,Dairy,1,1022.53
+1592,C3538,Chips,Snacks,2,1070.36
+1592,C3538,Cola,Beverages,1,816.95
+1592,C3538,Dip,Snacks,2,1078.74
+1593,C4286,Laptop,Electronics,3,1135.49
+1593,C4286,Keyboard,Electronics,1,737.0
+1593,C4286,Mouse,Electronics,2,1087.39
+1594,C3913,Milk,Dairy,1,1120.52
+1594,C3913,Bread,Bakery,2,866.97
+1594,C3913,Eggs,Dairy,3,1022.53
+1595,C1025,Milk,Dairy,1,1120.52
+1595,C1025,Bread,Bakery,2,866.97
+1595,C1025,Eggs,Dairy,2,1022.53
+1596,C5284,Chips,Snacks,2,1070.36
+1596,C5284,Cola,Beverages,1,816.95
+1596,C5284,Dip,Snacks,1,1078.74
+1597,C5610,Shampoo,Personal Care,1,1153.13
+1597,C5610,Conditioner,Personal Care,1,1161.1
+1597,C5610,Keyboard,Electronics,3,737.0
+1598,C1602,Milk,Dairy,2,1120.52
+1598,C1602,Bread,Bakery,1,866.97
+1598,C1602,Eggs,Dairy,1,1022.53
+1599,C3271,Bread,Bakery,2,866.97
+1599,C3271,Milk,Dairy,3,1120.52
+1599,C3271,Butter,Dairy,1,906.7
+1600,C5710,Laptop,Electronics,2,1135.49
+1600,C5710,Keyboard,Electronics,1,737.0
+1600,C5710,Mouse,Electronics,2,1087.39
+1601,C3389,Laptop,Electronics,2,1135.49
+1601,C3389,Mouse,Electronics,1,1087.39
+1601,C3389,Keyboard,Electronics,1,737.0
+1602,C4637,Laptop,Electronics,1,1135.49
+1602,C4637,Keyboard,Electronics,1,737.0
+1602,C4637,Mouse,Electronics,1,1087.39
+1603,C4457,Shampoo,Personal Care,1,1153.13
+1603,C4457,Conditioner,Personal Care,1,1161.1
+1603,C4457,Laptop,Electronics,1,1135.49
+1604,C4387,Shampoo,Personal Care,3,1153.13
+1604,C4387,Conditioner,Personal Care,1,1161.1
+1604,C4387,Butter,Dairy,2,906.7
+1605,C3244,Shampoo,Personal Care,1,1153.13
+1605,C3244,Conditioner,Personal Care,1,1161.1
+1605,C3244,Eggs,Dairy,3,1022.53
+1606,C2007,Milk,Dairy,2,1120.52
+1606,C2007,Bread,Bakery,2,866.97
+1606,C2007,Eggs,Dairy,1,1022.53
+1607,C2006,Laptop,Electronics,1,1135.49
+1607,C2006,Keyboard,Electronics,1,737.0
+1607,C2006,Mouse,Electronics,2,1087.39
+1608,C2279,Shampoo,Personal Care,1,1153.13
+1608,C2279,Conditioner,Personal Care,3,1161.1
+1608,C2279,Mouse,Electronics,3,1087.39
+1609,C4465,Chips,Snacks,3,1070.36
+1609,C4465,Cola,Beverages,3,816.95
+1609,C4465,Dip,Snacks,2,1078.74
+1610,C5921,Chips,Snacks,1,1070.36
+1610,C5921,Cola,Beverages,1,816.95
+1610,C5921,Dip,Snacks,2,1078.74
+1611,C5272,Shampoo,Personal Care,1,1153.13
+1611,C5272,Conditioner,Personal Care,2,1161.1
+1611,C5272,Bread,Bakery,1,866.97
+1612,C4676,Shampoo,Personal Care,1,1153.13
+1612,C4676,Conditioner,Personal Care,1,1161.1
+1612,C4676,Butter,Dairy,3,906.7
+1613,C2897,Shampoo,Personal Care,1,1153.13
+1613,C2897,Conditioner,Personal Care,1,1161.1
+1613,C2897,Milk,Dairy,3,1120.52
+1614,C4207,Laptop,Electronics,2,1135.49
+1614,C4207,Mouse,Electronics,3,1087.39
+1614,C4207,Keyboard,Electronics,1,737.0
+1615,C3416,Milk,Dairy,1,1120.52
+1615,C3416,Bread,Bakery,1,866.97
+1615,C3416,Eggs,Dairy,2,1022.53
+1616,C3605,Milk,Dairy,2,1120.52
+1616,C3605,Bread,Bakery,2,866.97
+1616,C3605,Eggs,Dairy,1,1022.53
+1617,C5725,Bread,Bakery,3,866.97
+1617,C5725,Milk,Dairy,1,1120.52
+1617,C5725,Butter,Dairy,2,906.7
+1618,C3943,Shampoo,Personal Care,2,1153.13
+1618,C3943,Conditioner,Personal Care,2,1161.1
+1618,C3943,Keyboard,Electronics,2,737.0
+1619,C5035,Laptop,Electronics,2,1135.49
+1619,C5035,Mouse,Electronics,2,1087.39
+1619,C5035,Keyboard,Electronics,1,737.0
+1620,C2725,Shampoo,Personal Care,2,1153.13
+1620,C2725,Conditioner,Personal Care,1,1161.1
+1620,C2725,Bread,Bakery,3,866.97
+1621,C3278,Milk,Dairy,2,1120.52
+1621,C3278,Bread,Bakery,2,866.97
+1621,C3278,Eggs,Dairy,2,1022.53
+1622,C5659,Milk,Dairy,1,1120.52
+1622,C5659,Bread,Bakery,1,866.97
+1622,C5659,Eggs,Dairy,1,1022.53
+1623,C5939,Chips,Snacks,2,1070.36
+1623,C5939,Cola,Beverages,1,816.95
+1623,C5939,Dip,Snacks,3,1078.74
+1624,C3200,Laptop,Electronics,1,1135.49
+1624,C3200,Keyboard,Electronics,1,737.0
+1624,C3200,Mouse,Electronics,2,1087.39
+1625,C1928,Milk,Dairy,1,1120.52
+1625,C1928,Bread,Bakery,3,866.97
+1625,C1928,Eggs,Dairy,1,1022.53
+1626,C2803,Milk,Dairy,1,1120.52
+1626,C2803,Bread,Bakery,1,866.97
+1626,C2803,Eggs,Dairy,2,1022.53
+1627,C4018,Bread,Bakery,1,866.97
+1627,C4018,Milk,Dairy,1,1120.52
+1627,C4018,Butter,Dairy,1,906.7
+1628,C2278,Laptop,Electronics,2,1135.49
+1628,C2278,Mouse,Electronics,1,1087.39
+1628,C2278,Keyboard,Electronics,2,737.0
+1629,C2636,Bread,Bakery,3,866.97
+1629,C2636,Milk,Dairy,3,1120.52
+1629,C2636,Butter,Dairy,1,906.7
+1630,C4578,Laptop,Electronics,1,1135.49
+1630,C4578,Mouse,Electronics,1,1087.39
+1630,C4578,Keyboard,Electronics,2,737.0
+1631,C1535,Milk,Dairy,1,1120.52
+1631,C1535,Bread,Bakery,1,866.97
+1631,C1535,Eggs,Dairy,1,1022.53
+1632,C5597,Chips,Snacks,1,1070.36
+1632,C5597,Cola,Beverages,1,816.95
+1632,C5597,Dip,Snacks,1,1078.74
+1633,C2281,Shampoo,Personal Care,2,1153.13
+1633,C2281,Conditioner,Personal Care,2,1161.1
+1633,C2281,Dip,Snacks,3,1078.74
+1634,C3906,Laptop,Electronics,3,1135.49
+1634,C3906,Mouse,Electronics,1,1087.39
+1634,C3906,Keyboard,Electronics,1,737.0
+1635,C4973,Laptop,Electronics,2,1135.49
+1635,C4973,Mouse,Electronics,1,1087.39
+1635,C4973,Keyboard,Electronics,1,737.0
+1636,C2211,Bread,Bakery,2,866.97
+1636,C2211,Milk,Dairy,3,1120.52
+1636,C2211,Butter,Dairy,1,906.7
+1637,C4762,Laptop,Electronics,2,1135.49
+1637,C4762,Keyboard,Electronics,3,737.0
+1637,C4762,Mouse,Electronics,1,1087.39
+1638,C1636,Milk,Dairy,3,1120.52
+1638,C1636,Bread,Bakery,1,866.97
+1638,C1636,Eggs,Dairy,1,1022.53
+1639,C4746,Laptop,Electronics,1,1135.49
+1639,C4746,Keyboard,Electronics,1,737.0
+1639,C4746,Mouse,Electronics,1,1087.39
+1640,C5213,Shampoo,Personal Care,2,1153.13
+1640,C5213,Conditioner,Personal Care,2,1161.1
+1640,C5213,Mouse,Electronics,2,1087.39
+1641,C5955,Shampoo,Personal Care,1,1153.13
+1641,C5955,Conditioner,Personal Care,3,1161.1
+1641,C5955,Milk,Dairy,1,1120.52
+1642,C1417,Laptop,Electronics,1,1135.49
+1642,C1417,Keyboard,Electronics,2,737.0
+1642,C1417,Mouse,Electronics,3,1087.39
+1643,C4241,Shampoo,Personal Care,1,1153.13
+1643,C4241,Conditioner,Personal Care,2,1161.1
+1643,C4241,Milk,Dairy,1,1120.52
+1644,C5742,Shampoo,Personal Care,1,1153.13
+1644,C5742,Conditioner,Personal Care,1,1161.1
+1644,C5742,Bread,Bakery,1,866.97
+1645,C2647,Shampoo,Personal Care,2,1153.13
+1645,C2647,Conditioner,Personal Care,2,1161.1
+1645,C2647,Butter,Dairy,1,906.7
+1646,C4960,Shampoo,Personal Care,1,1153.13
+1646,C4960,Conditioner,Personal Care,1,1161.1
+1646,C4960,Cola,Beverages,1,816.95
+1647,C4530,Laptop,Electronics,1,1135.49
+1647,C4530,Mouse,Electronics,2,1087.39
+1647,C4530,Keyboard,Electronics,1,737.0
+1648,C3293,Chips,Snacks,3,1070.36
+1648,C3293,Cola,Beverages,1,816.95
+1648,C3293,Dip,Snacks,1,1078.74
+1649,C1748,Milk,Dairy,3,1120.52
+1649,C1748,Bread,Bakery,1,866.97
+1649,C1748,Eggs,Dairy,2,1022.53
+1650,C3324,Milk,Dairy,2,1120.52
+1650,C3324,Bread,Bakery,1,866.97
+1650,C3324,Eggs,Dairy,1,1022.53
+1651,C5792,Laptop,Electronics,3,1135.49
+1651,C5792,Keyboard,Electronics,1,737.0
+1651,C5792,Mouse,Electronics,1,1087.39
+1652,C4512,Bread,Bakery,2,866.97
+1652,C4512,Milk,Dairy,2,1120.52
+1652,C4512,Butter,Dairy,3,906.7
+1653,C4313,Bread,Bakery,2,866.97
+1653,C4313,Milk,Dairy,3,1120.52
+1653,C4313,Butter,Dairy,1,906.7
+1654,C2894,Laptop,Electronics,2,1135.49
+1654,C2894,Mouse,Electronics,3,1087.39
+1654,C2894,Keyboard,Electronics,2,737.0
+1655,C1795,Shampoo,Personal Care,1,1153.13
+1655,C1795,Conditioner,Personal Care,3,1161.1
+1655,C1795,Bread,Bakery,3,866.97
+1656,C1704,Laptop,Electronics,2,1135.49
+1656,C1704,Mouse,Electronics,1,1087.39
+1656,C1704,Keyboard,Electronics,1,737.0
+1657,C5502,Shampoo,Personal Care,2,1153.13
+1657,C5502,Conditioner,Personal Care,3,1161.1
+1657,C5502,Laptop,Electronics,2,1135.49
+1658,C1254,Shampoo,Personal Care,2,1153.13
+1658,C1254,Conditioner,Personal Care,3,1161.1
+1658,C1254,Bread,Bakery,1,866.97
+1659,C3860,Bread,Bakery,2,866.97
+1659,C3860,Milk,Dairy,2,1120.52
+1659,C3860,Butter,Dairy,1,906.7
+1660,C5068,Laptop,Electronics,3,1135.49
+1660,C5068,Keyboard,Electronics,2,737.0
+1660,C5068,Mouse,Electronics,1,1087.39
+1661,C1397,Laptop,Electronics,1,1135.49
+1661,C1397,Keyboard,Electronics,1,737.0
+1661,C1397,Mouse,Electronics,1,1087.39
+1662,C3201,Laptop,Electronics,1,1135.49
+1662,C3201,Keyboard,Electronics,1,737.0
+1662,C3201,Mouse,Electronics,1,1087.39
+1663,C4971,Milk,Dairy,1,1120.52
+1663,C4971,Bread,Bakery,1,866.97
+1663,C4971,Eggs,Dairy,2,1022.53
+1664,C1350,Laptop,Electronics,2,1135.49
+1664,C1350,Keyboard,Electronics,1,737.0
+1664,C1350,Mouse,Electronics,1,1087.39
+1665,C1256,Milk,Dairy,1,1120.52
+1665,C1256,Bread,Bakery,1,866.97
+1665,C1256,Eggs,Dairy,1,1022.53
+1666,C2144,Laptop,Electronics,1,1135.49
+1666,C2144,Keyboard,Electronics,1,737.0
+1666,C2144,Mouse,Electronics,1,1087.39
+1667,C5864,Milk,Dairy,1,1120.52
+1667,C5864,Bread,Bakery,2,866.97
+1667,C5864,Eggs,Dairy,1,1022.53
+1668,C2049,Shampoo,Personal Care,2,1153.13
+1668,C2049,Conditioner,Personal Care,2,1161.1
+1668,C2049,Dip,Snacks,2,1078.74
+1669,C4686,Shampoo,Personal Care,3,1153.13
+1669,C4686,Conditioner,Personal Care,1,1161.1
+1669,C4686,Chips,Snacks,1,1070.36
+1670,C3238,Shampoo,Personal Care,3,1153.13
+1670,C3238,Conditioner,Personal Care,3,1161.1
+1670,C3238,Chips,Snacks,2,1070.36
+1671,C4069,Milk,Dairy,1,1120.52
+1671,C4069,Bread,Bakery,3,866.97
+1671,C4069,Eggs,Dairy,1,1022.53
+1672,C5071,Shampoo,Personal Care,2,1153.13
+1672,C5071,Conditioner,Personal Care,1,1161.1
+1672,C5071,Keyboard,Electronics,1,737.0
+1673,C2281,Bread,Bakery,1,866.97
+1673,C2281,Milk,Dairy,1,1120.52
+1673,C2281,Butter,Dairy,1,906.7
+1674,C1709,Shampoo,Personal Care,1,1153.13
+1674,C1709,Conditioner,Personal Care,1,1161.1
+1674,C1709,Dip,Snacks,1,1078.74
+1675,C5475,Milk,Dairy,2,1120.52
+1675,C5475,Bread,Bakery,1,866.97
+1675,C5475,Eggs,Dairy,1,1022.53
+1676,C5070,Laptop,Electronics,2,1135.49
+1676,C5070,Mouse,Electronics,2,1087.39
+1676,C5070,Keyboard,Electronics,2,737.0
+1677,C5069,Laptop,Electronics,1,1135.49
+1677,C5069,Keyboard,Electronics,1,737.0
+1677,C5069,Mouse,Electronics,1,1087.39
+1678,C4184,Bread,Bakery,1,866.97
+1678,C4184,Milk,Dairy,1,1120.52
+1678,C4184,Butter,Dairy,1,906.7
+1679,C4570,Chips,Snacks,1,1070.36
+1679,C4570,Cola,Beverages,1,816.95
+1679,C4570,Dip,Snacks,2,1078.74
+1680,C5497,Milk,Dairy,2,1120.52
+1680,C5497,Bread,Bakery,3,866.97
+1680,C5497,Eggs,Dairy,2,1022.53
+1681,C5515,Shampoo,Personal Care,1,1153.13
+1681,C5515,Conditioner,Personal Care,1,1161.1
+1681,C5515,Cola,Beverages,2,816.95
+1682,C1735,Bread,Bakery,3,866.97
+1682,C1735,Milk,Dairy,1,1120.52
+1682,C1735,Butter,Dairy,3,906.7
+1683,C5864,Bread,Bakery,2,866.97
+1683,C5864,Milk,Dairy,2,1120.52
+1683,C5864,Butter,Dairy,2,906.7
+1684,C5077,Laptop,Electronics,3,1135.49
+1684,C5077,Mouse,Electronics,2,1087.39
+1684,C5077,Keyboard,Electronics,3,737.0
+1685,C4330,Laptop,Electronics,1,1135.49
+1685,C4330,Keyboard,Electronics,3,737.0
+1685,C4330,Mouse,Electronics,1,1087.39
+1686,C5078,Chips,Snacks,3,1070.36
+1686,C5078,Cola,Beverages,1,816.95
+1686,C5078,Dip,Snacks,1,1078.74
+1687,C5319,Bread,Bakery,2,866.97
+1687,C5319,Milk,Dairy,1,1120.52
+1687,C5319,Butter,Dairy,1,906.7
+1688,C2713,Bread,Bakery,1,866.97
+1688,C2713,Milk,Dairy,1,1120.52
+1688,C2713,Butter,Dairy,1,906.7
+1689,C2161,Laptop,Electronics,2,1135.49
+1689,C2161,Mouse,Electronics,3,1087.39
+1689,C2161,Keyboard,Electronics,3,737.0
+1690,C1192,Chips,Snacks,3,1070.36
+1690,C1192,Cola,Beverages,3,816.95
+1690,C1192,Dip,Snacks,1,1078.74
+1691,C1129,Bread,Bakery,2,866.97
+1691,C1129,Milk,Dairy,2,1120.52
+1691,C1129,Butter,Dairy,1,906.7
+1692,C3059,Milk,Dairy,2,1120.52
+1692,C3059,Bread,Bakery,1,866.97
+1692,C3059,Eggs,Dairy,2,1022.53
+1693,C5200,Bread,Bakery,1,866.97
+1693,C5200,Milk,Dairy,2,1120.52
+1693,C5200,Butter,Dairy,1,906.7
+1694,C4598,Shampoo,Personal Care,1,1153.13
+1694,C4598,Conditioner,Personal Care,2,1161.1
+1694,C4598,Bread,Bakery,1,866.97
+1695,C2112,Bread,Bakery,1,866.97
+1695,C2112,Milk,Dairy,2,1120.52
+1695,C2112,Butter,Dairy,1,906.7
+1696,C4819,Chips,Snacks,1,1070.36
+1696,C4819,Cola,Beverages,2,816.95
+1696,C4819,Dip,Snacks,1,1078.74
+1697,C3884,Bread,Bakery,2,866.97
+1697,C3884,Milk,Dairy,2,1120.52
+1697,C3884,Butter,Dairy,1,906.7
+1698,C2318,Milk,Dairy,1,1120.52
+1698,C2318,Bread,Bakery,3,866.97
+1698,C2318,Eggs,Dairy,1,1022.53
+1699,C3196,Bread,Bakery,1,866.97
+1699,C3196,Milk,Dairy,2,1120.52
+1699,C3196,Butter,Dairy,1,906.7
+1700,C2935,Laptop,Electronics,3,1135.49
+1700,C2935,Keyboard,Electronics,2,737.0
+1700,C2935,Mouse,Electronics,1,1087.39
+1701,C3958,Shampoo,Personal Care,1,1153.13
+1701,C3958,Conditioner,Personal Care,2,1161.1
+1701,C3958,Keyboard,Electronics,2,737.0
+1702,C1719,Bread,Bakery,2,866.97
+1702,C1719,Milk,Dairy,2,1120.52
+1702,C1719,Butter,Dairy,1,906.7
+1703,C1005,Chips,Snacks,2,1070.36
+1703,C1005,Cola,Beverages,3,816.95
+1703,C1005,Dip,Snacks,2,1078.74
+1704,C1225,Chips,Snacks,1,1070.36
+1704,C1225,Cola,Beverages,3,816.95
+1704,C1225,Dip,Snacks,1,1078.74
+1705,C5185,Laptop,Electronics,2,1135.49
+1705,C5185,Mouse,Electronics,1,1087.39
+1705,C5185,Keyboard,Electronics,1,737.0
+1706,C3974,Bread,Bakery,3,866.97
+1706,C3974,Milk,Dairy,3,1120.52
+1706,C3974,Butter,Dairy,1,906.7
+1707,C5655,Bread,Bakery,2,866.97
+1707,C5655,Milk,Dairy,1,1120.52
+1707,C5655,Butter,Dairy,2,906.7
+1708,C2169,Laptop,Electronics,3,1135.49
+1708,C2169,Keyboard,Electronics,1,737.0
+1708,C2169,Mouse,Electronics,2,1087.39
+1709,C4460,Chips,Snacks,3,1070.36
+1709,C4460,Cola,Beverages,1,816.95
+1709,C4460,Dip,Snacks,1,1078.74
+1710,C5761,Laptop,Electronics,3,1135.49
+1710,C5761,Keyboard,Electronics,2,737.0
+1710,C5761,Mouse,Electronics,2,1087.39
+1711,C5679,Laptop,Electronics,1,1135.49
+1711,C5679,Keyboard,Electronics,2,737.0
+1711,C5679,Mouse,Electronics,1,1087.39
+1712,C2973,Milk,Dairy,1,1120.52
+1712,C2973,Bread,Bakery,3,866.97
+1712,C2973,Eggs,Dairy,2,1022.53
+1713,C5409,Chips,Snacks,1,1070.36
+1713,C5409,Cola,Beverages,2,816.95
+1713,C5409,Dip,Snacks,1,1078.74
+1714,C1925,Laptop,Electronics,2,1135.49
+1714,C1925,Mouse,Electronics,2,1087.39
+1714,C1925,Keyboard,Electronics,2,737.0
+1715,C5696,Chips,Snacks,1,1070.36
+1715,C5696,Cola,Beverages,1,816.95
+1715,C5696,Dip,Snacks,1,1078.74
+1716,C3064,Shampoo,Personal Care,3,1153.13
+1716,C3064,Conditioner,Personal Care,1,1161.1
+1716,C3064,Eggs,Dairy,1,1022.53
+1717,C3121,Shampoo,Personal Care,1,1153.13
+1717,C3121,Conditioner,Personal Care,2,1161.1
+1717,C3121,Milk,Dairy,3,1120.52
+1718,C2851,Laptop,Electronics,1,1135.49
+1718,C2851,Mouse,Electronics,2,1087.39
+1718,C2851,Keyboard,Electronics,3,737.0
+1719,C4762,Shampoo,Personal Care,1,1153.13
+1719,C4762,Conditioner,Personal Care,2,1161.1
+1719,C4762,Eggs,Dairy,1,1022.53
+1720,C5892,Chips,Snacks,2,1070.36
+1720,C5892,Cola,Beverages,3,816.95
+1720,C5892,Dip,Snacks,2,1078.74
+1721,C4463,Laptop,Electronics,2,1135.49
+1721,C4463,Mouse,Electronics,1,1087.39
+1721,C4463,Keyboard,Electronics,1,737.0
+1722,C3887,Milk,Dairy,2,1120.52
+1722,C3887,Bread,Bakery,1,866.97
+1722,C3887,Eggs,Dairy,2,1022.53
+1723,C5456,Laptop,Electronics,3,1135.49
+1723,C5456,Keyboard,Electronics,1,737.0
+1723,C5456,Mouse,Electronics,1,1087.39
+1724,C3313,Milk,Dairy,1,1120.52
+1724,C3313,Bread,Bakery,1,866.97
+1724,C3313,Eggs,Dairy,1,1022.53
+1725,C4697,Bread,Bakery,1,866.97
+1725,C4697,Milk,Dairy,1,1120.52
+1725,C4697,Butter,Dairy,1,906.7
+1726,C3200,Shampoo,Personal Care,1,1153.13
+1726,C3200,Conditioner,Personal Care,1,1161.1
+1726,C3200,Laptop,Electronics,3,1135.49
+1727,C1387,Chips,Snacks,3,1070.36
+1727,C1387,Cola,Beverages,2,816.95
+1727,C1387,Dip,Snacks,1,1078.74
+1728,C2125,Chips,Snacks,3,1070.36
+1728,C2125,Cola,Beverages,2,816.95
+1728,C2125,Dip,Snacks,1,1078.74
+1729,C1898,Laptop,Electronics,1,1135.49
+1729,C1898,Keyboard,Electronics,2,737.0
+1729,C1898,Mouse,Electronics,1,1087.39
+1730,C2129,Laptop,Electronics,2,1135.49
+1730,C2129,Keyboard,Electronics,1,737.0
+1730,C2129,Mouse,Electronics,1,1087.39
+1731,C2299,Laptop,Electronics,3,1135.49
+1731,C2299,Keyboard,Electronics,3,737.0
+1731,C2299,Mouse,Electronics,1,1087.39
+1732,C2810,Milk,Dairy,2,1120.52
+1732,C2810,Bread,Bakery,2,866.97
+1732,C2810,Eggs,Dairy,1,1022.53
+1733,C2300,Milk,Dairy,3,1120.52
+1733,C2300,Bread,Bakery,3,866.97
+1733,C2300,Eggs,Dairy,1,1022.53
+1734,C5646,Laptop,Electronics,1,1135.49
+1734,C5646,Keyboard,Electronics,2,737.0
+1734,C5646,Mouse,Electronics,3,1087.39
+1735,C3911,Laptop,Electronics,2,1135.49
+1735,C3911,Mouse,Electronics,1,1087.39
+1735,C3911,Keyboard,Electronics,1,737.0
+1736,C2676,Bread,Bakery,2,866.97
+1736,C2676,Milk,Dairy,1,1120.52
+1736,C2676,Butter,Dairy,1,906.7
+1737,C5646,Shampoo,Personal Care,2,1153.13
+1737,C5646,Conditioner,Personal Care,3,1161.1
+1737,C5646,Bread,Bakery,1,866.97
+1738,C1203,Shampoo,Personal Care,1,1153.13
+1738,C1203,Conditioner,Personal Care,1,1161.1
+1738,C1203,Laptop,Electronics,1,1135.49
+1739,C4492,Laptop,Electronics,1,1135.49
+1739,C4492,Keyboard,Electronics,2,737.0
+1739,C4492,Mouse,Electronics,3,1087.39
+1740,C5641,Chips,Snacks,2,1070.36
+1740,C5641,Cola,Beverages,3,816.95
+1740,C5641,Dip,Snacks,3,1078.74
+1741,C5121,Shampoo,Personal Care,2,1153.13
+1741,C5121,Conditioner,Personal Care,1,1161.1
+1741,C5121,Mouse,Electronics,1,1087.39
+1742,C2514,Bread,Bakery,2,866.97
+1742,C2514,Milk,Dairy,1,1120.52
+1742,C2514,Butter,Dairy,1,906.7
+1743,C4848,Chips,Snacks,1,1070.36
+1743,C4848,Cola,Beverages,1,816.95
+1743,C4848,Dip,Snacks,1,1078.74
+1744,C2493,Laptop,Electronics,1,1135.49
+1744,C2493,Mouse,Electronics,1,1087.39
+1744,C2493,Keyboard,Electronics,1,737.0
+1745,C2690,Milk,Dairy,2,1120.52
+1745,C2690,Bread,Bakery,2,866.97
+1745,C2690,Eggs,Dairy,2,1022.53
+1746,C5614,Milk,Dairy,1,1120.52
+1746,C5614,Bread,Bakery,3,866.97
+1746,C5614,Eggs,Dairy,1,1022.53
+1747,C1463,Shampoo,Personal Care,2,1153.13
+1747,C1463,Conditioner,Personal Care,2,1161.1
+1747,C1463,Keyboard,Electronics,1,737.0
+1748,C4428,Chips,Snacks,2,1070.36
+1748,C4428,Cola,Beverages,2,816.95
+1748,C4428,Dip,Snacks,3,1078.74
+1749,C4119,Laptop,Electronics,1,1135.49
+1749,C4119,Mouse,Electronics,3,1087.39
+1749,C4119,Keyboard,Electronics,1,737.0
+1750,C4793,Shampoo,Personal Care,1,1153.13
+1750,C4793,Conditioner,Personal Care,1,1161.1
+1750,C4793,Mouse,Electronics,1,1087.39
+1751,C2957,Milk,Dairy,2,1120.52
+1751,C2957,Bread,Bakery,2,866.97
+1751,C2957,Eggs,Dairy,1,1022.53
+1752,C2534,Laptop,Electronics,1,1135.49
+1752,C2534,Mouse,Electronics,3,1087.39
+1752,C2534,Keyboard,Electronics,1,737.0
+1753,C4360,Bread,Bakery,2,866.97
+1753,C4360,Milk,Dairy,2,1120.52
+1753,C4360,Butter,Dairy,2,906.7
+1754,C2012,Shampoo,Personal Care,1,1153.13
+1754,C2012,Conditioner,Personal Care,1,1161.1
+1754,C2012,Keyboard,Electronics,3,737.0
+1755,C4450,Shampoo,Personal Care,1,1153.13
+1755,C4450,Conditioner,Personal Care,2,1161.1
+1755,C4450,Dip,Snacks,1,1078.74
+1756,C1968,Chips,Snacks,1,1070.36
+1756,C1968,Cola,Beverages,3,816.95
+1756,C1968,Dip,Snacks,3,1078.74
+1757,C4127,Milk,Dairy,1,1120.52
+1757,C4127,Bread,Bakery,2,866.97
+1757,C4127,Eggs,Dairy,2,1022.53
+1758,C2409,Chips,Snacks,1,1070.36
+1758,C2409,Cola,Beverages,3,816.95
+1758,C2409,Dip,Snacks,1,1078.74
+1759,C3547,Shampoo,Personal Care,1,1153.13
+1759,C3547,Conditioner,Personal Care,1,1161.1
+1759,C3547,Keyboard,Electronics,2,737.0
+1760,C1568,Bread,Bakery,3,866.97
+1760,C1568,Milk,Dairy,3,1120.52
+1760,C1568,Butter,Dairy,1,906.7
+1761,C3066,Milk,Dairy,1,1120.52
+1761,C3066,Bread,Bakery,2,866.97
+1761,C3066,Eggs,Dairy,1,1022.53
+1762,C1946,Laptop,Electronics,2,1135.49
+1762,C1946,Keyboard,Electronics,3,737.0
+1762,C1946,Mouse,Electronics,3,1087.39
+1763,C4143,Shampoo,Personal Care,3,1153.13
+1763,C4143,Conditioner,Personal Care,3,1161.1
+1763,C4143,Butter,Dairy,3,906.7
+1764,C3595,Laptop,Electronics,2,1135.49
+1764,C3595,Mouse,Electronics,2,1087.39
+1764,C3595,Keyboard,Electronics,2,737.0
+1765,C3285,Laptop,Electronics,1,1135.49
+1765,C3285,Mouse,Electronics,3,1087.39
+1765,C3285,Keyboard,Electronics,1,737.0
+1766,C1109,Bread,Bakery,1,866.97
+1766,C1109,Milk,Dairy,3,1120.52
+1766,C1109,Butter,Dairy,3,906.7
+1767,C4510,Laptop,Electronics,2,1135.49
+1767,C4510,Mouse,Electronics,3,1087.39
+1767,C4510,Keyboard,Electronics,1,737.0
+1768,C4584,Shampoo,Personal Care,1,1153.13
+1768,C4584,Conditioner,Personal Care,2,1161.1
+1768,C4584,Cola,Beverages,1,816.95
+1769,C4186,Laptop,Electronics,1,1135.49
+1769,C4186,Keyboard,Electronics,3,737.0
+1769,C4186,Mouse,Electronics,2,1087.39
+1770,C1679,Chips,Snacks,3,1070.36
+1770,C1679,Cola,Beverages,2,816.95
+1770,C1679,Dip,Snacks,2,1078.74
+1771,C4035,Laptop,Electronics,1,1135.49
+1771,C4035,Keyboard,Electronics,1,737.0
+1771,C4035,Mouse,Electronics,1,1087.39
+1772,C5259,Shampoo,Personal Care,1,1153.13
+1772,C5259,Conditioner,Personal Care,2,1161.1
+1772,C5259,Dip,Snacks,1,1078.74
+1773,C4953,Bread,Bakery,2,866.97
+1773,C4953,Milk,Dairy,3,1120.52
+1773,C4953,Butter,Dairy,1,906.7
+1774,C2639,Shampoo,Personal Care,1,1153.13
+1774,C2639,Conditioner,Personal Care,3,1161.1
+1774,C2639,Cola,Beverages,1,816.95
+1775,C3064,Laptop,Electronics,1,1135.49
+1775,C3064,Mouse,Electronics,2,1087.39
+1775,C3064,Keyboard,Electronics,2,737.0
+1776,C1814,Laptop,Electronics,1,1135.49
+1776,C1814,Mouse,Electronics,3,1087.39
+1776,C1814,Keyboard,Electronics,1,737.0
+1777,C1749,Milk,Dairy,1,1120.52
+1777,C1749,Bread,Bakery,2,866.97
+1777,C1749,Eggs,Dairy,1,1022.53
+1778,C5619,Milk,Dairy,1,1120.52
+1778,C5619,Bread,Bakery,2,866.97
+1778,C5619,Eggs,Dairy,3,1022.53
+1779,C1551,Shampoo,Personal Care,3,1153.13
+1779,C1551,Conditioner,Personal Care,3,1161.1
+1779,C1551,Milk,Dairy,1,1120.52
+1780,C3863,Chips,Snacks,2,1070.36
+1780,C3863,Cola,Beverages,2,816.95
+1780,C3863,Dip,Snacks,1,1078.74
+1781,C1162,Shampoo,Personal Care,3,1153.13
+1781,C1162,Conditioner,Personal Care,1,1161.1
+1781,C1162,Milk,Dairy,3,1120.52
+1782,C2822,Bread,Bakery,1,866.97
+1782,C2822,Milk,Dairy,3,1120.52
+1782,C2822,Butter,Dairy,1,906.7
+1783,C3416,Laptop,Electronics,1,1135.49
+1783,C3416,Mouse,Electronics,2,1087.39
+1783,C3416,Keyboard,Electronics,1,737.0
+1784,C2956,Chips,Snacks,1,1070.36
+1784,C2956,Cola,Beverages,1,816.95
+1784,C2956,Dip,Snacks,2,1078.74
+1785,C1648,Bread,Bakery,1,866.97
+1785,C1648,Milk,Dairy,2,1120.52
+1785,C1648,Butter,Dairy,2,906.7
+1786,C5166,Milk,Dairy,1,1120.52
+1786,C5166,Bread,Bakery,2,866.97
+1786,C5166,Eggs,Dairy,2,1022.53
+1787,C3681,Laptop,Electronics,2,1135.49
+1787,C3681,Mouse,Electronics,2,1087.39
+1787,C3681,Keyboard,Electronics,1,737.0
+1788,C4797,Milk,Dairy,1,1120.52
+1788,C4797,Bread,Bakery,2,866.97
+1788,C4797,Eggs,Dairy,2,1022.53
+1789,C1221,Bread,Bakery,1,866.97
+1789,C1221,Milk,Dairy,2,1120.52
+1789,C1221,Butter,Dairy,2,906.7
+1790,C5698,Bread,Bakery,3,866.97
+1790,C5698,Milk,Dairy,2,1120.52
+1790,C5698,Butter,Dairy,2,906.7
+1791,C5894,Shampoo,Personal Care,1,1153.13
+1791,C5894,Conditioner,Personal Care,2,1161.1
+1791,C5894,Laptop,Electronics,2,1135.49
+1792,C2746,Laptop,Electronics,3,1135.49
+1792,C2746,Keyboard,Electronics,1,737.0
+1792,C2746,Mouse,Electronics,1,1087.39
+1793,C2606,Laptop,Electronics,3,1135.49
+1793,C2606,Mouse,Electronics,2,1087.39
+1793,C2606,Keyboard,Electronics,2,737.0
+1794,C4307,Shampoo,Personal Care,1,1153.13
+1794,C4307,Conditioner,Personal Care,3,1161.1
+1794,C4307,Chips,Snacks,1,1070.36
+1795,C4737,Laptop,Electronics,2,1135.49
+1795,C4737,Keyboard,Electronics,3,737.0
+1795,C4737,Mouse,Electronics,2,1087.39
+1796,C3607,Bread,Bakery,1,866.97
+1796,C3607,Milk,Dairy,1,1120.52
+1796,C3607,Butter,Dairy,2,906.7
+1797,C2966,Chips,Snacks,1,1070.36
+1797,C2966,Cola,Beverages,2,816.95
+1797,C2966,Dip,Snacks,2,1078.74
+1798,C1725,Shampoo,Personal Care,1,1153.13
+1798,C1725,Conditioner,Personal Care,1,1161.1
+1798,C1725,Mouse,Electronics,3,1087.39
+1799,C4672,Shampoo,Personal Care,1,1153.13
+1799,C4672,Conditioner,Personal Care,3,1161.1
+1799,C4672,Cola,Beverages,2,816.95
+1800,C1545,Shampoo,Personal Care,1,1153.13
+1800,C1545,Conditioner,Personal Care,2,1161.1
+1800,C1545,Laptop,Electronics,1,1135.49
+1801,C4440,Chips,Snacks,2,1070.36
+1801,C4440,Cola,Beverages,1,816.95
+1801,C4440,Dip,Snacks,3,1078.74
+1802,C1227,Milk,Dairy,1,1120.52
+1802,C1227,Bread,Bakery,3,866.97
+1802,C1227,Eggs,Dairy,1,1022.53
+1803,C5969,Shampoo,Personal Care,2,1153.13
+1803,C5969,Conditioner,Personal Care,1,1161.1
+1803,C5969,Cola,Beverages,1,816.95
+1804,C3877,Shampoo,Personal Care,1,1153.13
+1804,C3877,Conditioner,Personal Care,2,1161.1
+1804,C3877,Mouse,Electronics,2,1087.39
+1805,C1597,Laptop,Electronics,1,1135.49
+1805,C1597,Keyboard,Electronics,2,737.0
+1805,C1597,Mouse,Electronics,1,1087.39
+1806,C4178,Milk,Dairy,1,1120.52
+1806,C4178,Bread,Bakery,1,866.97
+1806,C4178,Eggs,Dairy,3,1022.53
+1807,C5473,Laptop,Electronics,1,1135.49
+1807,C5473,Keyboard,Electronics,1,737.0
+1807,C5473,Mouse,Electronics,1,1087.39
+1808,C2541,Shampoo,Personal Care,3,1153.13
+1808,C2541,Conditioner,Personal Care,1,1161.1
+1808,C2541,Mouse,Electronics,2,1087.39
+1809,C2799,Chips,Snacks,3,1070.36
+1809,C2799,Cola,Beverages,1,816.95
+1809,C2799,Dip,Snacks,3,1078.74
+1810,C2529,Laptop,Electronics,2,1135.49
+1810,C2529,Keyboard,Electronics,1,737.0
+1810,C2529,Mouse,Electronics,3,1087.39
+1811,C3720,Shampoo,Personal Care,3,1153.13
+1811,C3720,Conditioner,Personal Care,1,1161.1
+1811,C3720,Milk,Dairy,2,1120.52
+1812,C5334,Shampoo,Personal Care,2,1153.13
+1812,C5334,Conditioner,Personal Care,1,1161.1
+1812,C5334,Eggs,Dairy,3,1022.53
+1813,C1062,Milk,Dairy,2,1120.52
+1813,C1062,Bread,Bakery,2,866.97
+1813,C1062,Eggs,Dairy,2,1022.53
+1814,C3378,Laptop,Electronics,1,1135.49
+1814,C3378,Keyboard,Electronics,1,737.0
+1814,C3378,Mouse,Electronics,1,1087.39
+1815,C5798,Milk,Dairy,1,1120.52
+1815,C5798,Bread,Bakery,2,866.97
+1815,C5798,Eggs,Dairy,2,1022.53
+1816,C2063,Laptop,Electronics,1,1135.49
+1816,C2063,Mouse,Electronics,2,1087.39
+1816,C2063,Keyboard,Electronics,1,737.0
+1817,C2848,Laptop,Electronics,1,1135.49
+1817,C2848,Keyboard,Electronics,1,737.0
+1817,C2848,Mouse,Electronics,1,1087.39
+1818,C4667,Bread,Bakery,1,866.97
+1818,C4667,Milk,Dairy,1,1120.52
+1818,C4667,Butter,Dairy,1,906.7
+1819,C2670,Chips,Snacks,2,1070.36
+1819,C2670,Cola,Beverages,3,816.95
+1819,C2670,Dip,Snacks,1,1078.74
+1820,C5159,Chips,Snacks,1,1070.36
+1820,C5159,Cola,Beverages,2,816.95
+1820,C5159,Dip,Snacks,1,1078.74
+1821,C4715,Milk,Dairy,1,1120.52
+1821,C4715,Bread,Bakery,1,866.97
+1821,C4715,Eggs,Dairy,1,1022.53
+1822,C4534,Shampoo,Personal Care,3,1153.13
+1822,C4534,Conditioner,Personal Care,1,1161.1
+1822,C4534,Milk,Dairy,3,1120.52
+1823,C5037,Laptop,Electronics,2,1135.49
+1823,C5037,Keyboard,Electronics,1,737.0
+1823,C5037,Mouse,Electronics,2,1087.39
+1824,C4208,Chips,Snacks,2,1070.36
+1824,C4208,Cola,Beverages,1,816.95
+1824,C4208,Dip,Snacks,2,1078.74
+1825,C1577,Laptop,Electronics,1,1135.49
+1825,C1577,Keyboard,Electronics,3,737.0
+1825,C1577,Mouse,Electronics,1,1087.39
+1826,C5019,Laptop,Electronics,1,1135.49
+1826,C5019,Mouse,Electronics,2,1087.39
+1826,C5019,Keyboard,Electronics,3,737.0
+1827,C3423,Chips,Snacks,1,1070.36
+1827,C3423,Cola,Beverages,1,816.95
+1827,C3423,Dip,Snacks,1,1078.74
+1828,C5477,Chips,Snacks,3,1070.36
+1828,C5477,Cola,Beverages,3,816.95
+1828,C5477,Dip,Snacks,1,1078.74
+1829,C4784,Bread,Bakery,2,866.97
+1829,C4784,Milk,Dairy,1,1120.52
+1829,C4784,Butter,Dairy,1,906.7
+1830,C3109,Shampoo,Personal Care,1,1153.13
+1830,C3109,Conditioner,Personal Care,2,1161.1
+1830,C3109,Chips,Snacks,1,1070.36
+1831,C5437,Laptop,Electronics,1,1135.49
+1831,C5437,Mouse,Electronics,1,1087.39
+1831,C5437,Keyboard,Electronics,2,737.0
+1832,C3882,Chips,Snacks,1,1070.36
+1832,C3882,Cola,Beverages,2,816.95
+1832,C3882,Dip,Snacks,1,1078.74
+1833,C3120,Laptop,Electronics,1,1135.49
+1833,C3120,Keyboard,Electronics,1,737.0
+1833,C3120,Mouse,Electronics,1,1087.39
+1834,C3483,Milk,Dairy,1,1120.52
+1834,C3483,Bread,Bakery,2,866.97
+1834,C3483,Eggs,Dairy,1,1022.53
+1835,C2563,Shampoo,Personal Care,2,1153.13
+1835,C2563,Conditioner,Personal Care,1,1161.1
+1835,C2563,Keyboard,Electronics,1,737.0
+1836,C1669,Bread,Bakery,3,866.97
+1836,C1669,Milk,Dairy,1,1120.52
+1836,C1669,Butter,Dairy,2,906.7
+1837,C3146,Chips,Snacks,2,1070.36
+1837,C3146,Cola,Beverages,2,816.95
+1837,C3146,Dip,Snacks,1,1078.74
+1838,C1571,Milk,Dairy,1,1120.52
+1838,C1571,Bread,Bakery,1,866.97
+1838,C1571,Eggs,Dairy,1,1022.53
+1839,C3092,Shampoo,Personal Care,1,1153.13
+1839,C3092,Conditioner,Personal Care,1,1161.1
+1839,C3092,Dip,Snacks,2,1078.74
+1840,C3736,Milk,Dairy,2,1120.52
+1840,C3736,Bread,Bakery,2,866.97
+1840,C3736,Eggs,Dairy,3,1022.53
+1841,C4978,Shampoo,Personal Care,1,1153.13
+1841,C4978,Conditioner,Personal Care,2,1161.1
+1841,C4978,Keyboard,Electronics,2,737.0
+1842,C4388,Laptop,Electronics,2,1135.49
+1842,C4388,Mouse,Electronics,2,1087.39
+1842,C4388,Keyboard,Electronics,3,737.0
+1843,C5662,Milk,Dairy,3,1120.52
+1843,C5662,Bread,Bakery,2,866.97
+1843,C5662,Eggs,Dairy,1,1022.53
+1844,C2496,Laptop,Electronics,2,1135.49
+1844,C2496,Mouse,Electronics,3,1087.39
+1844,C2496,Keyboard,Electronics,3,737.0
+1845,C4405,Milk,Dairy,3,1120.52
+1845,C4405,Bread,Bakery,2,866.97
+1845,C4405,Eggs,Dairy,1,1022.53
+1846,C2793,Chips,Snacks,2,1070.36
+1846,C2793,Cola,Beverages,2,816.95
+1846,C2793,Dip,Snacks,1,1078.74
+1847,C1444,Bread,Bakery,1,866.97
+1847,C1444,Milk,Dairy,2,1120.52
+1847,C1444,Butter,Dairy,2,906.7
+1848,C5284,Shampoo,Personal Care,1,1153.13
+1848,C5284,Conditioner,Personal Care,1,1161.1
+1848,C5284,Laptop,Electronics,1,1135.49
+1849,C2400,Shampoo,Personal Care,1,1153.13
+1849,C2400,Conditioner,Personal Care,3,1161.1
+1849,C2400,Mouse,Electronics,2,1087.39
+1850,C4267,Milk,Dairy,3,1120.52
+1850,C4267,Bread,Bakery,1,866.97
+1850,C4267,Eggs,Dairy,1,1022.53
+1851,C3757,Bread,Bakery,2,866.97
+1851,C3757,Milk,Dairy,2,1120.52
+1851,C3757,Butter,Dairy,2,906.7
+1852,C3823,Laptop,Electronics,3,1135.49
+1852,C3823,Mouse,Electronics,2,1087.39
+1852,C3823,Keyboard,Electronics,2,737.0
+1853,C1039,Laptop,Electronics,1,1135.49
+1853,C1039,Mouse,Electronics,1,1087.39
+1853,C1039,Keyboard,Electronics,1,737.0
+1854,C4226,Shampoo,Personal Care,3,1153.13
+1854,C4226,Conditioner,Personal Care,2,1161.1
+1854,C4226,Eggs,Dairy,2,1022.53
+1855,C2402,Laptop,Electronics,1,1135.49
+1855,C2402,Keyboard,Electronics,1,737.0
+1855,C2402,Mouse,Electronics,2,1087.39
+1856,C5687,Bread,Bakery,1,866.97
+1856,C5687,Milk,Dairy,1,1120.52
+1856,C5687,Butter,Dairy,2,906.7
+1857,C4395,Laptop,Electronics,1,1135.49
+1857,C4395,Keyboard,Electronics,1,737.0
+1857,C4395,Mouse,Electronics,1,1087.39
+1858,C3063,Chips,Snacks,3,1070.36
+1858,C3063,Cola,Beverages,3,816.95
+1858,C3063,Dip,Snacks,2,1078.74
+1859,C3169,Shampoo,Personal Care,2,1153.13
+1859,C3169,Conditioner,Personal Care,2,1161.1
+1859,C3169,Butter,Dairy,1,906.7
+1860,C4961,Shampoo,Personal Care,3,1153.13
+1860,C4961,Conditioner,Personal Care,3,1161.1
+1860,C4961,Chips,Snacks,2,1070.36
+1861,C1764,Shampoo,Personal Care,1,1153.13
+1861,C1764,Conditioner,Personal Care,3,1161.1
+1861,C1764,Laptop,Electronics,2,1135.49
+1862,C3510,Laptop,Electronics,1,1135.49
+1862,C3510,Mouse,Electronics,1,1087.39
+1862,C3510,Keyboard,Electronics,3,737.0
+1863,C5463,Bread,Bakery,2,866.97
+1863,C5463,Milk,Dairy,2,1120.52
+1863,C5463,Butter,Dairy,2,906.7
+1864,C1171,Chips,Snacks,3,1070.36
+1864,C1171,Cola,Beverages,1,816.95
+1864,C1171,Dip,Snacks,2,1078.74
+1865,C4291,Chips,Snacks,1,1070.36
+1865,C4291,Cola,Beverages,3,816.95
+1865,C4291,Dip,Snacks,1,1078.74
+1866,C3889,Milk,Dairy,2,1120.52
+1866,C3889,Bread,Bakery,1,866.97
+1866,C3889,Eggs,Dairy,1,1022.53
+1867,C4438,Shampoo,Personal Care,2,1153.13
+1867,C4438,Conditioner,Personal Care,2,1161.1
+1867,C4438,Bread,Bakery,1,866.97
+1868,C3240,Bread,Bakery,1,866.97
+1868,C3240,Milk,Dairy,2,1120.52
+1868,C3240,Butter,Dairy,2,906.7
+1869,C4962,Bread,Bakery,1,866.97
+1869,C4962,Milk,Dairy,1,1120.52
+1869,C4962,Butter,Dairy,1,906.7
+1870,C2158,Bread,Bakery,2,866.97
+1870,C2158,Milk,Dairy,2,1120.52
+1870,C2158,Butter,Dairy,1,906.7
+1871,C1299,Chips,Snacks,1,1070.36
+1871,C1299,Cola,Beverages,2,816.95
+1871,C1299,Dip,Snacks,2,1078.74
+1872,C5155,Shampoo,Personal Care,1,1153.13
+1872,C5155,Conditioner,Personal Care,2,1161.1
+1872,C5155,Milk,Dairy,2,1120.52
+1873,C3753,Laptop,Electronics,1,1135.49
+1873,C3753,Keyboard,Electronics,2,737.0
+1873,C3753,Mouse,Electronics,2,1087.39
+1874,C3569,Laptop,Electronics,3,1135.49
+1874,C3569,Keyboard,Electronics,2,737.0
+1874,C3569,Mouse,Electronics,1,1087.39
+1875,C4996,Bread,Bakery,1,866.97
+1875,C4996,Milk,Dairy,2,1120.52
+1875,C4996,Butter,Dairy,1,906.7
+1876,C3699,Laptop,Electronics,3,1135.49
+1876,C3699,Mouse,Electronics,3,1087.39
+1876,C3699,Keyboard,Electronics,1,737.0
+1877,C5486,Shampoo,Personal Care,2,1153.13
+1877,C5486,Conditioner,Personal Care,2,1161.1
+1877,C5486,Keyboard,Electronics,2,737.0
+1878,C1716,Shampoo,Personal Care,3,1153.13
+1878,C1716,Conditioner,Personal Care,1,1161.1
+1878,C1716,Butter,Dairy,2,906.7
+1879,C1030,Bread,Bakery,3,866.97
+1879,C1030,Milk,Dairy,1,1120.52
+1879,C1030,Butter,Dairy,3,906.7
+1880,C4968,Laptop,Electronics,1,1135.49
+1880,C4968,Keyboard,Electronics,3,737.0
+1880,C4968,Mouse,Electronics,2,1087.39
+1881,C4405,Bread,Bakery,1,866.97
+1881,C4405,Milk,Dairy,1,1120.52
+1881,C4405,Butter,Dairy,1,906.7
+1882,C4005,Chips,Snacks,1,1070.36
+1882,C4005,Cola,Beverages,1,816.95
+1882,C4005,Dip,Snacks,3,1078.74
+1883,C5300,Chips,Snacks,1,1070.36
+1883,C5300,Cola,Beverages,1,816.95
+1883,C5300,Dip,Snacks,1,1078.74
+1884,C4895,Chips,Snacks,2,1070.36
+1884,C4895,Cola,Beverages,1,816.95
+1884,C4895,Dip,Snacks,3,1078.74
+1885,C2970,Milk,Dairy,1,1120.52
+1885,C2970,Bread,Bakery,2,866.97
+1885,C2970,Eggs,Dairy,2,1022.53
+1886,C1814,Shampoo,Personal Care,3,1153.13
+1886,C1814,Conditioner,Personal Care,2,1161.1
+1886,C1814,Mouse,Electronics,1,1087.39
+1887,C4087,Shampoo,Personal Care,1,1153.13
+1887,C4087,Conditioner,Personal Care,1,1161.1
+1887,C4087,Eggs,Dairy,2,1022.53
+1888,C3077,Shampoo,Personal Care,1,1153.13
+1888,C3077,Conditioner,Personal Care,1,1161.1
+1888,C3077,Eggs,Dairy,1,1022.53
+1889,C1185,Laptop,Electronics,2,1135.49
+1889,C1185,Keyboard,Electronics,1,737.0
+1889,C1185,Mouse,Electronics,2,1087.39
+1890,C4647,Shampoo,Personal Care,1,1153.13
+1890,C4647,Conditioner,Personal Care,2,1161.1
+1890,C4647,Dip,Snacks,2,1078.74
+1891,C1190,Bread,Bakery,3,866.97
+1891,C1190,Milk,Dairy,1,1120.52
+1891,C1190,Butter,Dairy,3,906.7
+1892,C4696,Shampoo,Personal Care,2,1153.13
+1892,C4696,Conditioner,Personal Care,1,1161.1
+1892,C4696,Milk,Dairy,2,1120.52
+1893,C5744,Shampoo,Personal Care,2,1153.13
+1893,C5744,Conditioner,Personal Care,1,1161.1
+1893,C5744,Mouse,Electronics,1,1087.39
+1894,C1352,Laptop,Electronics,1,1135.49
+1894,C1352,Mouse,Electronics,2,1087.39
+1894,C1352,Keyboard,Electronics,1,737.0
+1895,C2570,Bread,Bakery,3,866.97
+1895,C2570,Milk,Dairy,3,1120.52
+1895,C2570,Butter,Dairy,3,906.7
+1896,C3636,Bread,Bakery,2,866.97
+1896,C3636,Milk,Dairy,3,1120.52
+1896,C3636,Butter,Dairy,2,906.7
+1897,C5595,Shampoo,Personal Care,2,1153.13
+1897,C5595,Conditioner,Personal Care,2,1161.1
+1897,C5595,Bread,Bakery,2,866.97
+1898,C4042,Bread,Bakery,1,866.97
+1898,C4042,Milk,Dairy,2,1120.52
+1898,C4042,Butter,Dairy,1,906.7
+1899,C3856,Laptop,Electronics,2,1135.49
+1899,C3856,Keyboard,Electronics,1,737.0
+1899,C3856,Mouse,Electronics,2,1087.39
+1900,C1727,Laptop,Electronics,1,1135.49
+1900,C1727,Keyboard,Electronics,2,737.0
+1900,C1727,Mouse,Electronics,3,1087.39
+1901,C3358,Laptop,Electronics,1,1135.49
+1901,C3358,Keyboard,Electronics,3,737.0
+1901,C3358,Mouse,Electronics,3,1087.39
+1902,C3182,Shampoo,Personal Care,1,1153.13
+1902,C3182,Conditioner,Personal Care,3,1161.1
+1902,C3182,Chips,Snacks,3,1070.36
+1903,C2235,Laptop,Electronics,2,1135.49
+1903,C2235,Mouse,Electronics,1,1087.39
+1903,C2235,Keyboard,Electronics,1,737.0
+1904,C4369,Bread,Bakery,3,866.97
+1904,C4369,Milk,Dairy,3,1120.52
+1904,C4369,Butter,Dairy,1,906.7
+1905,C4471,Laptop,Electronics,1,1135.49
+1905,C4471,Keyboard,Electronics,2,737.0
+1905,C4471,Mouse,Electronics,1,1087.39
+1906,C4603,Milk,Dairy,3,1120.52
+1906,C4603,Bread,Bakery,3,866.97
+1906,C4603,Eggs,Dairy,2,1022.53
+1907,C3001,Chips,Snacks,1,1070.36
+1907,C3001,Cola,Beverages,3,816.95
+1907,C3001,Dip,Snacks,1,1078.74
+1908,C4397,Chips,Snacks,1,1070.36
+1908,C4397,Cola,Beverages,2,816.95
+1908,C4397,Dip,Snacks,1,1078.74
+1909,C4108,Laptop,Electronics,1,1135.49
+1909,C4108,Mouse,Electronics,1,1087.39
+1909,C4108,Keyboard,Electronics,1,737.0
+1910,C1545,Milk,Dairy,1,1120.52
+1910,C1545,Bread,Bakery,1,866.97
+1910,C1545,Eggs,Dairy,2,1022.53
+1911,C1009,Bread,Bakery,2,866.97
+1911,C1009,Milk,Dairy,3,1120.52
+1911,C1009,Butter,Dairy,2,906.7
+1912,C3411,Bread,Bakery,1,866.97
+1912,C3411,Milk,Dairy,1,1120.52
+1912,C3411,Butter,Dairy,1,906.7
+1913,C3430,Milk,Dairy,3,1120.52
+1913,C3430,Bread,Bakery,2,866.97
+1913,C3430,Eggs,Dairy,1,1022.53
+1914,C3914,Chips,Snacks,1,1070.36
+1914,C3914,Cola,Beverages,1,816.95
+1914,C3914,Dip,Snacks,3,1078.74
+1915,C3282,Bread,Bakery,1,866.97
+1915,C3282,Milk,Dairy,1,1120.52
+1915,C3282,Butter,Dairy,1,906.7
+1916,C5915,Laptop,Electronics,2,1135.49
+1916,C5915,Keyboard,Electronics,2,737.0
+1916,C5915,Mouse,Electronics,2,1087.39
+1917,C3134,Milk,Dairy,1,1120.52
+1917,C3134,Bread,Bakery,1,866.97
+1917,C3134,Eggs,Dairy,3,1022.53
+1918,C4809,Chips,Snacks,1,1070.36
+1918,C4809,Cola,Beverages,1,816.95
+1918,C4809,Dip,Snacks,1,1078.74
+1919,C5939,Bread,Bakery,1,866.97
+1919,C5939,Milk,Dairy,2,1120.52
+1919,C5939,Butter,Dairy,2,906.7
+1920,C5831,Bread,Bakery,1,866.97
+1920,C5831,Milk,Dairy,1,1120.52
+1920,C5831,Butter,Dairy,2,906.7
+1921,C2301,Milk,Dairy,3,1120.52
+1921,C2301,Bread,Bakery,1,866.97
+1921,C2301,Eggs,Dairy,1,1022.53
+1922,C1931,Laptop,Electronics,2,1135.49
+1922,C1931,Mouse,Electronics,2,1087.39
+1922,C1931,Keyboard,Electronics,2,737.0
+1923,C4102,Shampoo,Personal Care,1,1153.13
+1923,C4102,Conditioner,Personal Care,3,1161.1
+1923,C4102,Milk,Dairy,2,1120.52
+1924,C3855,Laptop,Electronics,1,1135.49
+1924,C3855,Keyboard,Electronics,2,737.0
+1924,C3855,Mouse,Electronics,3,1087.39
+1925,C5359,Laptop,Electronics,2,1135.49
+1925,C5359,Mouse,Electronics,1,1087.39
+1925,C5359,Keyboard,Electronics,3,737.0
+1926,C4005,Laptop,Electronics,1,1135.49
+1926,C4005,Mouse,Electronics,1,1087.39
+1926,C4005,Keyboard,Electronics,2,737.0
+1927,C4434,Milk,Dairy,1,1120.52
+1927,C4434,Bread,Bakery,2,866.97
+1927,C4434,Eggs,Dairy,1,1022.53
+1928,C2511,Laptop,Electronics,2,1135.49
+1928,C2511,Keyboard,Electronics,3,737.0
+1928,C2511,Mouse,Electronics,1,1087.39
+1929,C5141,Bread,Bakery,3,866.97
+1929,C5141,Milk,Dairy,1,1120.52
+1929,C5141,Butter,Dairy,2,906.7
+1930,C3584,Bread,Bakery,1,866.97
+1930,C3584,Milk,Dairy,1,1120.52
+1930,C3584,Butter,Dairy,3,906.7
+1931,C3308,Milk,Dairy,1,1120.52
+1931,C3308,Bread,Bakery,1,866.97
+1931,C3308,Eggs,Dairy,1,1022.53
+1932,C2301,Milk,Dairy,2,1120.52
+1932,C2301,Bread,Bakery,1,866.97
+1932,C2301,Eggs,Dairy,1,1022.53
+1933,C1905,Chips,Snacks,1,1070.36
+1933,C1905,Cola,Beverages,1,816.95
+1933,C1905,Dip,Snacks,1,1078.74
+1934,C5948,Chips,Snacks,1,1070.36
+1934,C5948,Cola,Beverages,1,816.95
+1934,C5948,Dip,Snacks,1,1078.74
+1935,C2026,Bread,Bakery,1,866.97
+1935,C2026,Milk,Dairy,3,1120.52
+1935,C2026,Butter,Dairy,1,906.7
+1936,C4423,Milk,Dairy,1,1120.52
+1936,C4423,Bread,Bakery,1,866.97
+1936,C4423,Eggs,Dairy,1,1022.53
+1937,C1065,Chips,Snacks,2,1070.36
+1937,C1065,Cola,Beverages,1,816.95
+1937,C1065,Dip,Snacks,1,1078.74
+1938,C5743,Milk,Dairy,3,1120.52
+1938,C5743,Bread,Bakery,3,866.97
+1938,C5743,Eggs,Dairy,1,1022.53
+1939,C2719,Shampoo,Personal Care,1,1153.13
+1939,C2719,Conditioner,Personal Care,1,1161.1
+1939,C2719,Mouse,Electronics,1,1087.39
+1940,C4291,Laptop,Electronics,1,1135.49
+1940,C4291,Mouse,Electronics,1,1087.39
+1940,C4291,Keyboard,Electronics,2,737.0
+1941,C3128,Laptop,Electronics,1,1135.49
+1941,C3128,Keyboard,Electronics,1,737.0
+1941,C3128,Mouse,Electronics,1,1087.39
+1942,C5621,Laptop,Electronics,3,1135.49
+1942,C5621,Mouse,Electronics,1,1087.39
+1942,C5621,Keyboard,Electronics,3,737.0
+1943,C1379,Laptop,Electronics,1,1135.49
+1943,C1379,Keyboard,Electronics,2,737.0
+1943,C1379,Mouse,Electronics,1,1087.39
+1944,C3470,Chips,Snacks,2,1070.36
+1944,C3470,Cola,Beverages,1,816.95
+1944,C3470,Dip,Snacks,2,1078.74
+1945,C5446,Laptop,Electronics,1,1135.49
+1945,C5446,Mouse,Electronics,1,1087.39
+1945,C5446,Keyboard,Electronics,1,737.0
+1946,C4031,Bread,Bakery,3,866.97
+1946,C4031,Milk,Dairy,1,1120.52
+1946,C4031,Butter,Dairy,1,906.7
+1947,C1636,Bread,Bakery,1,866.97
+1947,C1636,Milk,Dairy,2,1120.52
+1947,C1636,Butter,Dairy,1,906.7
+1948,C2142,Laptop,Electronics,2,1135.49
+1948,C2142,Keyboard,Electronics,2,737.0
+1948,C2142,Mouse,Electronics,2,1087.39
+1949,C4468,Milk,Dairy,1,1120.52
+1949,C4468,Bread,Bakery,1,866.97
+1949,C4468,Eggs,Dairy,1,1022.53
+1950,C4090,Milk,Dairy,2,1120.52
+1950,C4090,Bread,Bakery,1,866.97
+1950,C4090,Eggs,Dairy,3,1022.53
+1951,C2231,Chips,Snacks,2,1070.36
+1951,C2231,Cola,Beverages,1,816.95
+1951,C2231,Dip,Snacks,1,1078.74
+1952,C4855,Laptop,Electronics,1,1135.49
+1952,C4855,Keyboard,Electronics,1,737.0
+1952,C4855,Mouse,Electronics,1,1087.39
+1953,C3850,Shampoo,Personal Care,1,1153.13
+1953,C3850,Conditioner,Personal Care,1,1161.1
+1953,C3850,Bread,Bakery,1,866.97
+1954,C1176,Milk,Dairy,1,1120.52
+1954,C1176,Bread,Bakery,2,866.97
+1954,C1176,Eggs,Dairy,2,1022.53
+1955,C2091,Chips,Snacks,1,1070.36
+1955,C2091,Cola,Beverages,1,816.95
+1955,C2091,Dip,Snacks,1,1078.74
+1956,C1826,Chips,Snacks,1,1070.36
+1956,C1826,Cola,Beverages,1,816.95
+1956,C1826,Dip,Snacks,1,1078.74
+1957,C2117,Laptop,Electronics,2,1135.49
+1957,C2117,Mouse,Electronics,1,1087.39
+1957,C2117,Keyboard,Electronics,1,737.0
+1958,C2718,Milk,Dairy,1,1120.52
+1958,C2718,Bread,Bakery,1,866.97
+1958,C2718,Eggs,Dairy,1,1022.53
+1959,C3911,Bread,Bakery,1,866.97
+1959,C3911,Milk,Dairy,2,1120.52
+1959,C3911,Butter,Dairy,1,906.7
+1960,C1177,Milk,Dairy,1,1120.52
+1960,C1177,Bread,Bakery,1,866.97
+1960,C1177,Eggs,Dairy,2,1022.53
+1961,C3344,Laptop,Electronics,1,1135.49
+1961,C3344,Keyboard,Electronics,1,737.0
+1961,C3344,Mouse,Electronics,2,1087.39
+1962,C2928,Shampoo,Personal Care,1,1153.13
+1962,C2928,Conditioner,Personal Care,2,1161.1
+1962,C2928,Dip,Snacks,1,1078.74
+1963,C1975,Bread,Bakery,2,866.97
+1963,C1975,Milk,Dairy,1,1120.52
+1963,C1975,Butter,Dairy,1,906.7
+1964,C5969,Chips,Snacks,1,1070.36
+1964,C5969,Cola,Beverages,1,816.95
+1964,C5969,Dip,Snacks,2,1078.74
+1965,C3464,Bread,Bakery,3,866.97
+1965,C3464,Milk,Dairy,2,1120.52
+1965,C3464,Butter,Dairy,1,906.7
+1966,C4378,Laptop,Electronics,2,1135.49
+1966,C4378,Keyboard,Electronics,1,737.0
+1966,C4378,Mouse,Electronics,3,1087.39
+1967,C4376,Shampoo,Personal Care,1,1153.13
+1967,C4376,Conditioner,Personal Care,1,1161.1
+1967,C4376,Laptop,Electronics,1,1135.49
+1968,C1552,Shampoo,Personal Care,1,1153.13
+1968,C1552,Conditioner,Personal Care,1,1161.1
+1968,C1552,Cola,Beverages,2,816.95
+1969,C2891,Milk,Dairy,2,1120.52
+1969,C2891,Bread,Bakery,1,866.97
+1969,C2891,Eggs,Dairy,3,1022.53
+1970,C1376,Laptop,Electronics,1,1135.49
+1970,C1376,Keyboard,Electronics,2,737.0
+1970,C1376,Mouse,Electronics,2,1087.39
+1971,C2675,Laptop,Electronics,1,1135.49
+1971,C2675,Keyboard,Electronics,2,737.0
+1971,C2675,Mouse,Electronics,2,1087.39
+1972,C3021,Milk,Dairy,1,1120.52
+1972,C3021,Bread,Bakery,2,866.97
+1972,C3021,Eggs,Dairy,2,1022.53
+1973,C1850,Milk,Dairy,2,1120.52
+1973,C1850,Bread,Bakery,2,866.97
+1973,C1850,Eggs,Dairy,3,1022.53
+1974,C4657,Chips,Snacks,1,1070.36
+1974,C4657,Cola,Beverages,2,816.95
+1974,C4657,Dip,Snacks,2,1078.74
+1975,C5282,Laptop,Electronics,1,1135.49
+1975,C5282,Keyboard,Electronics,2,737.0
+1975,C5282,Mouse,Electronics,2,1087.39
+1976,C3598,Chips,Snacks,2,1070.36
+1976,C3598,Cola,Beverages,1,816.95
+1976,C3598,Dip,Snacks,1,1078.74
+1977,C4945,Laptop,Electronics,1,1135.49
+1977,C4945,Keyboard,Electronics,2,737.0
+1977,C4945,Mouse,Electronics,1,1087.39
+1978,C2190,Shampoo,Personal Care,1,1153.13
+1978,C2190,Conditioner,Personal Care,1,1161.1
+1978,C2190,Keyboard,Electronics,1,737.0
+1979,C1797,Laptop,Electronics,1,1135.49
+1979,C1797,Mouse,Electronics,1,1087.39
+1979,C1797,Keyboard,Electronics,1,737.0
+1980,C1508,Shampoo,Personal Care,2,1153.13
+1980,C1508,Conditioner,Personal Care,1,1161.1
+1980,C1508,Milk,Dairy,1,1120.52
+1981,C5190,Milk,Dairy,1,1120.52
+1981,C5190,Bread,Bakery,2,866.97
+1981,C5190,Eggs,Dairy,1,1022.53
+1982,C5922,Shampoo,Personal Care,1,1153.13
+1982,C5922,Conditioner,Personal Care,2,1161.1
+1982,C5922,Laptop,Electronics,2,1135.49
+1983,C1514,Shampoo,Personal Care,1,1153.13
+1983,C1514,Conditioner,Personal Care,3,1161.1
+1983,C1514,Laptop,Electronics,2,1135.49
+1984,C3468,Milk,Dairy,2,1120.52
+1984,C3468,Bread,Bakery,1,866.97
+1984,C3468,Eggs,Dairy,2,1022.53
+1985,C3531,Shampoo,Personal Care,1,1153.13
+1985,C3531,Conditioner,Personal Care,1,1161.1
+1985,C3531,Mouse,Electronics,2,1087.39
+1986,C5331,Bread,Bakery,1,866.97
+1986,C5331,Milk,Dairy,1,1120.52
+1986,C5331,Butter,Dairy,1,906.7
+1987,C3005,Milk,Dairy,1,1120.52
+1987,C3005,Bread,Bakery,2,866.97
+1987,C3005,Eggs,Dairy,3,1022.53
+1988,C3392,Shampoo,Personal Care,2,1153.13
+1988,C3392,Conditioner,Personal Care,1,1161.1
+1988,C3392,Chips,Snacks,1,1070.36
+1989,C4080,Laptop,Electronics,1,1135.49
+1989,C4080,Mouse,Electronics,2,1087.39
+1989,C4080,Keyboard,Electronics,1,737.0
+1990,C5310,Bread,Bakery,2,866.97
+1990,C5310,Milk,Dairy,2,1120.52
+1990,C5310,Butter,Dairy,3,906.7
+1991,C5275,Laptop,Electronics,1,1135.49
+1991,C5275,Mouse,Electronics,1,1087.39
+1991,C5275,Keyboard,Electronics,2,737.0
+1992,C3888,Laptop,Electronics,2,1135.49
+1992,C3888,Keyboard,Electronics,1,737.0
+1992,C3888,Mouse,Electronics,2,1087.39
+1993,C3387,Chips,Snacks,2,1070.36
+1993,C3387,Cola,Beverages,2,816.95
+1993,C3387,Dip,Snacks,1,1078.74
+1994,C3044,Shampoo,Personal Care,1,1153.13
+1994,C3044,Conditioner,Personal Care,1,1161.1
+1994,C3044,Chips,Snacks,3,1070.36
+1995,C4694,Laptop,Electronics,1,1135.49
+1995,C4694,Mouse,Electronics,3,1087.39
+1995,C4694,Keyboard,Electronics,1,737.0
+1996,C4909,Bread,Bakery,1,866.97
+1996,C4909,Milk,Dairy,2,1120.52
+1996,C4909,Butter,Dairy,2,906.7
+1997,C4942,Shampoo,Personal Care,1,1153.13
+1997,C4942,Conditioner,Personal Care,3,1161.1
+1997,C4942,Milk,Dairy,3,1120.52
+1998,C5115,Shampoo,Personal Care,1,1153.13
+1998,C5115,Conditioner,Personal Care,3,1161.1
+1998,C5115,Laptop,Electronics,1,1135.49
+1999,C1028,Milk,Dairy,3,1120.52
+1999,C1028,Bread,Bakery,2,866.97
+1999,C1028,Eggs,Dairy,3,1022.53
+2000,C2566,Bread,Bakery,2,866.97
+2000,C2566,Milk,Dairy,3,1120.52
+2000,C2566,Butter,Dairy,2,906.7
